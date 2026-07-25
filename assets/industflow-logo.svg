@@ -1,0 +1,31 @@
+<svg width="344" height="70" viewBox="0 0 344 70" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="IndustFlow — Manufacturing Intelligence Platform">
+  <!-- Vector recreation of the IndustFlow mark — replace with the official file when available -->
+  <!-- Emblem: split circle with two center bars + circuit traces -->
+  <g transform="translate(6,6)">
+    <!-- left/right circle arcs -->
+    <path d="M28 2 a26 26 0 0 0 0 52" stroke="#0d1b3e" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M28 2 a26 26 0 0 1 0 52" stroke="#0d1b3e" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <!-- two center bars (angled brackets) -->
+    <path d="M20 12 L16 28 L20 44 L26 44 L26 12 Z" fill="#0d1b3e"/>
+    <path d="M36 12 L40 28 L36 44 L30 44 L30 12 Z" fill="#0d1b3e"/>
+    <!-- orange traces (left) -->
+    <g stroke="#F26722" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-4 20 H4 L8 24 H12"/>
+      <path d="M2 28 H12"/>
+      <path d="M-4 36 H4 L8 32 H12"/>
+    </g>
+    <circle cx="-5" cy="20" r="3" fill="#F26722"/>
+    <circle cx="-5" cy="36" r="3" fill="#F26722"/>
+    <!-- blue traces (right) -->
+    <g stroke="#1E7BE0" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M56 20 H48 L44 24 H40"/>
+      <path d="M50 28 H40"/>
+      <path d="M56 36 H48 L44 32 H40"/>
+    </g>
+    <circle cx="57" cy="20" r="3" fill="#1E7BE0"/>
+    <circle cx="57" cy="36" r="3" fill="#1E7BE0"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="76" y="38" font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="30" font-weight="800" letter-spacing="-1" fill="#0d1b3e">Indust<tspan fill="#1E7BE0">Flow</tspan></text>
+  <text x="78" y="54" font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="7.4" font-weight="700" letter-spacing="1.7" fill="#5b6b7d">MANUFACTURING INTELLIGENCE PLATFORM</text>
+</svg>

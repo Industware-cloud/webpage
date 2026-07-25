@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Title/description are filled in by script.js from the product data -->
+  <title>Industware — product</title>
+  <meta name="description" content="An Industware product." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ===== Header / nav (shared with home) ===== -->
+  <header class="site-header" id="top">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="Industware home">
+        <img src="assets/logo.svg" alt="Industware" height="34" />
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html#what">What we do</a>
+        <a href="index.html#products">Our work</a>
+        <a href="index.html#approach">Expertise</a>
+        <a href="index.html#references">References</a>
+        <a class="nav-cta" href="index.html#contact">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Product detail is rendered here from data/products.js by ?id= -->
+    <div id="product-detail"></div>
+
+    <!-- ===== Contact (shared) ===== -->
+    <section class="section contact" id="contact">
+      <div class="container contact-inner">
+        <h2>Let's build your production platform.</h2>
+        <p>Tell us about your line and we'll show you what a connected, self-documenting floor looks like.</p>
+        <a class="btn btn-primary btn-lg" href="mailto:hello@industware.cloud">hello@industware.cloud</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html"><img src="assets/logo.svg" alt="Industware" height="26" /></a>
+        <p class="footer-locations"><span data-icon="pin"></span> Industware, s.r.o (Czech Republic) &amp; Industware UG (Germany)</p>
+      </div>
+      <p class="footer-copy">© <span id="year"></span> Industware. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="data/products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

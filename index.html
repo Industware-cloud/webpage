@@ -1,238 +1,182 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Industware</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-<style>
-:root {
-  --blue: #3c3e44;          /* Macaly Primary Blue */
-  --blue-light: #DBEAFE;    /* Light Blue Background */
-  --orange: #f57b25c4;        /* Macaly Accent Orange */
-  --orange-hover: #EA580C;
-  --text: #0F172A;
-  --muted: #475569;
-  --bg: #FFFFFF;
-  --section-bg: #F8FAFC;
-}
-
-/* Base */
-* { margin:0; padding:0; box-sizing:border-box; }
-body { font-family:"Inter",sans-serif; color: var(--text); background: var(--bg); line-height:1.6; }
-.container { margin:auto; padding:0 0; }
-
-/* NAV */
-.navbar { display:flex; justify-content:space-between; align-items:center; padding: 24px 40px; flex-wrap:wrap; background-color: #f8f8f8; border: 1px solid #e3e4e9; }
-.navbar strong { font-size:20px; color: var(--blue); font-weight:700; }
-.nav-links { display:flex; gap:28px; font-size:14px; flex-wrap:wrap; }
-.nav-links a { text-decoration:none; color: var(--muted); font-weight:500; transition:0.3s; }
-.nav-links a:hover { color: var(--blue); }
-.nav-btn { background: var(--orange); color:white; padding:10px 20px; border-radius:8px; font-weight:600; text-decoration:none; }
-.nav-btn:hover { background: var(--orange-hover); }
-
-.h2 {     
-    display: flex;
-  justify-content: center;
-  align-items: center;}
-
-/* HERO */
-.hero { display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center; padding:100px 20px 140px; }
-.hero h1 {     font-size: 2.75rem;
-    font-weight: 600;
-    margin-bottom: 16px;
-    line-height: 1;
-    display: flex;
-  justify-content: center;
-  align-items: center;}
-.hero p { font-size:18px; color: #676f7e; margin-bottom:24px; margin-bottom: 24px;
-    display: flex;
-    justify-content: center;
-    align-items: center; }
-.btn-primary { background: var(--orange); color:white; padding:14px 28px; border-radius:10px; font-weight:600; text-decoration:none; margin-right:12px; transition:0.3s; }
-.btn-primary:hover { background: var(--orange-hover); }
-.btn-secondary { color: var(--blue); text-decoration:none; font-weight:600; }
-
-/* KPI */
-.kpi { display:flex; gap:24px; margin-top:24px; flex-wrap:wrap; justify-content:center; }
-.kpi div { text-align:center; flex:1; min-width:80px; }
-.kpi strong { display:block; font-size:28px; font-weight:700; color: var(--orange); }
-
-/* SECTIONS */
-.section { padding:100px 0; background-color:#fbfbfb; margin-left: 44px; margin-right: 44px; }
-.section-title { text-align:center; margin-bottom:40px; font-size:32px; font-weight:700; color: var(--blue); }
-.section-text { text-align:center; color: var(--muted); max-width:700px; margin:10px auto 40px; }
-
-/* FEATURES */
-.grid { display:grid; gap:24px; }
-.grid-3 { grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); }
-.card { background: #ffffff; padding:36px; border-radius:16px; text-align:left; box-shadow:0 10px 30px rgba(0,0,0,0.05); transition:0.3s; }
-.card:hover { transform: translateY(-4px); box-shadow:0 15px 45px rgba(0,0,0,0.1); }
-.card h3 { margin-top:12px; margin-bottom:10px; font-size:20px; color: var(--blue); }
-.card p { color: var(--text); }
-
-/* STEPS */
-.step-card { background:white; padding:36px; border-radius:16px; border:1px solid #e2e8f0; text-align:left; transition:0.3s; }
-.step-card:hover { transform: translateY(-5px); box-shadow:0 15px 40px rgba(0,0,0,0.08); }
-.step-number { width:40px; height:40px; background: var(--blue); color:white; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:700; margin-bottom:16px; }
-
-/* FOOTER */
-.footer { background: var(--text); color: #cbd5e1; padding: 80px 0 40px; }
-.footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 30px; margin-bottom: 50px; margin-left: 32px; margin-right: 32px;}
-.footer h4 { color: white; margin-bottom: 18px; font-size: 16px; }
-.footer a { text-decoration: none; color: #cbd5e1; display: block; margin-bottom: 10px; font-size: 14px; transition: 0.3s; }
-.footer a:hover { color: var(--orange); }
-.footer-brand { font-size: 20px; font-weight: 700; color: white; margin-bottom: 16px; }
-.footer-contact p { margin-bottom: 8px; font-size: 14px; }
-.socials { display: flex; gap: 12px; margin-top: 16px; flex-wrap:wrap; }
-.socials a { width: 36px; height: 36px; background: rgba(255,255,255,0.08); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 16px; transition: 0.3s; }
-.socials a:hover { background: var(--orange); color: white; }
-.footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px; text-align: center; font-size: 13px; color: #94a3b8; }
-
-/* RESPONSIVE */
-@media (max-width:900px) {
-  .hero { grid-template-columns:1fr; text-align:center; }
-  .btn-primary, .btn-secondary { margin:8px 0; display:inline-block; }
-  .card, .step-card { text-align:center; }
-  .navbar { flex-direction:column; align-items:center; gap:12px; }
-  .nav-links { flex-direction:column; gap:12px; }
-  .kpi { flex-direction:column; gap:16px; }
-}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Industware — software that runs the factory floor</title>
+  <meta name="description" content="Industware builds custom software for manufacturers — including IndustVera, an end-to-end Digital Production Platform that connects the shop floor to the office." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-
-<!-- NAV -->
-<div class="container">
-  <nav class="navbar">
-    <strong>Industware</strong>
-    <div class="nav-links">
-      <a href="#">Funktionen</a>
-      <a href="#">So funktioniert es</a>
-      <a href="#">Vorteile</a>
+  <!-- ===== Header / nav ===== -->
+  <header class="site-header" id="top">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Industware home">
+        <img src="assets/logo.svg" alt="Industware" height="34" />
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#what">What we do</a>
+        <a href="#products">Our work</a>
+        <a href="#approach">Expertise</a>
+        <a href="#references">References</a>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
     </div>
-  </nav>
-</div>
+  </header>
 
-<!-- HERO -->
-<section class="hero container">
-  <div>
-    <h1>Adaptive  <span style="color:var(--orange)"> IoT-Plattform</span></h1>
-    <h2>Digitalisierung, die sich intelligent an Ihr Unternehmen anpasst – statt Ihr Unternehmen an die Digitalisierung.</h2>
-
-    <p>Die digitale Transformation stellt kleine und mittlere Unternehmen vor große Herausforderungen:
-      Wachsende Komplexität, steigende Energiekosten, zunehmender Wettbewerbsdruck – und gleichzeitig begrenzte Ressourcen.
-      
-      Unsere adaptive IoT-Plattform schafft genau hier den entscheidenden Unterschied.
-      Sie verbindet Produktion, Energie und Prozesse in einem intelligenten System – und passt sich flexibel an Ihre individuellen Anforderungen an.</p>
-      
-      <p> </p>
-    <a href="#" class="btn-primary">Demo anfordern</a>
-    <div class="kpi">
-      <div><strong>23%</strong><small>Avg. Improvement</small></div>
-      <div><strong>40%</strong><small>Efficiency Gain</small></div>
-      <div><strong>100%</strong><small>Visibility</small></div>
-    </div>
-  </div>
-
-  <div>
-    <img src="file:///Users/kelly/Desktop/web.png" alt="Production" style="width:100%; border-radius:20px;">
-  </div>
-</section>
-
-<!-- FEATURES -->
-<section class="section">
-  <h2 class="section-title">Wo Zeit und Geld verloren gehen – und wie Sie es verhindern</h2>
-  <p class="section-text">Viele kleine und mittlere Unternehmen stehen vor der gleichen Herausforderung:
-    Komplexe Maschinenlandschaften, isolierte Datensilos – aber kaum Transparenz und Optimierungspotenzial.
-    
-    Unsere IoT-Softwareplattform verbindet Ihre Produktion und verwandelt Maschinendaten in messbare Effizienzgewinne.</p>
-
-  <div class="container grid grid-3">
-    <div class="card">
-      <h3>Prozesse intelligent vernetzen</h3>
-      <p>Verbinden Sie Maschinen, Energie- und Produktionsdaten in einer zentralen Plattform und schaffen Sie transparente, digitale Prozessstrukturen.</p>
-    </div>
-    <div class="card">
-      <h3>Mitarbeiter digital unterstützenn</h3>
-      <p>Stellen Sie kontextbasierte Informationen und klare, visuelle Anweisungen direkt am Arbeitsplatz bereit – angepasst an Maschinen, Prozesse und aktuelle Produktionssituationen.</p>
-    </div>
-    <div class="card">
-      <h3>Prozesse in Echtzeit optimieren</h3>
-      <p>Erfassen und analysieren Sie Produktions- und Energiedaten automatisch, vergleichen Sie diese mit Zielwerten und identifizieren Sie sofort Optimierungspotenziale.</p>
-    </div>
-  </div>
-</section>
-
-<!-- STEPS -->
-<section class="section" style="background:var(--bg)">
-  <h2 class="section-title">Von der Prozessdefinition bis zur messbaren Verbesserung</h2>
-  <p class="section-text">Gemeinsam definieren wir die zentralen Prozesse und Kennzahlen Ihres Unternehmens. Mit unserem unkomplizierten Ansatz starten Sie innerhalb weniger Tage – statt Monate in komplexe Implementierungen zu investieren.
-
-    Die Plattform erfasst sofort relevante Produktions- und Energiedaten und macht Optimierungspotenziale sichtbar. So werden Verbesserungen schnell messbar und Ihr Unternehmen kann Prozesse gezielt effizienter gestalten.</p>
-
-  <div class="container grid grid-3">
-    <div class="step-card">
-      <div class="step-number">01</div>
-      <h3>Prozesse definieren</h3>
-      <p>Definieren Sie die zentralen Produktions- und Montageprozesse Ihres Unternehmens und schaffen Sie eine klare Struktur für effiziente Abläufe.</p>
-    </div>
-    <div class="step-card">
-      <div class="step-number">02</div>
-      <h3>In der Produktion einsetzenr</h3>
-      <p>Mitarbeitende greifen direkt an ihren Arbeitsplätzen über Tablets oder Terminals auf digitale Arbeitsanweisungen und Prozessschritte zu.</p>
-    </div>
-    <div class="step-card">
-      <div class="step-number">03</div>
-      <h3>Daten automatisch erfassen</h3>
-      <p>Jeder Arbeitsschritt wird automatisch dokumentiert und mit Zeitstempel gespeichert – so entsteht eine zuverlässige Datenbasis für Analyse und kontinuierliche Optimierung.</p>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="container footer-grid">
-    <div>
-      <div class="footer-brand">Industware</div>
-      <p>Digitale Einblicke in Ihre Produktion – speziell für kleine und mittelständische Hersteller.</p>
-      <div class="socials">
-        <a href="#">🔗</a>
-        <a href="#">🐦</a>
-        <a href="#">💼</a>
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Software for manufacturers</p>
+        <h1>We build software that runs the factory floor.</h1>
+        <p class="hero-sub">
+          Industware designs and delivers custom industrial systems — connecting
+          machines, operators and the back office into one traceable, quality-proven
+          production flow.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">See our work</a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        </div>
       </div>
+      <div class="hero-glow" aria-hidden="true"></div>
+    </section>
+
+    <!-- ===== What we do ===== -->
+    <section class="section" id="what">
+      <div class="container">
+        <div class="section-head">
+          <h2>What we do</h2>
+          <p>End-to-end delivery — from the device on the line to the dashboard in the office.</p>
+        </div>
+        <div class="value-grid">
+          <article class="value-card">
+            <div class="value-icon" data-icon="factory"></div>
+            <h3>Software built for your plant</h3>
+            <p>Systems shaped around how your factory actually works — your steps, your quality checks, full traceability — not off-the-shelf compromises.</p>
+          </article>
+          <article class="value-card">
+            <div class="value-icon" data-icon="plug"></div>
+            <h3>Machines that report themselves</h3>
+            <p>We connect the equipment on your line — scales, wrenches, gauges and cameras — so their readings flow in on their own, into one place.</p>
+          </article>
+          <article class="value-card">
+            <div class="value-icon" data-icon="spark"></div>
+            <h3>Answers, not just data</h3>
+            <p>We turn what happens on the floor into clear dashboards and plain-language answers anyone can ask for — from managers to engineers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Products / Our work (rendered from data/products.js) ===== -->
+    <section class="section section-alt" id="products">
+      <div class="container">
+        <div class="section-head">
+          <h2>Our work</h2>
+          <p>Platforms we've designed, built and shipped.</p>
+        </div>
+        <div id="products-grid" class="product-cards">
+          <!-- product cards injected by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Approach ===== -->
+    <section class="section band" id="approach">
+      <div class="container">
+        <div class="section-head">
+          <h2>What we specialize in</h2>
+          <p>Deep focus on the systems that run and improve production.</p>
+        </div>
+        <div class="approach-grid">
+          <div class="approach-item">
+            <span class="approach-num">01</span>
+            <h3>Digital production platforms</h3>
+            <p>Guiding and recording production step-by-step — procedures, quality checks and full traceability of every part made.</p>
+          </div>
+          <div class="approach-item">
+            <span class="approach-num">02</span>
+            <h3>Connected shop floors</h3>
+            <p>Bringing the machines on the line — scales, wrenches, gauges, cameras — into one live picture, from the terminal to the office.</p>
+          </div>
+          <div class="approach-item">
+            <span class="approach-num">03</span>
+            <h3>AI production intelligence</h3>
+            <p>Turning production data into insight, prediction and the next best action, so teams keep improving output and quality.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== References & collaboration ===== -->
+    <section class="section" id="references">
+      <div class="container">
+        <div class="section-head">
+          <h2>References &amp; collaboration</h2>
+          <p>Proven in production, and open to the next generation of engineers.</p>
+        </div>
+        <div class="ref-grid">
+          <article class="ref-card">
+            <div class="ref-icon"><span data-icon="factory"></span></div>
+            <span class="ref-label">In production with</span>
+            <h3>Elkamet</h3>
+            <p>Our Digital Production Platform runs on the shop floor at <strong>Elkamet</strong>, a manufacturer of technical plastic components — guiding operators, capturing every measurement and proving quality across real production lines.</p>
+            <a class="ref-link" href="https://www.elkamet.com/en/" target="_blank" rel="noopener">
+              <span data-icon="globe"></span> elkamet.com →
+            </a>
+          </article>
+          <article class="ref-card">
+            <div class="ref-icon"><span data-icon="graduation"></span></div>
+            <span class="ref-label">Working with</span>
+            <h3>Academic collaboration</h3>
+            <p>We share an open IndustFlow <strong>analytics starter</strong> — an SDK for exploring a real production data slice. University students build their projects on it, turning that data into AI-assisted tools that surface losses, incidents and quality trends — real work that also feeds ideas back into IndustFlow.</p>
+            <a class="ref-link" href="https://github.com/Industware-cloud/industflow-analytics-starter" target="_blank" rel="noopener">
+              <span data-icon="github"></span> industflow-analytics-starter on GitHub →
+            </a>
+            <p class="ref-examples-label">Student projects</p>
+            <div class="ref-examples">
+              <a class="ref-chip" href="https://github.com/capDAOIZ/industflow-tfm" target="_blank" rel="noopener">
+                <span data-icon="github"></span> industflow-tfm
+              </a>
+              <a class="ref-chip" href="https://github.com/Weryyy/industflow-analytics-starter-Weryfork" target="_blank" rel="noopener">
+                <span data-icon="github"></span> analytics-starter-Weryfork
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section contact section-alt" id="contact">
+      <div class="container contact-inner">
+        <h2>Let's build your production platform.</h2>
+        <p>Tell us about your line and we'll show you what a connected, self-documenting floor looks like.</p>
+        <a class="btn btn-primary btn-lg" href="mailto:hello@industware.cloud">hello@industware.cloud</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.svg" alt="Industware" height="26" />
+        <p class="footer-locations"><span data-icon="pin"></span> Industware, s.r.o (Czech Republic) &amp; Industware UG (Germany)</p>
+      </div>
+      <p class="footer-copy">© <span id="year"></span> Industware. All rights reserved.</p>
     </div>
+  </footer>
 
-    <div>
-      <h4>Product</h4>
-      <a href="#">Funktionen</a>
-      <a href="#">So funktioniert es  </a>
-      <a href="#">Preisgestaltung</a>
-      <a href="#">Demo</a>
-    </div>
-
-    <div>
-      <h4>Untermehmen</h4>
-      <a href="#">Über uns</a>
-      <a href="#">Karriere</a>
-      <a href="#">Kontakt</a>
-      <a href="#">Blog</a>
-    </div>
-
-    <div class="footer-contact">
-      <h4>Kontakt</h4>
-      <p>Email: info@industware.cloud</p>
-      <p>Phone: +49 157 70479895</p>
-      <p>Ort: Deutschland</p>
-    </div>
-  </div>
-
-  <div class="footer-bottom">
-    ©Industware 2026 Ind Insight. All rights reserved.
-  </div>
-</footer>
-
+  <script src="data/products.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
