@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Produkte — IndustVera &amp; IndustFlow | Industware</title>
+  <meta name="description" content="Die eigenen Fertigungsprodukte von Industware: IndustVera für Produktionsdurchführung und Rückverfolgbarkeit, IndustFlow für belastbare Fertigungsdaten und Analytik." />
+  <link rel="canonical" href="https://industware.com/de/product.html" />
+  <link rel="alternate" hreflang="en" href="https://industware.com/product.html" />
+  <link rel="alternate" hreflang="de" href="https://industware.com/de/product.html" />
+  <link rel="alternate" hreflang="x-default" href="https://industware.com/product.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Industware" />
+  <meta property="og:locale" content="de" />
+  <meta property="og:url" content="https://industware.com/de/product.html" />
+  <meta property="og:title" content="Industriesoftware für die Fertigung | Industware" />
+  <meta property="og:description" content="Produktionssysteme, industrielle Integrationen und Datenplattformen für Fertigung und Automotive — dazu unsere eigenen Produkte IndustVera und IndustFlow." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Industriesoftware für die Fertigung | Industware" />
+  <meta name="twitter:description" content="Produktionssysteme, industrielle Integrationen und Datenplattformen für Fertigung und Automotive — dazu unsere eigenen Produkte IndustVera und IndustFlow." />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- ===== Header / nav (shared with home) ===== -->
+  <header class="site-header" id="top">
+    <div class="container nav">
+      <a class="brand" href="/de/" aria-label="Industware Startseite">
+        <img src="/assets/logo.svg" alt="Industware" height="34" />
+      </a>
+      <nav class="nav-links" aria-label="Hauptnavigation">
+        <a href="/de/#capabilities">Leistungen</a>
+        <a href="/de/#projects">Projekte</a>
+        <a href="/de/#products">Produkte</a>
+        <a href="/de/#building">Entwicklung</a>
+        <a class="nav-cta" href="/de/#contact">Kontakt</a>
+        <span class="lang-switch" role="group" aria-label="Sprache">
+          <a class="lang-link" href="/" lang="en" hreflang="en">EN</a>
+          <a class="lang-link is-current" href="/de/" lang="de" hreflang="de" aria-current="true">DE</a>
+        </span>
+      </nav>
+      <button class="nav-toggle" aria-label="Navigation umschalten" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Product detail is rendered here from the locale product data by ?id= -->
+    <div id="product-detail"></div>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-inner">
+        <h2>Eine Aufgabe in der Industriesoftware zu lösen?</h2>
+        <p>Ob Produktionssystem, Integration, bessere Betriebsdaten oder eine spezialisierte Industrieanwendung — sagen Sie uns, was Sie verbessern wollen.</p>
+        <a class="btn btn-primary btn-lg" href="mailto:hello@industware.cloud">Projekt besprechen</a>
+        <p class="contact-note">Interesse an IndustVera oder IndustFlow? Über den Produkteinsatz sprechen wir ebenso gern — <a href="mailto:hello@industware.cloud">hello@industware.cloud</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="/de/"><img src="/assets/logo.svg" alt="Industware" height="26" /></a>
+        <p class="footer-locations"><span data-icon="pin"></span> Industware, s.r.o (Tschechien) &amp; Industware UG (Deutschland)</p>
+      </div>
+      <p class="footer-copy">© <span id="year"></span> Industware. Alle Rechte vorbehalten.</p>
+    </div>
+  </footer>
+
+  <script src="/data/products.de.js"></script>
+  <script src="/script.js"></script>
+</body>
+</html>

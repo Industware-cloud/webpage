@@ -1,0 +1,327 @@
+{
+  "lang": "de",
+  "base": "/de/",
+  "label": "Deutsch",
+  "short": "DE",
+  "meta": {
+    "title": "Industriesoftware für die Fertigung | Industware",
+    "description": "Industware entwickelt Industriesoftware für Fertigung und Automotive: MES- und Produktionssysteme, Maschinen- und MES/ERP-Anbindung sowie Fertigungsdaten und Produktionsanalytik.",
+    "ogTitle": "Industriesoftware für die Fertigung | Industware",
+    "ogDescription": "Produktionssysteme, industrielle Integrationen und Datenplattformen für Fertigung und Automotive — dazu unsere eigenen Produkte IndustVera und IndustFlow.",
+    "productTitle": "Produkte — IndustVera & IndustFlow | Industware",
+    "productDescription": "Die eigenen Fertigungsprodukte von Industware: IndustVera für Produktionsdurchführung und Rückverfolgbarkeit, IndustFlow für belastbare Fertigungsdaten und Analytik."
+  },
+  "nav": {
+    "brandAria": "Industware Startseite",
+    "primaryAria": "Hauptnavigation",
+    "toggleAria": "Navigation umschalten",
+    "languageAria": "Sprache",
+    "items": [
+      { "href": "#capabilities", "label": "Leistungen" },
+      { "href": "#projects", "label": "Projekte" },
+      { "href": "#products", "label": "Produkte" },
+      { "href": "#building", "label": "Entwicklung" }
+    ],
+    "cta": { "href": "#contact", "label": "Kontakt" }
+  },
+  "hero": {
+    "eyebrow": "Industriesoftware für Fertigung und Automotive",
+    "h1": "Software für die Systeme, die den Industriebetrieb steuern.",
+    "sub": "Wir entwickeln Produktionssysteme, industrielle Integrationen und Datenplattformen für Fertigungs- und Automotive-Betriebe — von der Maschine und den Abläufen in der Fertigung bis zu MES, ERP, Analytik und angewandter KI.",
+    "ctaPrimary": "Projekt besprechen",
+    "ctaSecondary": "Unsere Systeme ansehen"
+  },
+  "capabilities": {
+    "h2": "Industriesoftware — von Produktionssystemen bis zur operativen Auswertung",
+    "sub": "Vier Leistungsfelder, die aufeinander aufbauen — erst die Ausführung, Daten vor KI.",
+    "items": [
+      {
+        "icon": "clipboard",
+        "title": "Produktionssoftware",
+        "text": "MES, Produktionsdurchführung, digitale Arbeitsabläufe, Werkerführung, Rückverfolgbarkeit und Qualitätssysteme — gebaut um reale Fertigungsprozesse herum."
+      },
+      {
+        "icon": "plug",
+        "title": "Industrielle Integration",
+        "text": "Maschinen, Geräte und Produktionssysteme mit MES, ERP, Datenbanken und APIs verbinden — einschließlich direkter Maschinenkommunikation und Open-Protocol-Anbindung."
+      },
+      {
+        "icon": "grid",
+        "title": "Industriedaten & Analytik",
+        "text": "Aus verstreuten Produktionsdaten ein einheitliches Fertigungsmodell, belastbare Kennzahlen und operative Analysen machen."
+      },
+      {
+        "icon": "spark",
+        "title": "Angewandte KI",
+        "text": "KI auf Fertigungsprobleme anwenden — auf Basis belastbarer Betriebsdaten, für Analyse, Erklärung, Qualitätsunterstützung und Prozessverbesserung."
+      }
+    ]
+  },
+  "projects": {
+    "h2": "Ausgewählte Industriesysteme",
+    "sub": "Wir konzipieren und entwickeln kundenspezifische Software für Fertigung, Automotive und industrielle Abläufe.",
+    "items": [
+      {
+        "icon": "factory",
+        "title": "Digitale Produktionssysteme",
+        "text": "Produktionsabläufe, Werkerführung, Rückverfolgbarkeit, Messwerte, Qualitätsnachweise und Ausführung in der Fertigung."
+      },
+      {
+        "icon": "gauge",
+        "title": "Angebundene Schraubtechnik",
+        "text": "Open-Protocol-Anbindung an Schraubsysteme zur automatischen Erfassung, Prüfung und Rückverfolgbarkeit der Schraubergebnisse.",
+        "link": {
+          "href": "https://github.com/Industware-cloud/openprotocol-python",
+          "icon": "github",
+          "label": "Unsere Open-Protocol-Bibliothek für Python →"
+        }
+      },
+      {
+        "icon": "server",
+        "title": "Maschinen- & Gerätedatenerfassung",
+        "text": "Direkte Anbindung von Anlagen und Geräten an Produktionssoftware, Datenbanken und Analysesysteme."
+      },
+      {
+        "icon": "monitor",
+        "title": "Produktionsdaten & Analytik",
+        "text": "Zusammenführung von MES-, ERP-, Datenbank- und Betriebsdaten zu belastbaren Kennzahlen, Dashboards und Fertigungsauswertungen."
+      }
+    ]
+  },
+  "products": {
+    "h2": "Produkte",
+    "sub": "Zwei Produkte, die wir entwickeln und ausliefern — ergänzt um kundenspezifische Entwicklung."
+  },
+  "model": {
+    "h2": "Produkte, wo sie passen. Individuelle Entwicklung, wo nicht.",
+    "sub": "Industrielle Umgebungen fangen selten bei null an. Wir kombinieren Industware-Produkte, wiederverwendbare Industriekomponenten und kundenspezifische Entwicklung je nach Aufgabe — ob ein Produktionssystem eingeführt, ein bestehendes MES angebunden, Daten aus Anlagen erfasst oder eine spezialisierte Betriebsanwendung gebaut wird.",
+    "items": [
+      {
+        "title": "Produkt",
+        "text": "IndustVera oder IndustFlow einsetzen, wo sie die Aufgabe direkt lösen."
+      },
+      {
+        "title": "Produkt + Integration",
+        "text": "Das Produkt an die Produktionsumgebung des Kunden anbinden oder erweitern."
+      },
+      {
+        "title": "Individuelle Industriesoftware",
+        "text": "Eine eigene Anwendung entwickeln, wenn die Aufgabe in keines der beiden Produkte gehört."
+      }
+    ]
+  },
+  "references": {
+    "h2": "Industriesoftware im Produktivbetrieb",
+    "sub": "Unsere Software läuft auf realen Produktionslinien, nicht nur in Demos.",
+    "card": {
+      "icon": "factory",
+      "label": "Im Einsatz bei",
+      "title": "Elkamet",
+      "bodyHtml": "Unsere Software für die Produktionsdurchführung läuft in der Fertigung bei <strong>Elkamet</strong>, einem Hersteller technischer Kunststoffteile — sie führt die Werker, erfasst jeden Messwert und belegt die Qualität über reale Produktionslinien hinweg.",
+      "facts": [
+        {
+          "dt": "Kunde & Umgebung",
+          "dd": "Elkamet, Hersteller technischer Kunststoffteile — Produktionslinien mit von Werkern bedienten Arbeitsplätzen."
+        },
+        {
+          "dt": "Aufgabe",
+          "dd": "Arbeitsschritte, Messwerte und Qualitätsnachweise mussten über die gesamte Linie hinweg einheitlich ausgeführt und belegt werden."
+        },
+        {
+          "dt": "Geliefertes System",
+          "dd": "Geführte, schrittweise Produktionsdurchführung an Fertigungsterminals, mit Werkerführung und Rückverfolgbarkeit jedes gefertigten Teils."
+        },
+        {
+          "dt": "Integrationen",
+          "dd": "Messwerterfassung aus den Geräten in der Fertigung direkt in den Produktionsdatensatz, mit Fehler- und Qualitätsdokumentation während der Produktion."
+        },
+        {
+          "dt": "Produktiveinsatz",
+          "dd": "Täglich im Einsatz auf realen Produktionslinien."
+        }
+      ],
+      "link": {
+        "href": "https://www.elkamet.com/de/",
+        "icon": "globe",
+        "label": "elkamet.com →"
+      }
+    }
+  },
+  "building": {
+    "h2": "Woran wir arbeiten",
+    "sub": "Wir liefern heute Produktionssoftware und untersuchen zugleich, wie belastbare Industriedaten die nächste Generation der Fertigungsauswertung tragen können.",
+    "groups": [
+      {
+        "status": "is-now",
+        "title": "Heute verfügbar",
+        "items": [
+          "Software für die Produktionsdurchführung, im Einsatz auf Produktionslinien unserer Kunden.",
+          "Industrielle Integrationen — Maschinen, Geräte, Open-Protocol-Schraubtechnik, MES, ERP, Datenbanken und APIs.",
+          "Zusammenführung von Fertigungsdaten und deterministische Kennzahlen mit IndustFlow.",
+          "Operative Dashboards und Produktionsauswertungen."
+        ]
+      },
+      {
+        "status": "is-next",
+        "title": "In Entwicklung & Erprobung",
+        "items": [
+          "Spezialisierte Agenten, die Produktionsabweichungen gegen das belastbare Datenmodell überwachen.",
+          "Unterstützung bei der Qualitätsanalyse — eine Abweichung erklären und fehlende Nachweise benennen.",
+          "Vorschläge zur Prozessverbesserung und die Bewertung, ob eine Änderung spätere Produktionsergebnisse verbessert hat.",
+          "Zusammenarbeit mit Hochschulen an einem offenen Analytics-Starter auf Basis eines realen Produktionsdatensatzes."
+        ],
+        "link": {
+          "href": "https://github.com/Industware-cloud/industflow-analytics-starter",
+          "icon": "github",
+          "label": "industflow-analytics-starter auf GitHub →"
+        },
+        "examplesLabel": "Studentische Projekte",
+        "examples": [
+          { "href": "https://github.com/capDAOIZ/industflow-tfm", "icon": "github", "label": "industflow-tfm" },
+          { "href": "https://github.com/Weryyy/industflow-analytics-starter-Weryfork", "icon": "github", "label": "analytics-starter-Weryfork" }
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "h2": "Eine Aufgabe in der Industriesoftware zu lösen?",
+    "sub": "Ob Produktionssystem, Integration, bessere Betriebsdaten oder eine spezialisierte Industrieanwendung — sagen Sie uns, was Sie verbessern wollen.",
+    "cta": "Projekt besprechen",
+    "note": "Interesse an IndustVera oder IndustFlow? Über den Produkteinsatz sprechen wir ebenso gern — ",
+    "email": "hello@industware.cloud"
+  },
+  "footer": {
+    "locations": "Industware, s.r.o (Tschechien) & Industware UG (Deutschland)",
+    "copy": "Industware. Alle Rechte vorbehalten."
+  },
+  "ui": {
+    "explore": "{name} entdecken →",
+    "backToProducts": "← Produkte",
+    "notFoundTitle": "Produkt nicht gefunden",
+    "notFoundWithId": "Kein Produkt passt zu \"{id}\".",
+    "notFoundNoId": "Es wurde kein Produkt angegeben.",
+    "notFoundHint": "Es wurde möglicherweise verschoben oder umbenannt.",
+    "notFoundBack": "← Zurück zu den Produkten",
+    "subheads": {
+      "howItWorks": "So funktioniert es",
+      "capabilities": "Funktionen",
+      "inside": "Ein Blick in die Plattform",
+      "benefits": "Nutzen"
+    },
+    "captions": {
+      "dashboard": "Management-Konsole — Produktionsübersicht",
+      "stepEditor": "Ablaufeditor — ein Produkt aus Schritten zusammensetzen",
+      "terminal": "Fertigungsterminal — geführte Schrittausführung",
+      "insights": "Analyse-Dashboard — OEE, Verlustquellen und Abweichungen",
+      "flowChat": "Analyse-Assistent — jede Zahl bis zu ihren Quelldatensätzen nachvollziehbar"
+    }
+  },
+  "products_data": [
+    {
+      "id": "industvera",
+      "icon": "route",
+      "name": "IndustVera",
+      "subtitle": "Produktionsdurchführung",
+      "tagline": "Produktionsdurchführung für rückverfolgbare Fertigung.",
+      "summary": "IndustVera digitalisiert die Produktionsdurchführung: Werkerabläufe, Prozessschritte, Rückverfolgbarkeit, Qualitätsprüfungen und Datenerfassung in der Fertigung. Die Fertigungsplanung legt den Arbeitsplan eines Produkts einmal an — eine Folge von Schritten wie Wiegen, Verschrauben, Wandstärken- und Widerstandsprüfungen, Abkühlzyklen und Zertifikate — und das System führt die Werker Schritt für Schritt an Terminals, die direkt mit den Geräten verbunden sind. Waagen, Drehmomentschlüssel, Messmittel und Kameras liefern ihre Werte automatisch, sodass jeder Messwert ohne Papier erfasst wird, jeder Fehler dokumentiert ist und jedes fertige Teil einen vollständigen, manipulationssicheren Produktionsnachweis trägt. Produkte, Aufträge, Arbeitsplätze, Linien und Werkzeugkalibrierung werden über eine Weboberfläche verwaltet; Produktions- und Qualitätsdaten stehen für Auswertung und Analyse bereit. Das Ergebnis: weniger Papier, weniger Fehler, vollständige Rückverfolgbarkeit und eine Linie, die sich selbst dokumentiert.",
+      "tags": ["MES", "Produktionsdurchführung", "Arbeitsabläufe", "Rückverfolgbarkeit", "Qualität", "Fertigung"],
+      "tiers": [
+        {
+          "icon": "monitor",
+          "name": "Management-Weboberfläche",
+          "text": "Hier legen Fertigungsplanung und Qualitätssicherung die Abläufe an, und die Produktionsleitung steuert das Tagesgeschäft."
+        },
+        {
+          "icon": "server",
+          "name": "Zentrale Plattform",
+          "text": "Der Kern, der alle Produkte, Aufträge und Ergebnisse hält und Maschinen und Terminals in Echtzeit miteinander verbindet."
+        },
+        {
+          "icon": "tablet",
+          "name": "Fertigungsterminal",
+          "text": "Ein robustes Touch-HMI, das die Werker Schritt für Schritt führt und die Geräte daneben ausliest."
+        }
+      ],
+      "flow": [
+        { "title": "Anlegen", "text": "Die Fertigungsplanung legt den Arbeitsplan eines Produkts — Gruppen und Schritte — einmal in der Weboberfläche an." },
+        { "title": "Ausführen", "text": "Der Werker scannt das Produkt am Terminal und wird durch jeden Schritt in der richtigen Reihenfolge geführt." },
+        { "title": "Messen", "text": "Angebundene Waagen, Schrauber und Messmittel senden ihre Werte direkt ein; jeder Wert wird automatisch erfasst." },
+        { "title": "Nachweisen", "text": "Fehler und Zertifikate werden erfasst, sobald sie entstehen — so trägt jedes fertige Teil einen vollständigen, manipulationssicheren Nachweis." }
+      ],
+      "capabilities": [
+        { "icon": "route", "title": "Arbeitsplan- & Schrittgestaltung", "text": "Produkte aus wiederverwendbaren Schritttypen zusammensetzen — Wiegen, Drehmoment, Wandstärke, Widerstand, Abkühlung, Prüfungen und Bestätigungen." },
+        { "icon": "plug", "title": "Angebundene Maschinen", "text": "Waagen, Drehmomentschlüssel, Messmittel und Kameras liefern ihre Werte automatisch — kein Ablesen, kein Abtippen." },
+        { "icon": "grid", "title": "Arbeitsplätze, Linien & Schichten", "text": "Die reale Fertigung abbilden: Arbeitsplätze, Platztypen, Produktionslinien und Schichten, jeweils mit eigenen Rezepten." },
+        { "icon": "gauge", "title": "Werkzeug- & Prüfmittelkalibrierung", "text": "Werkzeugtypen, Kalibrierintervalle und interne Prüfungen verfolgen; Werkzeuge außerhalb der Toleranz automatisch sperren." },
+        { "icon": "clipboard", "title": "Aufträge & Material", "text": "Produktionsaufträge und Material verwalten und jedes daraus gefertigte Teil durch die Linie verfolgen." },
+        { "icon": "shield", "title": "Qualitätsmanagement", "text": "Fehler nach Fehlercodes erfassen, QS- und Prüfkontrollen durchführen und Zertifikate an die fertige Produktion anhängen." },
+        { "icon": "refresh", "title": "Anbindung an Ihre Systeme", "text": "Hält Aufträge und Produkte im Gleichklang mit den Geschäftssystemen, die Sie bereits nutzen — Fertigung und Verwaltung bleiben abgestimmt." },
+        { "icon": "spark", "title": "Assistent für Rückfragen", "text": "Alltägliche Fragen zu Produktion und Qualität in natürlicher Sprache stellen — in jeder Sprache — und sofort Antworten, Diagramme und Detailansichten erhalten." },
+        { "icon": "globe", "title": "Jede Sprache, vollständig protokolliert", "text": "Arbeitet in der Sprache Ihres Teams, mit lückenloser Historie, wer was getan hat, und wiederverwendbaren Ansichten auf jedem Bildschirm." }
+      ],
+      "benefits": [
+        "Papierlose, geführte Ausführung — Werker werden Schritt für Schritt geführt, nichts wird übersprungen oder vertauscht.",
+        "Automatische, manipulationssichere Erfassung — Messwerte kommen direkt aus den Geräten, nicht vom Klemmbrett.",
+        "Vollständige Rückverfolgbarkeit — jedes fertige Teil trägt den vollständigen Nachweis seiner Entstehung.",
+        "Eingebauter Qualitätsnachweis — Fehler und Zertifikate werden während der Produktion erfasst.",
+        "Sofortige Auswertung — Antworten zu Produktion und Qualität in natürlicher Sprache, ohne Berichte zu bauen.",
+        "Wiederverwendbare Basis — die Plattform lässt sich ohne Neuentwicklung bei weiteren Herstellern einführen."
+      ],
+      "mockups": ["dashboard", "stepEditor", "terminal", "aiAgent"]
+    },
+    {
+      "id": "industflow",
+      "icon": "spark",
+      "logo": "assets/industflow-logo.svg",
+      "badge": "Neu",
+      "name": "IndustFlow",
+      "subtitle": "Plattform für Fertigungsdaten & Analytik",
+      "tagline": "Belastbare Betriebsdaten für Fertigungsanalytik und KI.",
+      "summary": "IndustFlow bindet Daten aus MES, ERP, Datenbanken, APIs und Dateien an und überführt kundenspezifische Informationen in ein einheitliches Fertigungsmodell. Deterministische Kennzahlen und Auswertungen bilden daraus eine belastbare Betriebsschicht für Teams und spezialisierte KI-Agenten. Jedes Werk benennt die Dinge anders — Linien, Arbeitsplätze, Aufträge, Stillstandsgründe, Fehlercodes — deshalb ist die erste Aufgabe von IndustFlow, dieses Vokabular einmal auf ein bekanntes Fertigungsmodell abzubilden und es konsistent zu halten, wenn sich Quellen ändern. Auf diesem Modell berechnet IndustFlow Kennzahlen jedes Mal auf dieselbe Weise, sodass sich eine Zahl im Dashboard bis zu den zugrunde liegenden Datensätzen zurückverfolgen lässt. Dieser belastbare Kontext macht die nächste Schicht möglich: Wir entwickeln spezialisierte Agenten, die damit Abweichungen überwachen, Produktionsprobleme untersuchen, fehlende Nachweise benennen, Verbesserungen vorschlagen und spätere Produktionsergebnisse bewerten.",
+      "tags": ["Datenintegration", "Fertigungsdatenmodell", "Deterministische Kennzahlen", "Operative Analytik"],
+      "tiers": [
+        {
+          "icon": "refresh",
+          "name": "Bindet Ihre Daten an",
+          "text": "Liest aus MES, ERP, Datenbanken, APIs, Dateien und IndustVera — ohne den laufenden Betrieb in der Fertigung zu stören."
+        },
+        {
+          "icon": "grid",
+          "name": "Fertigungsdatenmodell",
+          "text": "Bildet kundenspezifische Bezeichnungen, Codes und Strukturen auf ein einheitliches Modell aus Linien, Arbeitsplätzen, Aufträgen, Stillständen und Qualität ab."
+        },
+        {
+          "icon": "gauge",
+          "name": "Deterministische Auswertung",
+          "text": "Berechnet Kennzahlen jedes Mal auf dieselbe Weise, sodass sich jede Zahl auf die dahinterliegenden Datensätze zurückführen lässt."
+        }
+      ],
+      "flow": [
+        { "title": "Anbinden", "text": "IndustFlow liest aus den Produktionssystemen, Datenbanken und Dateien, die Sie bereits betreiben — kein Austausch der Landschaft." },
+        { "title": "Abbilden", "text": "Kundenspezifische Informationen werden einmal auf ein bekanntes Fertigungsmodell abgebildet und konsistent gehalten, wenn sich Quellen ändern." },
+        { "title": "Berechnen", "text": "Deterministische Kennzahlen und Auswertungen entstehen aus diesem Modell — reproduzierbar und bis zu den Quelldatensätzen nachvollziehbar." },
+        { "title": "Darauf aufbauen", "text": "Das Ergebnis ist ein belastbarer Betriebskontext für Teams, Berichte und die spezialisierten Agenten, die wir entwickeln." }
+      ],
+      "capabilities": [
+        { "icon": "refresh", "title": "Quellenanbindung", "text": "Übernimmt Daten aus MES, ERP, relationalen Datenbanken, APIs, Dateiablagen und IndustVera — geplant oder fortlaufend." },
+        { "icon": "grid", "title": "Fertigungsdatenmodell", "text": "Eine bekannte Struktur für Linien, Arbeitsplätze, Aufträge, Material, Stillstände und Qualität, auf die kundenspezifische Daten abgebildet werden." },
+        { "icon": "route", "title": "Abbildung & Normalisierung", "text": "Gleicht Bezeichnungen, Codes und Einheiten der einzelnen Systeme ab, sodass dasselbe Ereignis überall dasselbe bedeutet." },
+        { "icon": "gauge", "title": "Deterministische Kennzahlen", "text": "OEE, Verfügbarkeit, Leistung, Qualität und Ausbeute nach expliziten Regeln berechnet — gleiche Eingangsdaten ergeben immer dieselbe Zahl." },
+        { "icon": "clipboard", "title": "Nachvollziehbare Zahlen", "text": "Jede Kennzahl lässt sich bis zu den zugrunde liegenden Datensätzen aufschlüsseln — eine strittige Zahl wird geprüft statt diskutiert." },
+        { "icon": "monitor", "title": "Operative Auswertung", "text": "Dashboards und Analysen über Linien, Schichten, Aufträge und Zeiträume — für die Menschen, die die Produktion führen." },
+        { "icon": "shield", "title": "Passt zu Ihrer Systemlandschaft", "text": "Setzt auf die Systeme auf, die Sie bereits betreiben — eine Daten- und Analyseschicht, kein Ersatz." },
+        { "icon": "spark", "title": "Spezialisierte Agenten (in Entwicklung)", "text": "Wir entwickeln Agenten, die den belastbaren Kontext nutzen, um Abweichungen zu überwachen, Probleme zu untersuchen, fehlende Nachweise zu benennen und Verbesserungen vorzuschlagen." },
+        { "icon": "check", "title": "Wirkungskontrolle (in Entwicklung)", "text": "Ausgelegt darauf, die Bewertung zu unterstützen, ob eine Änderung spätere Produktionsergebnisse tatsächlich verbessert hat." }
+      ],
+      "benefits": [
+        "Ein einheitliches Modell — Daten aus verschiedenen Systemen beschreiben endlich dasselbe Werk.",
+        "Belastbare Zahlen — deterministische Kennzahlen, rückführbar auf die Datensätze dahinter.",
+        "Weniger manuelle Berichte — Auswertungen entstehen aus dem Modell statt aus handgebauten Tabellen.",
+        "Eine Grundlage, kein Silo — derselbe belastbare Kontext trägt Dashboards, Berichte und künftige Agenten.",
+        "Kein Umbau — setzt auf Ihre bestehenden Produktionsdaten auf, statt sie zu ersetzen.",
+        "Ein Weg zu angewandter KI — mit belastbarem Betriebskontext arbeitet KI auf Fakten statt auf Vermutungen."
+      ],
+      "mockups": ["insights", "flowChat"]
+    }
+  ]
+}
