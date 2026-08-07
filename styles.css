@@ -142,6 +142,7 @@ img { display: block; max-width: 100%; }
   display: flex; align-items: center; justify-content: center; }
 .value-icon svg { width: 26px; height: 26px; stroke: #fff; }
 .value-card h3 { font-size: 20px; margin-bottom: 10px; }
+.value-card .card-link { margin-top: 14px; font-size: 14px; }
 .value-card p { color: var(--ink-2); font-size: 15.5px; }
 
 /* ---------- Product cards (home-page grid) ---------- */
