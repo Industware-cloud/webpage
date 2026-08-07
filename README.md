@@ -1,8 +1,10 @@
 # Industware presentation site
 
-A single-page static site presenting **Industware** (the company) and its
-products. The first featured product is **IndustVera**, the Digital Production
-Platform.
+A single-page static site presenting **Industware** — an industrial software
+company building customer-specific production systems and integrations for
+manufacturing and automotive operations, and developing its own products:
+**IndustVera** (production execution) and **IndustFlow** (manufacturing data
+and analytics).
 
 No build step, no framework, no server-side code — just static HTML/CSS/JS.
 
@@ -24,8 +26,9 @@ Two pages, one shared design and one shared data file:
 
 ```
 industware-site/
-  index.html        Company home page (header, hero, what-we-do, approach,
-                    contact) + a grid of product CARDS (#products-grid).
+  index.html        Company home page: hero, #capabilities, #projects,
+                    #products (a grid of product CARDS in #products-grid),
+                    #model, #references, #building, #contact.
   product.html      Product DETAIL template. Renders one product based on the
                     ?id=<slug> in the URL, e.g. product.html?id=industvera.
   styles.css        Design system, layout, cards, and all mockup/device frames.
