@@ -3,29 +3,42 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!-- Title/description are refined by script.js from the product data; these are
-       the static fallback for crawlers and link previews that do not run JS. -->
   <title>Products — IndustVera &amp; IndustFlow | Industware</title>
   <meta name="description" content="Industware's own manufacturing products: IndustVera for production execution and traceability, and IndustFlow for trusted manufacturing data and analytics." />
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="canonical" href="https://industware.com/product.html" />
+  <link rel="alternate" hreflang="en" href="https://industware.com/product.html" />
+  <link rel="alternate" hreflang="x-default" href="https://industware.com/product.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Industware" />
+  <meta property="og:locale" content="en" />
+  <meta property="og:url" content="https://industware.com/product.html" />
+  <meta property="og:title" content="Industrial Software for Manufacturing | Industware" />
+  <meta property="og:description" content="Production systems, industrial integrations and data platforms for manufacturers and automotive operations — plus our own products, IndustVera and IndustFlow." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Industrial Software for Manufacturing | Industware" />
+  <meta name="twitter:description" content="Production systems, industrial integrations and data platforms for manufacturers and automotive operations — plus our own products, IndustVera and IndustFlow." />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
   <!-- ===== Header / nav (shared with home) ===== -->
   <header class="site-header" id="top">
     <div class="container nav">
-      <a class="brand" href="index.html" aria-label="Industware home">
-        <img src="assets/logo.svg" alt="Industware" height="34" />
+      <a class="brand" href="/" aria-label="Industware home">
+        <img src="/assets/logo.svg" alt="Industware" height="34" />
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a href="index.html#capabilities">Capabilities</a>
-        <a href="index.html#projects">Projects</a>
-        <a href="index.html#products">Products</a>
-        <a href="index.html#building">Building</a>
-        <a class="nav-cta" href="index.html#contact">Contact</a>
+        <a href="/#capabilities">Capabilities</a>
+        <a href="/#projects">Projects</a>
+        <a href="/#products">Products</a>
+        <a href="/#building">Building</a>
+        <a class="nav-cta" href="/#contact">Contact</a>
+        <span class="lang-switch" role="group" aria-label="Language">
+          <a class="lang-link is-current" href="/" lang="en" hreflang="en" aria-current="true">EN</a>
+        </span>
       </nav>
       <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
         <span></span><span></span><span></span>
@@ -34,10 +47,9 @@
   </header>
 
   <main>
-    <!-- Product detail is rendered here from data/products.js by ?id= -->
+    <!-- Product detail is rendered here from the locale product data by ?id= -->
     <div id="product-detail"></div>
 
-    <!-- ===== Contact (shared) ===== -->
     <section class="section contact" id="contact">
       <div class="container contact-inner">
         <h2>Have an industrial software problem to solve?</h2>
@@ -51,14 +63,14 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <a href="index.html"><img src="assets/logo.svg" alt="Industware" height="26" /></a>
+        <a href="/"><img src="/assets/logo.svg" alt="Industware" height="26" /></a>
         <p class="footer-locations"><span data-icon="pin"></span> Industware, s.r.o (Czech Republic) &amp; Industware UG (Germany)</p>
       </div>
       <p class="footer-copy">© <span id="year"></span> Industware. All rights reserved.</p>
     </div>
   </footer>
 
-  <script src="data/products.js"></script>
-  <script src="script.js"></script>
+  <script src="/data/products.en.js"></script>
+  <script src="/script.js"></script>
 </body>
 </html>

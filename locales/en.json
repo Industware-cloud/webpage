@@ -1,0 +1,327 @@
+{
+  "lang": "en",
+  "base": "/",
+  "label": "English",
+  "short": "EN",
+  "meta": {
+    "title": "Industrial Software for Manufacturing | Industware",
+    "description": "Industware builds industrial software for manufacturing and automotive operations: MES and production execution systems, machine and MES/ERP integration, and manufacturing data and production analytics.",
+    "ogTitle": "Industrial Software for Manufacturing | Industware",
+    "ogDescription": "Production systems, industrial integrations and data platforms for manufacturers and automotive operations — plus our own products, IndustVera and IndustFlow.",
+    "productTitle": "Products — IndustVera & IndustFlow | Industware",
+    "productDescription": "Industware's own manufacturing products: IndustVera for production execution and traceability, and IndustFlow for trusted manufacturing data and analytics."
+  },
+  "nav": {
+    "brandAria": "Industware home",
+    "primaryAria": "Primary",
+    "toggleAria": "Toggle navigation",
+    "languageAria": "Language",
+    "items": [
+      { "href": "#capabilities", "label": "Capabilities" },
+      { "href": "#projects", "label": "Projects" },
+      { "href": "#products", "label": "Products" },
+      { "href": "#building", "label": "Building" }
+    ],
+    "cta": { "href": "#contact", "label": "Contact" }
+  },
+  "hero": {
+    "eyebrow": "Industrial software for manufacturing and automotive",
+    "h1": "Software for the systems that run industrial operations.",
+    "sub": "We build production systems, industrial integrations and data platforms for manufacturers and automotive operations — from machines and shop-floor workflows to MES, ERP, analytics and applied AI.",
+    "ctaPrimary": "Discuss a project",
+    "ctaSecondary": "See what we've built"
+  },
+  "capabilities": {
+    "h2": "Industrial software, from production systems to operational intelligence",
+    "sub": "Four capabilities that build on each other — execution first, data before AI.",
+    "items": [
+      {
+        "icon": "clipboard",
+        "title": "Production software",
+        "text": "MES, production execution, digital workflows, operator interfaces, traceability and quality systems built around real manufacturing processes."
+      },
+      {
+        "icon": "plug",
+        "title": "Industrial integration",
+        "text": "Connect machines, devices and production systems with MES, ERP, databases and APIs — including direct equipment communication and Open Protocol integrations."
+      },
+      {
+        "icon": "grid",
+        "title": "Industrial data & analytics",
+        "text": "Turn fragmented production data into consistent manufacturing models, trusted KPIs and operational analytics."
+      },
+      {
+        "icon": "spark",
+        "title": "Applied AI",
+        "text": "Apply AI to manufacturing problems using trusted operational data — for investigation, explanation, quality support and process improvement."
+      }
+    ]
+  },
+  "projects": {
+    "h2": "Selected industrial systems",
+    "sub": "We design and build customer-specific software for manufacturing, automotive and industrial operations.",
+    "items": [
+      {
+        "icon": "factory",
+        "title": "Digital production systems",
+        "text": "Production workflows, operator guidance, traceability, measurements, quality records and shop-floor execution."
+      },
+      {
+        "icon": "gauge",
+        "title": "Connected tightening",
+        "text": "Open Protocol integration with tightening equipment for automatic result capture, validation and production traceability.",
+        "link": {
+          "href": "https://github.com/Industware-cloud/openprotocol-python",
+          "icon": "github",
+          "label": "Our Open Protocol library for Python →"
+        }
+      },
+      {
+        "icon": "server",
+        "title": "Machine & device data capture",
+        "text": "Direct integration of industrial equipment and devices into production software, databases and analytics systems."
+      },
+      {
+        "icon": "monitor",
+        "title": "Production data & analytics",
+        "text": "Integration of MES, ERP, database and operational data into trusted KPIs, dashboards and manufacturing analysis."
+      }
+    ]
+  },
+  "products": {
+    "h2": "Products",
+    "sub": "Two products we build and ship, alongside customer-specific engineering."
+  },
+  "model": {
+    "h2": "Products where they fit. Custom engineering where they don't.",
+    "sub": "Industrial environments rarely start from a clean slate. We combine Industware products, reusable industrial components and customer-specific engineering according to the problem — whether that means deploying a production system, integrating an existing MES, capturing data from equipment or building a specialized operational application.",
+    "items": [
+      {
+        "title": "Product",
+        "text": "Use IndustVera or IndustFlow where they solve the problem directly."
+      },
+      {
+        "title": "Product + integration",
+        "text": "Connect or extend the product around the customer's production environment."
+      },
+      {
+        "title": "Custom industrial software",
+        "text": "Build a dedicated application when the problem does not belong inside either product."
+      }
+    ]
+  },
+  "references": {
+    "h2": "Industrial software in production",
+    "sub": "Our software runs on real production lines, not only in demos.",
+    "card": {
+      "icon": "factory",
+      "label": "In production with",
+      "title": "Elkamet",
+      "bodyHtml": "Our production execution software runs on the shop floor at <strong>Elkamet</strong>, a manufacturer of technical plastic components — guiding operators, capturing every measurement and proving quality across real production lines.",
+      "facts": [
+        {
+          "dt": "Customer & environment",
+          "dd": "Elkamet, a manufacturer of technical plastic components — production lines with operator-run stations."
+        },
+        {
+          "dt": "Problem",
+          "dd": "Production steps, measurements and quality evidence had to be executed and proven consistently across the line."
+        },
+        {
+          "dt": "System delivered",
+          "dd": "Guided step-by-step production execution on shop-floor terminals, with operator guidance and traceability of every part produced."
+        },
+        {
+          "dt": "Integrations",
+          "dd": "Measurement capture from shop-floor equipment directly into the production record, with defects and quality documentation logged as production happens."
+        },
+        {
+          "dt": "Production use",
+          "dd": "In daily use on real production lines."
+        }
+      ],
+      "link": {
+        "href": "https://www.elkamet.com/en/",
+        "icon": "globe",
+        "label": "elkamet.com →"
+      }
+    }
+  },
+  "building": {
+    "h2": "What we're building",
+    "sub": "We build production software today while exploring how trusted industrial data can support the next generation of manufacturing intelligence.",
+    "groups": [
+      {
+        "status": "is-now",
+        "title": "Available today",
+        "items": [
+          "Production execution software running on customer production lines.",
+          "Industrial integrations — machines, devices, Open Protocol tightening, MES, ERP, databases and APIs.",
+          "Manufacturing data integration and deterministic KPIs with IndustFlow.",
+          "Operational dashboards and production analytics."
+        ]
+      },
+      {
+        "status": "is-next",
+        "title": "Currently developing & exploring",
+        "items": [
+          "Specialized agents that monitor production deviations against the trusted data model.",
+          "Quality investigation support — explaining a deviation and identifying which evidence is missing.",
+          "Process-improvement suggestions, and evaluating whether a change improved later production results.",
+          "University collaboration on an open analytics starter built on a real production data slice."
+        ],
+        "link": {
+          "href": "https://github.com/Industware-cloud/industflow-analytics-starter",
+          "icon": "github",
+          "label": "industflow-analytics-starter on GitHub →"
+        },
+        "examplesLabel": "Student projects",
+        "examples": [
+          { "href": "https://github.com/capDAOIZ/industflow-tfm", "icon": "github", "label": "industflow-tfm" },
+          { "href": "https://github.com/Weryyy/industflow-analytics-starter-Weryfork", "icon": "github", "label": "analytics-starter-Weryfork" }
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "h2": "Have an industrial software problem to solve?",
+    "sub": "Whether you need a production system, an integration, better operational data or a specialized industrial application, tell us what you are trying to improve.",
+    "cta": "Discuss a project",
+    "note": "Interested in IndustVera or IndustFlow? We can discuss product deployments too — ",
+    "email": "hello@industware.cloud"
+  },
+  "footer": {
+    "locations": "Industware, s.r.o (Czech Republic) & Industware UG (Germany)",
+    "copy": "Industware. All rights reserved."
+  },
+  "ui": {
+    "explore": "Explore {name} →",
+    "backToProducts": "← Products",
+    "notFoundTitle": "Product not found",
+    "notFoundWithId": "No product matches \"{id}\".",
+    "notFoundNoId": "No product was specified.",
+    "notFoundHint": "It may have moved or been renamed.",
+    "notFoundBack": "← Back to products",
+    "subheads": {
+      "howItWorks": "How it works",
+      "capabilities": "Capabilities",
+      "inside": "Inside the platform",
+      "benefits": "Benefits"
+    },
+    "captions": {
+      "dashboard": "Management console — production overview",
+      "stepEditor": "Procedure editor — compose a product from steps",
+      "terminal": "Shop-floor terminal — guided step execution",
+      "insights": "Analytics dashboard — OEE, where output is lost, and deviations",
+      "flowChat": "Analytics assistant — every figure traced back to its source records"
+    }
+  },
+  "products_data": [
+    {
+      "id": "industvera",
+      "icon": "route",
+      "name": "IndustVera",
+      "subtitle": "Production execution",
+      "tagline": "Production execution for traceable manufacturing.",
+      "summary": "IndustVera digitalizes production execution: operator workflows, process steps, traceability, quality controls and shop-floor data capture. Engineers design a product's build procedure once — a sequence of steps such as weighing, torqueing, thickness and resistance checks, cooling cycles and certifications — and the system guides operators through it step-by-step on shop-floor terminals connected directly to the equipment. Scales, torque wrenches, gauges and cameras feed their readings in automatically, so every measurement is captured without paperwork, every defect is logged, and every finished part carries a complete, tamper-proof production record. Managers set up products, orders, stations, lines and tool calibration from a web console, and production and quality data is available for reporting and analysis. The result: less paper, fewer errors, full traceability, and a production line that documents itself.",
+      "tags": ["MES", "Production execution", "Workflows", "Traceability", "Quality", "Shop floor"],
+      "tiers": [
+        {
+          "icon": "monitor",
+          "name": "Management Web UI",
+          "text": "Where engineers and quality teams design procedures, and managers run day-to-day production."
+        },
+        {
+          "icon": "server",
+          "name": "Central platform",
+          "text": "The hub that holds every product, order and result, and keeps the machines and screens talking to each other in real time."
+        },
+        {
+          "icon": "tablet",
+          "name": "Shop-floor Terminal",
+          "text": "A rugged touchscreen HMI that guides operators step-by-step and reads the machines beside them."
+        }
+      ],
+      "flow": [
+        { "title": "Define", "text": "An engineer designs a product's build procedure — its groups and steps — once, in the web console." },
+        { "title": "Execute", "text": "An operator scans the product at a terminal and is guided through each step in order." },
+        { "title": "Measure", "text": "Connected scales, wrenches and gauges send their readings straight in; every value is captured automatically." },
+        { "title": "Prove", "text": "Defects and certificates are logged as they happen, so each finished part carries a full, tamper-proof record." }
+      ],
+      "capabilities": [
+        { "icon": "route", "title": "Procedure & step engineering", "text": "Compose products from reusable step types — weighing, torque, thickness, resistance, cooling, checks and confirmations." },
+        { "icon": "plug", "title": "Connected machines", "text": "Scales, torque wrenches, gauges and cameras feed their readings in automatically — no reading dials or typing numbers." },
+        { "icon": "grid", "title": "Stations, lines & shifts", "text": "Model the physical floor: stations, station types, production lines and work shifts, each with its own recipes." },
+        { "icon": "gauge", "title": "Tool & gauge calibration", "text": "Track tool types, calibration schedules and internal tests; block out-of-tolerance tools automatically." },
+        { "icon": "clipboard", "title": "Orders & materials", "text": "Manage production orders and materials, and follow every part created against them through the line." },
+        { "icon": "shield", "title": "Quality management", "text": "Log defects against codes, run QA/inspection controls and attach certificates to finished production." },
+        { "icon": "refresh", "title": "Connects to your systems", "text": "Keeps orders and products in step with the business systems you already use, so the shop floor and back office stay aligned." },
+        { "icon": "spark", "title": "Ask-anything assistant", "text": "Ask everyday questions about production and quality in plain language — in any language — and get instant answers, charts and drill-downs." },
+        { "icon": "globe", "title": "Any language, fully audited", "text": "Works in your team's language, with a complete history of who did what and reusable saved views across every screen." }
+      ],
+      "benefits": [
+        "Paperless, guided execution — operators are led step-by-step, so nothing is skipped or done out of order.",
+        "Automatic, tamper-proof capture — measurements come straight from the devices, not a clipboard.",
+        "Full traceability — every finished part carries a complete record of how it was made.",
+        "Built-in quality proof — defects and certificates are recorded as production happens.",
+        "Instant analytics — plain-language answers about production and quality, no report-building.",
+        "Reusable template — the platform deploys for new manufacturers without a rewrite."
+      ],
+      "mockups": ["dashboard", "stepEditor", "terminal", "aiAgent"]
+    },
+    {
+      "id": "industflow",
+      "icon": "spark",
+      "logo": "assets/industflow-logo.svg",
+      "badge": "New",
+      "name": "IndustFlow",
+      "subtitle": "Manufacturing data & analytics platform",
+      "tagline": "Trusted operational data for manufacturing analytics and AI.",
+      "summary": "IndustFlow connects data from MES, ERP, databases, APIs and files and maps customer-specific information into a consistent manufacturing model. Deterministic KPIs and analytics create a trusted operational layer for teams and specialized AI agents. Every plant names things differently — lines, stations, orders, downtime reasons, defect codes — so IndustFlow's first job is mapping that vocabulary onto a known manufacturing model, once, and keeping it consistent as sources change. On top of that model it calculates KPIs the same way every time, so a number on a dashboard can be traced back to the records it came from. That trusted context is what makes the next layer possible: we are developing specialized agents that use it to monitor deviations, investigate production problems, identify missing evidence, suggest improvements and evaluate later production results.",
+      "tags": ["Data integration", "Manufacturing data model", "Deterministic KPIs", "Operational analytics"],
+      "tiers": [
+        {
+          "icon": "refresh",
+          "name": "Connects to your data",
+          "text": "Reads from MES, ERP, databases, APIs, files and IndustVera — without disrupting what's already running on the floor."
+        },
+        {
+          "icon": "grid",
+          "name": "Manufacturing data model",
+          "text": "Maps customer-specific names, codes and structures onto a consistent model of lines, stations, orders, downtime and quality."
+        },
+        {
+          "icon": "gauge",
+          "name": "Deterministic analytics",
+          "text": "Calculates KPIs the same way every time, so every figure can be traced back to the records behind it."
+        }
+      ],
+      "flow": [
+        { "title": "Connect", "text": "IndustFlow reads from the production systems, databases and files you already run — no rip-and-replace." },
+        { "title": "Map", "text": "Customer-specific information is mapped into a known manufacturing model, once, and kept consistent as sources change." },
+        { "title": "Calculate", "text": "Deterministic KPIs and analytics are derived from that model — reproducible, and traceable to their source records." },
+        { "title": "Build on it", "text": "The result is a trusted operational context for teams, reporting and the specialized agents we are developing." }
+      ],
+      "capabilities": [
+        { "icon": "refresh", "title": "Source connectivity", "text": "Ingests from MES, ERP, relational databases, APIs, file drops and IndustVera, on a schedule or continuously." },
+        { "icon": "grid", "title": "Manufacturing data model", "text": "A known structure for lines, stations, orders, materials, downtime and quality that customer-specific data is mapped onto." },
+        { "icon": "route", "title": "Mapping & normalization", "text": "Reconciles the naming, codes and units each system uses so the same event means the same thing everywhere." },
+        { "icon": "gauge", "title": "Deterministic KPIs", "text": "OEE, availability, performance, quality and yield calculated by explicit rules — the same inputs always give the same number." },
+        { "icon": "clipboard", "title": "Traceable figures", "text": "Every KPI can be drilled back to the underlying records, so a disputed number can be checked rather than argued about." },
+        { "icon": "monitor", "title": "Operational analytics", "text": "Dashboards and analysis over lines, shifts, orders and periods, for the people who run production." },
+        { "icon": "shield", "title": "Works with your stack", "text": "Sits on top of the systems you already run — a data and analytics layer, not a replacement." },
+        { "icon": "spark", "title": "Specialized agents (in development)", "text": "We are developing agents that use the trusted context to monitor deviations, investigate problems, identify missing evidence and suggest improvements." },
+        { "icon": "check", "title": "Improvement follow-up (in development)", "text": "Designed to support evaluating whether a change actually improved later production results." }
+      ],
+      "benefits": [
+        "One consistent model — data from different systems finally describes the same plant.",
+        "Numbers you can defend — deterministic KPIs, traceable back to the records behind them.",
+        "Less manual reporting — analytics come from the model instead of hand-built spreadsheets.",
+        "A foundation, not a silo — the same trusted context serves dashboards, reports and future agents.",
+        "No disruption — layers onto your existing production data instead of replacing it.",
+        "A path to applied AI — with trusted operational context in place, AI works on facts rather than guesses."
+      ],
+      "mockups": ["insights", "flowChat"]
+    }
+  ]
+}

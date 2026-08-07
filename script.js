@@ -31,6 +31,30 @@ function svg(key) {
 }
 function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
 
+/* ---- Localisation ----
+   window.I18N is emitted per language by build.js (data/products.<lang>.js).
+   Falls back to English so the renderers still work if it is missing. */
+const I18N = Object.assign({
+  base: '/',
+  explore: 'Explore {name} \u2192',
+  backToProducts: '\u2190 Products',
+  notFoundTitle: 'Product not found',
+  notFoundWithId: 'No product matches "{id}".',
+  notFoundNoId: 'No product was specified.',
+  notFoundHint: 'It may have moved or been renamed.',
+  notFoundBack: '\u2190 Back to products',
+  subheads: {},
+  captions: {},
+}, window.I18N || {});
+
+/* Fill {placeholders} in a localised string. Values are HTML-escaped. */
+function t(key, vars) {
+  let out = I18N[key] || key;
+  if (vars) for (const [k, v] of Object.entries(vars)) out = out.split('{' + k + '}').join(esc(v));
+  return out;
+}
+const subhead = key => (I18N.subheads && I18N.subheads[key]) || key;
+
 /* ---- Mockup renderers (anonymized, generic data only) ---- */
 const MOCKUPS = {
   dashboard() {
@@ -233,17 +257,12 @@ const MOCKUPS = {
             </div>
           </div>
         </div>
-        <p class="mockup-cap">Analytics assistant — every figure traced back to its source records</p>
+        <p class="mockup-cap">${esc(MOCKUP_CAPTIONS.flowChat || '')}</p>
       </div>`;
   },
 };
 
-const MOCKUP_CAPTIONS = {
-  dashboard: 'Management console — production overview',
-  stepEditor: 'Procedure editor — compose a product from steps',
-  terminal: 'Shop-floor terminal — guided step execution',
-  insights: 'Analytics dashboard — OEE, where output is lost, and deviations',
-};
+const MOCKUP_CAPTIONS = I18N.captions || {};
 
 function frameBrowser(url, inner) {
   return `<div class="browser">
@@ -307,7 +326,7 @@ function renderProduct(p) {
     <article class="product" id="${esc(p.id)}">
       <header class="product-hero">
         <div class="container">
-          <a class="back-link" href="index.html#products">← Products</a>
+          <a class="back-link" href="${I18N.base}#products">${t('backToProducts')}</a>
           ${p.logo
             ? `<div class="hero-logo"><img src="${esc(p.logo)}" alt="${esc(p.name)}" /></div>`
             : `<h1 class="product-name">${esc(p.name)}</h1>`}
@@ -320,14 +339,14 @@ function renderProduct(p) {
       <div class="container product-body">
         ${p.summary ? `<p class="product-summary">${esc(p.summary)}</p>` : ''}
 
-        ${tiers ? `<div class="subhead">How it works</div><div class="tiers">${tiers}</div>` : ''}
+        ${tiers ? `<div class="subhead">${esc(subhead('howItWorks'))}</div><div class="tiers">${tiers}</div>` : ''}
         ${flow ? `<div class="flow">${flow}</div>` : ''}
 
-        ${caps ? `<div class="subhead">Capabilities</div><div class="cap-grid">${caps}</div>` : ''}
+        ${caps ? `<div class="subhead">${esc(subhead('capabilities'))}</div><div class="cap-grid">${caps}</div>` : ''}
 
-        ${mockups ? `<div class="subhead">Inside the platform</div><div class="mockups">${mockups}</div>` : ''}
+        ${mockups ? `<div class="subhead">${esc(subhead('inside'))}</div><div class="mockups">${mockups}</div>` : ''}
 
-        ${benefits ? `<div class="subhead">Benefits</div><div class="benefits">${benefits}</div>` : ''}
+        ${benefits ? `<div class="subhead">${esc(subhead('benefits'))}</div><div class="benefits">${benefits}</div>` : ''}
       </div>
     </article>`;
 }
@@ -340,13 +359,13 @@ function renderCard(p) {
     : `<div class="pc-icon">${svg(p.icon || 'grid')}</div>
        <h3 class="pc-name">${esc(p.name)}</h3>`;
   return `
-    <a class="product-card" href="product.html?id=${encodeURIComponent(p.id)}">
+    <a class="product-card" href="${I18N.base}product.html?id=${encodeURIComponent(p.id)}">
       ${p.badge ? `<span class="pc-badge">${esc(p.badge)}</span>` : ''}
       ${head}
       ${p.subtitle ? `<div class="pc-sub">${esc(p.subtitle)}</div>` : ''}
       ${p.tagline ? `<p class="pc-tagline">${esc(p.tagline)}</p>` : ''}
       ${tags ? `<div class="tags">${tags}</div>` : ''}
-      <span class="pc-more">Explore ${esc(p.name)} →</span>
+      <span class="pc-more">${t('explore', { name: p.name })}</span>
     </a>`;
 }
 
@@ -355,12 +374,12 @@ function renderNotFound(id) {
   return `
     <section class="section">
       <div class="container" style="text-align:center;max-width:560px;">
-        <div class="subhead" style="margin-top:0;">Product not found</div>
+        <div class="subhead" style="margin-top:0;">${esc(t('notFoundTitle'))}</div>
         <p class="product-summary" style="text-align:center;">
-          ${id ? `No product matches "<strong>${esc(id)}</strong>".` : 'No product was specified.'}
-          It may have moved or been renamed.
+          ${id ? t('notFoundWithId', { id }) : esc(t('notFoundNoId'))}
+          ${esc(t('notFoundHint'))}
         </p>
-        <p style="margin-top:20px;"><a class="btn btn-primary" href="index.html#products">← Back to products</a></p>
+        <p style="margin-top:20px;"><a class="btn btn-primary" href="${I18N.base}#products">${esc(t('notFoundBack'))}</a></p>
       </div>
     </section>`;
 }
