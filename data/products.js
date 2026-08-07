@@ -37,11 +37,11 @@ window.PRODUCTS = [
     id: "industvera",
     icon: "route",
     name: "IndustVera",
-    subtitle: "Digital Production Platform",
-    tagline: "From paper travelers to a connected, self-documenting production line.",
+    subtitle: "Production execution",
+    tagline: "Production execution for traceable manufacturing.",
     summary:
-      "IndustVera is an end-to-end Digital Production Platform that turns a factory floor into a fully digital, quality-proven operation. Engineers design a product's build procedure once — a sequence of steps such as weighing, torqueing, thickness and resistance checks, cooling cycles and certifications — and the platform guides operators through it step-by-step on shop-floor touchscreen terminals connected directly to the machines. Scales, torque wrenches, gauges and cameras feed their readings in automatically, so every measurement is captured without paperwork, every defect is logged, and every finished part carries a complete, tamper-proof production record. Managers set up products, orders, stations, lines and tool calibration from a web console, while a built-in assistant answers everyday questions about production and quality — in plain language, in any language — with instant charts and drill-downs. The result: less paper, fewer errors, full traceability, and a production line that documents itself.",
-    tags: ["Guided production", "Connected machines", "Quality & traceability", "Live analytics"],
+      "IndustVera digitalizes production execution: operator workflows, process steps, traceability, quality controls and shop-floor data capture. Engineers design a product's build procedure once — a sequence of steps such as weighing, torqueing, thickness and resistance checks, cooling cycles and certifications — and the system guides operators through it step-by-step on shop-floor terminals connected directly to the equipment. Scales, torque wrenches, gauges and cameras feed their readings in automatically, so every measurement is captured without paperwork, every defect is logged, and every finished part carries a complete, tamper-proof production record. Managers set up products, orders, stations, lines and tool calibration from a web console, and production and quality data is available for reporting and analysis. The result: less paper, fewer errors, full traceability, and a production line that documents itself.",
+    tags: ["MES", "Production execution", "Workflows", "Traceability", "Quality", "Shop floor"],
     tiers: [
       {
         icon: "monitor",
