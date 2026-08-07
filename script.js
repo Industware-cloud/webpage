@@ -307,7 +307,7 @@ function renderProduct(p) {
     <article class="product" id="${esc(p.id)}">
       <header class="product-hero">
         <div class="container">
-          <a class="back-link" href="index.html#products">← Our work</a>
+          <a class="back-link" href="index.html#products">← Products</a>
           ${p.logo
             ? `<div class="hero-logo"><img src="${esc(p.logo)}" alt="${esc(p.name)}" /></div>`
             : `<h1 class="product-name">${esc(p.name)}</h1>`}
@@ -360,7 +360,7 @@ function renderNotFound(id) {
           ${id ? `No product matches "<strong>${esc(id)}</strong>".` : 'No product was specified.'}
           It may have moved or been renamed.
         </p>
-        <p style="margin-top:20px;"><a class="btn btn-primary" href="index.html#products">← Back to our work</a></p>
+        <p style="margin-top:20px;"><a class="btn btn-primary" href="index.html#products">← Back to products</a></p>
       </div>
     </section>`;
 }

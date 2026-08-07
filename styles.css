@@ -113,6 +113,15 @@ img { display: block; max-width: 100%; }
 /* ---------- Sections ---------- */
 .section { padding: 92px 0; }
 .section-alt { background: var(--paper-2); }
+/* Lead sections (delivered work, products) carry more air than supporting ones. */
+.section-lead { padding: 108px 0; }
+/* Delivered systems read as fewer, larger cards than the capability grid above. */
+#projects .value-grid { grid-template-columns: repeat(2, 1fr); max-width: 940px; margin: 0 auto; }
+/* Quiet sections (R&D) sit below the customer-facing material in the hierarchy. */
+.section-quiet { padding: 68px 0; border-top: 1px solid var(--line); }
+.section-quiet .section-head { margin-bottom: 40px; }
+.section-quiet .section-head h2 { font-size: clamp(24px, 2.6vw, 30px); }
+.section-quiet .section-head p { font-size: 16px; }
 .section-head { max-width: 640px; margin: 0 auto 52px; text-align: center; }
 .section-head h2 { font-size: clamp(28px, 4vw, 40px); font-weight: 800; margin-bottom: 14px; }
 .section-head p { font-size: 18px; color: var(--ink-2); }
@@ -143,6 +152,11 @@ img { display: block; max-width: 100%; }
   box-shadow: var(--shadow-sm); transition: transform .2s, box-shadow .2s, border-color .2s;
 }
 .product-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); border-color: var(--line-2); }
+/* Owned products sit heavier than the capability and project cards above them:
+   two wide cards rather than a partly-filled three-column grid. */
+#products .product-cards { grid-template-columns: repeat(2, 1fr); max-width: 940px; margin: 0 auto; }
+#products .product-card { box-shadow: var(--shadow-md); padding: 36px 34px; }
+#products .product-card:hover { box-shadow: var(--shadow-lg); }
 .pc-icon { width: 54px; height: 54px; border-radius: 14px; margin-bottom: 20px;
   background: linear-gradient(135deg, var(--brand), var(--steel));
   display: flex; align-items: center; justify-content: center; }
@@ -484,7 +498,8 @@ img { display: block; max-width: 100%; }
   .nav-links.open { display: flex; }
   .nav-toggle { display: flex; }
   .value-grid, .tiers, .cap-grid, .approach-grid, .kpis { grid-template-columns: 1fr; }
-  .value-grid.grid-4, .ref-grid, .build-grid { grid-template-columns: 1fr; }
+  .value-grid.grid-4, .ref-grid, .build-grid,
+  #products .product-cards, #projects .value-grid { grid-template-columns: 1fr; }
   .case-facts > div { grid-template-columns: 1fr; gap: 6px; }
   .section { padding: 64px 0; }
   .hero { padding: 76px 0 84px; }
