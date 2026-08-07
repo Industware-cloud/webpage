@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Produkty — IndustVera &amp; IndustFlow | Industware</title>
+  <meta name="description" content="Vlastní produkty Industware pro výrobu: IndustVera pro řízení výroby a dohledatelnost, IndustFlow pro důvěryhodná výrobní data a analytiku." />
+  <link rel="canonical" href="https://industware.com/cs/product.html" />
+  <link rel="alternate" hreflang="en" href="https://industware.com/product.html" />
+  <link rel="alternate" hreflang="de" href="https://industware.com/de/product.html" />
+  <link rel="alternate" hreflang="cs" href="https://industware.com/cs/product.html" />
+  <link rel="alternate" hreflang="x-default" href="https://industware.com/product.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Industware" />
+  <meta property="og:locale" content="cs" />
+  <meta property="og:url" content="https://industware.com/cs/product.html" />
+  <meta property="og:title" content="Průmyslový software pro výrobu | Industware" />
+  <meta property="og:description" content="Výrobní systémy, průmyslové integrace a datové platformy pro výrobu a automotive — a k tomu naše vlastní produkty IndustVera a IndustFlow." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Průmyslový software pro výrobu | Industware" />
+  <meta name="twitter:description" content="Výrobní systémy, průmyslové integrace a datové platformy pro výrobu a automotive — a k tomu naše vlastní produkty IndustVera a IndustFlow." />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- ===== Header / nav (shared with home) ===== -->
+  <header class="site-header" id="top">
+    <div class="container nav">
+      <a class="brand" href="/cs/" aria-label="Industware — úvodní stránka">
+        <img src="/assets/logo.svg" alt="Industware" height="34" />
+      </a>
+      <nav class="nav-links" aria-label="Hlavní navigace">
+        <a href="/cs/#capabilities">Co umíme</a>
+        <a href="/cs/#projects">Projekty</a>
+        <a href="/cs/#products">Produkty</a>
+        <a href="/cs/#building">Vyvíjíme</a>
+        <a class="nav-cta" href="/cs/#contact">Kontakt</a>
+        <span class="lang-switch" role="group" aria-label="Jazyk">
+          <a class="lang-link" href="/" lang="en" hreflang="en">EN</a>
+          <a class="lang-link" href="/de/" lang="de" hreflang="de">DE</a>
+          <a class="lang-link is-current" href="/cs/" lang="cs" hreflang="cs" aria-current="true">CS</a>
+        </span>
+      </nav>
+      <button class="nav-toggle" aria-label="Přepnout navigaci" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Product detail is rendered here from the locale product data by ?id= -->
+    <div id="product-detail"></div>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-inner">
+        <h2>Řešíte něco v průmyslovém softwaru?</h2>
+        <p>Ať potřebujete výrobní systém, integraci, lepší provozní data nebo specializovanou průmyslovou aplikaci — napište nám, co chcete zlepšit.</p>
+        <a class="btn btn-primary btn-lg" href="mailto:hello@industware.cloud">Probrat projekt</a>
+        <p class="contact-note">Zajímá vás IndustVera nebo IndustFlow? Rádi probereme i nasazení produktu — <a href="mailto:hello@industware.cloud">hello@industware.cloud</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="/cs/"><img src="/assets/logo.svg" alt="Industware" height="26" /></a>
+        <p class="footer-locations"><span data-icon="pin"></span> Industware, s.r.o (Česká republika) &amp; Industware UG (Německo)</p>
+      </div>
+      <p class="footer-copy">© <span id="year"></span> Industware. Všechna práva vyhrazena.</p>
+    </div>
+  </footer>
+
+  <script src="/data/products.cs.js"></script>
+  <script src="/script.js"></script>
+</body>
+</html>
