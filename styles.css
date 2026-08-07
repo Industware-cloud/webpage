@@ -117,8 +117,12 @@ img { display: block; max-width: 100%; }
 .section-head h2 { font-size: clamp(28px, 4vw, 40px); font-weight: 800; margin-bottom: 14px; }
 .section-head p { font-size: 18px; color: var(--ink-2); }
 
-/* ---------- What-we-do value cards ---------- */
+/* ---------- Capability / value cards ---------- */
+.section-head.wide { max-width: 760px; }
 .value-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+/* four capabilities across — order matters, so they stay in one row on desktop */
+.value-grid.grid-4 { grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.value-grid.grid-4 .value-card { padding: 28px 24px; }
 .value-card {
   background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 32px 28px; box-shadow: var(--shadow-sm); transition: transform .2s, box-shadow .2s;
@@ -445,6 +449,7 @@ img { display: block; max-width: 100%; }
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {
   .value-grid, .tiers, .cap-grid, .approach-grid { grid-template-columns: 1fr 1fr; }
+  .value-grid.grid-4 { grid-template-columns: 1fr 1fr; }
   .mockups, .benefits { grid-template-columns: 1fr; }
 }
 @media (max-width: 720px) {
@@ -454,6 +459,7 @@ img { display: block; max-width: 100%; }
   .nav-links.open { display: flex; }
   .nav-toggle { display: flex; }
   .value-grid, .tiers, .cap-grid, .approach-grid, .kpis { grid-template-columns: 1fr; }
+  .value-grid.grid-4 { grid-template-columns: 1fr; }
   .section { padding: 64px 0; }
   .hero { padding: 76px 0 84px; }
   .flow-step::after { display: none; }
