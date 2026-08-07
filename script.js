@@ -157,19 +157,19 @@ const MOCKUPS = {
       </div>`;
   },
 
-  /* IndustFlow — intelligence dashboard: OEE hero, loss breakdown, insight feed */
+  /* IndustFlow — analytics dashboard: OEE hero, loss breakdown, deviation feed */
   insights() {
     return frameBrowser("app.industflow.cloud/insights", `
       <div class="app">
         <aside class="app-side flow">
           <div class="app-logo"><span class="lm flow"></span> IndustFlow</div>
           <ul class="app-nav">
-            <li class="active">Insights</li><li>Performance</li><li>Quality</li>
-            <li>Predictions</li><li>Actions</li>
+            <li class="active">Overview</li><li>Performance</li><li>Quality</li>
+            <li>Downtime</li><li>Sources</li>
           </ul>
         </aside>
         <div class="app-main">
-          <div class="app-title">Plant intelligence — this shift</div>
+          <div class="app-title">Plant performance — this shift</div>
           <div class="flow-top">
             <div class="oee">
               <div class="oee-ring" style="--pct:82">
@@ -189,29 +189,29 @@ const MOCKUPS = {
           <div class="insight-feed">
             <div class="insight sev-warn">
               <span class="ins-dot"></span>
-              <div><strong>Line 3 losing ~7% to micro-stops</strong>
-                <span class="ins-cause">Likely cause: infeed jams after changeover</span></div>
-              <span class="ins-tag">Root cause</span>
+              <div><strong>Line 3 losing 7.2% to micro-stops</strong>
+                <span class="ins-cause">Concentrated in the two hours after each changeover</span></div>
+              <span class="ins-tag">Deviation</span>
             </div>
             <div class="insight sev-pred">
               <span class="ins-dot"></span>
-              <div><strong>Bearing wear trending up on Line 1</strong>
-                <span class="ins-cause">Predicted stoppage risk in ~3 days</span></div>
-              <span class="ins-tag">Predict</span>
+              <div><strong>Line 1 quality holds up 3× vs. last week</strong>
+                <span class="ins-cause">Traced to 42 records on the night shift</span></div>
+              <span class="ins-tag">Trend</span>
             </div>
           </div>
         </div>
       </div>`);
   },
 
-  /* IndustFlow — assistant that recommends the next best action */
+  /* IndustFlow — analytics assistant answering from the trusted data model */
   flowChat() {
     return `
       <div class="mockup">
         <div class="chat">
           <div class="chat-head flow">
             <span class="ci">${svg('spark')}</span>
-            <div><h4>Ask IndustFlow</h4><p>Intelligence assistant</p></div>
+            <div><h4>Ask IndustFlow</h4><p>Analytics assistant</p></div>
           </div>
           <div class="chat-body">
             <div class="msg user">Why is Line 3 behind target today?</div>
@@ -227,13 +227,13 @@ const MOCKUPS = {
               </table>
               <div class="reco">
                 <span class="reco-icon">${svg('check')}</span>
-                <div><strong>Recommended action</strong>
-                  <span>Adjust infeed guide after changeover — est. +5% output on this shift.</span></div>
+                <div><strong>Based on</strong>
+                  <span>318 downtime records and 12 changeovers on Line 3 — open the underlying data.</span></div>
               </div>
             </div>
           </div>
         </div>
-        <p class="mockup-cap">Intelligence assistant — insight, cause and next best action</p>
+        <p class="mockup-cap">Analytics assistant — every figure traced back to its source records</p>
       </div>`;
   },
 };
@@ -242,7 +242,7 @@ const MOCKUP_CAPTIONS = {
   dashboard: 'Management console — production overview',
   stepEditor: 'Procedure editor — compose a product from steps',
   terminal: 'Shop-floor terminal — guided step execution',
-  insights: 'Intelligence dashboard — losses, root causes and predictions',
+  insights: 'Analytics dashboard — OEE, where output is lost, and deviations',
 };
 
 function frameBrowser(url, inner) {
