@@ -250,7 +250,8 @@ img { display: block; max-width: 100%; }
 
 /* ---------- Mockups ("screenshots") ---------- */
 .mockups { display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; }
-.mockup { }
+.mockup { min-width: 0; overflow-x: auto; }
+.mockup .browser { min-width: 420px; }
 .mockup-cap { text-align: center; font-size: 14px; color: var(--ink-3); margin-top: 14px; }
 
 /* Browser frame */
