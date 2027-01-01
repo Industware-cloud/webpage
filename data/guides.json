@@ -1,0 +1,74 @@
+{
+  "mes-erp-integration": {
+    "title": "Connecting MES and ERP production orders",
+    "intro": "An ERP order can cover several shop-floor runs. When the MES splits a run or reports rework, totals can diverge even if both systems are correct.",
+    "sections": [
+      ["Follow one order through both systems", "Choose an order with a partial completion. Compare the ERP order and operation numbers with the execution IDs, quantities and completion times in the MES. Agree which system owns each status change."],
+      ["Test the exceptions", "Replay a duplicate completion, a cancellation and a late correction in a test environment. Check that each accepted part contributes once and that the original records remain traceable."],
+      ["Start with read-only reconciliation", "IndustFlow can map source data into a common manufacturing model. A useful first deliverable is a list of unmatched runs that production planners can verify before any write-back is considered."]
+    ]
+  },
+  "machine-connectivity": {
+    "title": "Connecting legacy machines to production software",
+    "intro": "A scale reading is useful for traceability when the production system can identify the part, station and operation that produced it.",
+    "sections": [
+      ["Check the equipment interface", "Start with the model, available interface documentation and one example reading. Identify the unit, resolution, device status and whether a reading is final or still changing."],
+      ["Associate the result with a part", "Define when the operator selects the part and when the station accepts a result. A repeated transmission must not be mistaken for the measurement of the next part."],
+      ["Validate one station", "Compare captured values with the device display and the existing record. Include a disconnected device and an interrupted operation in the acceptance test. Industware can integrate the capture step with existing production software or IndustVera."]
+    ]
+  },
+  "production-traceability": {
+    "title": "Production traceability and digital operator guidance",
+    "intro": "When a quality engineer investigates a returned part, the production record should show which operations were performed and which measurements supported acceptance.",
+    "sections": [
+      ["Define the required evidence", "Select one product variant and list the mandatory steps, readings and quality checks. Decide how to identify each part and how operators should record a failed or repeated step."],
+      ["Guide operators at the station", "IndustVera presents the configured procedure on shop-floor terminals. Connected equipment can supply readings directly while the operator records defects during execution."],
+      ["Test retrieval", "Pick a completed part and reconstruct its sequence of operations from the stored record. Repeat with a rejected part and check whether quality staff can explain the decision without consulting paper notes."]
+    ]
+  },
+  "industrial-data-analytics": {
+    "title": "Manufacturing KPIs from MES, ERP and quality data",
+    "intro": "Two shift reports can disagree because one counts rejected inspections and the other counts rejected parts. A shared definition makes the difference visible.",
+    "sections": [
+      ["Define one metric", "For a first-pass yield pilot, agree which units qualify, how to treat rework and where a shift ends. Document how orders and inspection records identify the same unit."],
+      ["Connect the source records", "IndustFlow maps data from databases, APIs and files into a consistent manufacturing model. The same calculation can then be applied across shifts, with the underlying records available for investigation."],
+      ["Check the calculation", "Select a shift with a known discrepancy and reconcile the numerator and denominator against the original records. Resolve missing links before extending the report to another line."]
+    ]
+  },
+  "open-protocol": {
+    "title": "Open Protocol integration for tightening tools",
+    "intro": "A tightening controller can report a successful cycle while the production system still lacks evidence that the correct joint on the correct part was tightened.",
+    "sections": [
+      ["Identify the controller and job", "Check the controller model, supported Open Protocol messages and an example result. Identify the fields available for the program, tightening result, torque, angle and status."],
+      ["Connect the result to the operation", "Agree how the station selects a job and associates incoming results with a part and fastening position. Define how to handle retries and duplicate result messages."],
+      ["Verify the recorded sequence", "Compare a test run with the controller history, including a failed tightening and a retry. Industware integrates result capture and validation with production workflows."]
+    ]
+  },
+  "plastics": {
+    "title": "MES for technical plastics manufacturing",
+    "intro": "For a line producing several variants of a technical plastic component, each variant can require a different sequence of manual steps and measurements.",
+    "sections": [
+      ["Choose a representative operation", "Start where staff currently copy a measurement into a paper record. Define the product variant, inspection step, instrument and part identifier needed to retrieve that result later."],
+      ["Connect execution and quality", "IndustVera can guide the operator through the procedure and capture readings from connected equipment. Industware also integrates individual stations with existing manufacturing systems."],
+      ["Review a real production example", "At Elkamet, shop-floor terminals guide operators through production steps. Equipment readings and quality documentation become part of the production record."]
+    ]
+  },
+  "ai-quality-investigation": {
+    "title": "AI-assisted quality investigation in manufacturing",
+    "intro": "Industware is developing agents to support quality investigations. The current IndustFlow foundation connects operational data and computes reproducible KPIs.",
+    "sections": [
+      ["Begin with a documented deviation", "Choose a past defect for which the quality team knows the investigation outcome. Identify which production records, measurements and inspection results were available when the issue appeared."],
+      ["Separate evidence from hypotheses", "A proposed agent should link findings to records, identify gaps and flag alternative explanations. A change in one machine parameter alone does not establish a cause."],
+      ["Evaluate before operational use", "A pilot could compare agent findings with the completed investigation and check whether the agent identifies missing evidence. These agent capabilities are in development."]
+    ]
+  },
+  "elkamet": {
+    "title": "Production execution at Elkamet",
+    "intro": "Elkamet manufactures technical plastic components. Industware production software runs daily on its production lines, guiding operators and recording quality evidence.",
+    "sections": [
+      ["The production requirement", "Operators needed a consistent way to perform production steps and document measurements across stations. Quality evidence had to follow each part through production."],
+      ["At the station", "Shop-floor terminals guide operators step by step. Connected measurement equipment supplies readings directly to the production record."],
+      ["The resulting record", "Operators log defects and quality documentation as production takes place. Production staff can trace the steps and captured measurements for each part."]
+    ]
+  }
+}
