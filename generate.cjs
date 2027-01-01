@@ -98,6 +98,11 @@ for(const [key,content] of [['cards',products.map(renderCard).join('')],['soluti
   home = home.slice(0,home.indexOf(start)+start.length)+'\n          '+content.trim()+'\n          '+home.slice(home.indexOf(end));
 }
 save('index.html',home);
+save('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls.map(url=>`  <url><loc>${url}</loc></url>`).join('\n')}
+</urlset>
+`);
 save('product.html',`<!DOCTYPE html>
 ${marker}
 <html lang="en">
