@@ -309,7 +309,7 @@ function renderProduct(p) {
         <div class="container">
           <a class="back-link" href="index.html#products">← Products</a>
           ${p.logo
-            ? `<div class="hero-logo"><img src="${esc(p.logo)}" alt="${esc(p.name)}" /></div>`
+            ? `<h1 class="hero-logo"><img src="${esc(p.logo)}" alt="${esc(p.name)}" /></h1>`
             : `<h1 class="product-name">${esc(p.name)}</h1>`}
           ${p.subtitle ? `<div class="product-sub">${esc(p.subtitle)}</div>` : ''}
           ${p.tagline ? `<p class="product-tagline">${esc(p.tagline)}</p>` : ''}
@@ -340,7 +340,7 @@ function renderCard(p) {
     : `<div class="pc-icon">${svg(p.icon || 'grid')}</div>
        <h3 class="pc-name">${esc(p.name)}</h3>`;
   return `
-    <a class="product-card" href="product.html?id=${encodeURIComponent(p.id)}">
+    <a class="product-card" href="${encodeURIComponent(p.id)}.html">
       ${p.badge ? `<span class="pc-badge">${esc(p.badge)}</span>` : ''}
       ${head}
       ${p.subtitle ? `<div class="pc-sub">${esc(p.subtitle)}</div>` : ''}
@@ -350,27 +350,10 @@ function renderCard(p) {
     </a>`;
 }
 
-/* ---- "Product not found" fallback for a bad ?id= ---- */
-function renderNotFound(id) {
-  return `
-    <section class="section">
-      <div class="container" style="text-align:center;max-width:560px;">
-        <div class="subhead" style="margin-top:0;">Product not found</div>
-        <p class="product-summary" style="text-align:center;">
-          ${id ? `No product matches "<strong>${esc(id)}</strong>".` : 'No product was specified.'}
-          It may have moved or been renamed.
-        </p>
-        <p style="margin-top:20px;"><a class="btn btn-primary" href="index.html#products">← Back to products</a></p>
-      </div>
-    </section>`;
-}
+// The same catalogue renderers are used by the static generator.
+if (typeof module !== 'undefined') module.exports = { renderProduct, renderCard, esc };
 
-function getParam(name) {
-  return new URLSearchParams(window.location.search).get(name);
-}
-
-/* ---- Boot ---- */
-document.addEventListener('DOMContentLoaded', () => {
+if (typeof document !== 'undefined') document.addEventListener('DOMContentLoaded', () => {
   // Year in footer
   const y = document.getElementById('year');
   if (y) y.textContent = String(new Date().getFullYear());
@@ -379,29 +362,6 @@ document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('[data-icon]').forEach(el => {
     el.innerHTML = svg(el.getAttribute('data-icon'));
   });
-
-  const products = Array.isArray(window.PRODUCTS) ? window.PRODUCTS : [];
-
-  // Home page: render the grid of product cards
-  const grid = document.getElementById('products-grid');
-  if (grid) {
-    grid.innerHTML = products.map(renderCard).join('');
-  }
-
-  // Product page: render the full detail for ?id=<slug>
-  const detail = document.getElementById('product-detail');
-  if (detail) {
-    const id = getParam('id');
-    const product = products.find(p => p.id === id) || (!id ? products[0] : null);
-    if (product) {
-      detail.innerHTML = renderProduct(product);
-      document.title = `${product.name} — Industware`;
-      const meta = document.querySelector('meta[name="description"]');
-      if (meta && product.tagline) meta.setAttribute('content', product.tagline);
-    } else {
-      detail.innerHTML = renderNotFound(id);
-    }
-  }
 
   // Mobile nav toggle
   const toggle = document.querySelector('.nav-toggle');

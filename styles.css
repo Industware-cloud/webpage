@@ -250,7 +250,8 @@ img { display: block; max-width: 100%; }
 
 /* ---------- Mockups ("screenshots") ---------- */
 .mockups { display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; }
-.mockup { }
+.mockup { min-width: 0; overflow-x: auto; }
+.mockup .browser { min-width: 420px; }
 .mockup-cap { text-align: center; font-size: 14px; color: var(--ink-3); margin-top: 14px; }
 
 /* Browser frame */
@@ -508,3 +509,12 @@ img { display: block; max-width: 100%; }
   .app { grid-template-columns: 1fr; }
   .app-side { display: none; }
 }
+
+/* Solution guides and German overview */
+.guide { max-width: 800px; padding-block: clamp(44px, 7vw, 88px); overflow-wrap: anywhere; }
+.guide h1 { font-size: clamp(32px, 5vw, 52px); margin: 18px 0 24px; }
+.guide h2 { font-size: clamp(22px, 3vw, 28px); margin: 36px 0 10px; }
+.guide p { color: var(--ink-2); font-size: 18px; margin-bottom: 18px; }
+.guide a:not(.btn) { color: var(--brand-dark); text-decoration: underline; text-underline-offset: 3px; }
+.guide .btn { margin-top: 20px; }
+.guide-header { display: flex; justify-content: space-between; align-items: center; padding-block: 18px; }

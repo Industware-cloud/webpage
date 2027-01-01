@@ -1,15 +1,15 @@
 /*
  * Industware product catalogue — the extension point for this site.
  *
- * To add a product, append one object to the PRODUCTS array below. No other
- * file needs to change: script.js renders one product block per entry and the
+ * To add a product, append one object to the PRODUCTS array below. Run
+ * node generate.cjs afterwards. script.js renders one product block per entry and the
  * layout/design come from styles.css. See README.md → "Add a product".
  *
  * Each product gets BOTH a card on the home page (index.html) AND its own
- * detail page at product.html?id=<id> — automatically, from this one entry.
+ * detail page at <id>.html — automatically, from this one entry.
  *
  * Fields:
- *   id           unique slug (used in the URL: product.html?id=<id>)
+ *   id           unique slug (used in the URL: <id>.html)
  *   icon         icon key (see ICONS in script.js) shown on the home-page card
  *                when no `logo` is set
  *   logo         optional path to a product logo (SVG/PNG); shown on the card
@@ -32,9 +32,11 @@
  * Icons are inline-SVG keys resolved in script.js (ICONS map). Use any existing
  * key, or add a new path there.
  */
-window.PRODUCTS = [
+module.exports = [
   {
     id: "industvera",
+    title: "IndustVera MES | Operator guidance and production traceability",
+    description: "Guide operators through production steps and capture measurements, defects and quality records for each part with IndustVera MES.",
     icon: "route",
     name: "IndustVera",
     subtitle: "Production execution",
@@ -89,6 +91,8 @@ window.PRODUCTS = [
 
   {
     id: "industflow",
+    title: "IndustFlow | Industrial data integration and manufacturing KPIs",
+    description: "Connect MES, ERP, databases, files and APIs in one manufacturing data model. Trace production KPIs to their source records with IndustFlow.",
     icon: "spark",
     logo: "assets/industflow-logo.svg",
     badge: "New",

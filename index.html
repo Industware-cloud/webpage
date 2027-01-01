@@ -3,16 +3,31 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Industrial Software for Manufacturing | Industware</title>
+  <title>MES Software &amp; Industrial Data Integration | Industware</title>
   <meta name="description" content="Industware builds industrial software for manufacturing and automotive operations: MES and production execution systems, machine and MES/ERP integration, and manufacturing data and production analytics." />
+  <link rel="alternate" hreflang="de" href="https://industware.com/de.html" />
+  <link rel="alternate" hreflang="en" href="https://industware.com/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://industware.com/#organization",
+    "name": "Industware",
+    "url": "https://industware.com/",
+    "logo": "https://industware.com/assets/logo.svg",
+    "email": "hello@industware.cloud",
+    "areaServed": ["Germany", "Czechia"],
+    "knowsAbout": ["Manufacturing execution systems", "Industrial data integration", "Production traceability"]
+  }
+  </script>
   <link rel="canonical" href="https://industware.com/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Industware" />
   <meta property="og:url" content="https://industware.com/" />
-  <meta property="og:title" content="Industrial Software for Manufacturing | Industware" />
+  <meta property="og:title" content="MES Software &amp; Industrial Data Integration | Industware" />
   <meta property="og:description" content="Production systems, industrial integrations and data platforms for manufacturers and automotive operations — plus our own products, IndustVera and IndustFlow." />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Industrial Software for Manufacturing | Industware" />
+  <meta name="twitter:title" content="MES Software &amp; Industrial Data Integration | Industware" />
   <meta name="twitter:description" content="Production systems, industrial integrations and data platforms for manufacturers and automotive operations — plus our own products, IndustVera and IndustFlow." />
   <meta name="business-profile-verification" content="Ae3FUHPO4G0nJg2QY3DvSSju9yn5IohPsZQwR-mfx5s">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
@@ -32,7 +47,8 @@
         <a href="#capabilities">Capabilities</a>
         <a href="#projects">Projects</a>
         <a href="#products">Products</a>
-        <a href="#building">Building</a>
+        <a href="#solutions">Solutions</a>
+        <a href="de.html" lang="de" hreflang="de">Deutsch</a>
         <a class="nav-cta" href="#contact">Contact</a>
       </nav>
       <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
@@ -46,11 +62,11 @@
     <section class="hero">
       <div class="container hero-inner">
         <p class="eyebrow">Industrial software for manufacturing and automotive</p>
-        <h1>Software for the systems that run industrial operations.</h1>
+        <h1>MES software and industrial data integration for manufacturers.</h1>
         <p class="hero-sub">
-          We build production systems, industrial integrations and data platforms for
-          manufacturers and automotive operations — from machines and shop-floor
-          workflows to MES, ERP, analytics and applied AI.
+          We build manufacturing execution systems (MES) and connect machines, MES and ERP
+          systems for manufacturers in Germany and Czechia. We help production teams
+          trace parts, capture measurements and analyse production data.
         </p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#contact">Discuss a project</a>
@@ -127,6 +143,37 @@
       </div>
     </section>
 
+    <section class="section section-alt" id="solutions">
+      <div class="container">
+        <div class="section-head"><h2>Manufacturing solutions</h2></div>
+        <div class="value-grid">
+          <!-- solutions:start -->
+          <a class="value-card" href="mes-erp-integration.html">
+            <h3>Connecting MES and ERP production orders →</h3><p>An ERP order can cover several shop-floor runs. When the MES splits a run or reports rework, totals can diverge even if both systems are correct.</p>
+          </a>
+          <a class="value-card" href="machine-connectivity.html">
+            <h3>Connecting legacy machines to production software →</h3><p>A scale reading is useful for traceability when the production system can identify the part, station and operation that produced it.</p>
+          </a>
+          <a class="value-card" href="production-traceability.html">
+            <h3>Production traceability and digital operator guidance →</h3><p>When a quality engineer investigates a returned part, the production record should show which operations were performed and which measurements supported acceptance.</p>
+          </a>
+          <a class="value-card" href="industrial-data-analytics.html">
+            <h3>Manufacturing KPIs from MES, ERP and quality data →</h3><p>Two shift reports can disagree because one counts rejected inspections and the other counts rejected parts. A shared definition makes the difference visible.</p>
+          </a>
+          <a class="value-card" href="open-protocol.html">
+            <h3>Open Protocol integration for tightening tools →</h3><p>A tightening controller can report a successful cycle while the production system still lacks evidence that the correct joint on the correct part was tightened.</p>
+          </a>
+          <a class="value-card" href="plastics.html">
+            <h3>MES for technical plastics manufacturing →</h3><p>For a line producing several variants of a technical plastic component, each variant can require a different sequence of manual steps and measurements.</p>
+          </a>
+          <a class="value-card" href="ai-quality-investigation.html">
+            <h3>AI-assisted quality investigation in manufacturing →</h3><p>Industware is developing agents to support quality investigations. The current IndustFlow foundation connects operational data and computes reproducible KPIs.</p>
+          </a>
+          <!-- solutions:end -->
+        </div>
+      </div>
+    </section>
+
     <!-- ===== Products / Our work (rendered from data/products.js) ===== -->
     <section class="section section-alt" id="products">
       <div class="container">
@@ -135,7 +182,25 @@
           <p>Two products we build and ship, alongside customer-specific engineering.</p>
         </div>
         <div id="products-grid" class="product-cards">
-          <!-- product cards injected by script.js -->
+          <!-- cards:start -->
+          <a class="product-card" href="industvera.html">
+
+      <div class="pc-icon"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="6" cy="19" r="2.5" stroke-width="2" fill="none"/><circle cx="18" cy="5" r="2.5" stroke-width="2" fill="none"/><path d="M8.5 19H14a3 3 0 0 0 0-6h-4a3 3 0 0 1 0-6h5.5" stroke-width="2" fill="none" stroke-linecap="round"/></svg></div>
+       <h3 class="pc-name">IndustVera</h3>
+      <div class="pc-sub">Production execution</div>
+      <p class="pc-tagline">Production execution for traceable manufacturing.</p>
+      <div class="tags"><span class="tag">MES</span><span class="tag">Production execution</span><span class="tag">Workflows</span><span class="tag">Traceability</span></div>
+      <span class="pc-more">Explore IndustVera →</span>
+    </a>
+    <a class="product-card" href="industflow.html">
+      <span class="pc-badge">New</span>
+      <div class="pc-logo"><img src="assets/industflow-logo.svg" alt="IndustFlow" /></div>
+      <div class="pc-sub">Manufacturing data &amp; analytics platform</div>
+      <p class="pc-tagline">Trusted operational data for manufacturing analytics and AI.</p>
+      <div class="tags"><span class="tag">Data integration</span><span class="tag">Manufacturing data model</span><span class="tag">Deterministic KPIs</span><span class="tag">Operational analytics</span></div>
+      <span class="pc-more">Explore IndustFlow →</span>
+    </a>
+          <!-- cards:end -->
         </div>
       </div>
     </section>
@@ -202,6 +267,7 @@
                 <dd>In daily use on real production lines.</dd>
               </div>
             </dl>
+            <p><a class="ref-link" href="elkamet.html">Read the Elkamet case study →</a></p>
             <a class="ref-link" href="https://www.elkamet.com/en/" target="_blank" rel="noopener">
               <span data-icon="globe"></span> elkamet.com →
             </a>
@@ -273,7 +339,6 @@
     </div>
   </footer>
 
-  <script src="data/products.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

@@ -1,59 +1,25 @@
 # Industware presentation site
 
-A single-page static site presenting **Industware** — an industrial software
-company building customer-specific production systems and integrations for
-manufacturing and automotive operations, and developing its own products:
-**IndustVera** (production execution) and **IndustFlow** (manufacturing data
-and analytics).
+GitHub Pages serves the committed HTML directly. No server runtime or deployment changes are needed.
 
-No build step, no framework, no server-side code — just static HTML/CSS/JS.
+## Updating the site
 
-## Preview
+Use Node.js 22+ from the repository root. No npm dependencies are required.
 
-Open `index.html` directly in a browser, or serve the folder:
+1. Edit company content in `index.html` outside the generated cards and solutions markers.
+2. Edit products in `data/products.js` and solution guides, the customer reference or German overview in `data/guides.json`.
+3. Run `node generate.cjs` to refresh the cards, individual pages, compatibility page and sitemap. Commit the generated files along with their sources. Remove obsolete HTML manually if retiring a slug.
+4. Run `node generate.cjs --check` to detect stale output and preview using `python3 -m http.server 8080`.
 
-```bash
-npx serve .
-# or
-python3 -m http.server 8080
-```
-
-Then visit the printed URL (e.g. http://localhost:8080).
-
-## Structure
-
-Two pages, one shared design and one shared data file:
-
-```
-industware-site/
-  index.html        Company home page: hero, #capabilities, #projects,
-                    #products (a grid of product CARDS in #products-grid),
-                    #model, #references, #building, #contact.
-  product.html      Product DETAIL template. Renders one product based on the
-                    ?id=<slug> in the URL, e.g. product.html?id=industvera.
-  styles.css        Design system, layout, cards, and all mockup/device frames.
-  script.js         Icons, nav, the card renderer, and the detail renderer.
-  data/products.js  The product catalogue — THE EXTENSION POINT (see below).
-  assets/           logo.svg (Industware company mark), favicon.svg,
-                    industflow-logo.svg (and any other product logos).
-```
-
-> **Logos:** `assets/logo.svg` and `assets/industflow-logo.svg` are clean vector
-> re-creations of the brand marks. If you have the official logo files, just
-> replace these two (keep the same filenames) — no code change needed.
-
-Each product automatically gets **both** a card on the home page and its own
-detail page at `product.html?id=<id>`. There is no per-product HTML file to copy.
+Each product has a static `<id>.html` URL. Old `product.html?id=<id>` bookmarks redirect in JavaScript and display a list of product links when scripting is disabled. The generator uses the shared renderers in `script.js`. Keep the canonical host consistent with CNAME and robots.txt.
 
 ## Add a product
 
-Everything about a product lives in **`data/products.js`**. To add one, append an
-object to the `window.PRODUCTS` array — no other file needs to change. A card
-appears on the home page and the detail page starts working immediately.
+Append an object to the exported array in `data/products.js` and regenerate. Supply a short page title and a search description for the new product.
 
 ```js
 {
-  id: "my-product",                 // unique slug → product.html?id=my-product
+  id: "my-product",                 // unique slug → my-product.html
   icon: "route",                    // card icon when no `logo` is set (see ICONS)
   logo: "assets/my-logo.svg",       // optional — logo shown instead of icon+name
   badge: "New",                     // optional — small label on the card
@@ -76,9 +42,7 @@ appears on the home page and the detail page starts working immediately.
 }
 ```
 
-Every field is optional except `id` and `name`; sections whose data is omitted
-are simply not rendered. A bad or missing `?id=` shows a friendly "not found"
-message with a link back to the home page.
+Use unique lowercase slugs containing letters, digits and hyphens. Include a name for each product.
 
 ### Writing style
 
@@ -116,5 +80,4 @@ product's `mockups` array.
   of `styles.css`.
 - Chart/KPI colors use a colorblind-safe data palette validated with the
   `dataviz` skill's palette validator.
-- **No customer or third-party names** appear anywhere — the mockups use generic
-  placeholder data only (Product A, Line 1, Station 04, etc.).
+- Use generic placeholder data in all product mockups.
