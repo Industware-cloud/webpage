@@ -1,0 +1,93 @@
+{
+  "title": "IndustVera MES – Werkerführung und Rückverfolgbarkeit",
+  "description": "IndustVera MES führt durch die Fertigung und dokumentiert Messwerte, Fehler und Qualitätsnachweise für jedes Teil.",
+  "subtitle": "Fertigungssteuerung",
+  "tagline": "Jedes Teil vom ersten Arbeitsschritt bis zur Freigabe zurückverfolgen.",
+  "summary": "IndustVera digitalisiert die Abläufe an der Linie, die Qualitätsprüfung und die Erfassung von Fertigungsdaten. In der Webanwendung legen Ihre Fachleute einmalig fest, wie ein Produkt entsteht. Dazu gehören etwa Wiegen, Verschrauben, Dicken- und Widerstandsmessungen, Kühlzyklen und Freigaben. Terminals führen die Werker durch die einzelnen Schritte. Waagen, Drehmomentschlüssel, Messgeräte und Kameras übertragen ihre Ergebnisse automatisch. Das System dokumentiert Messungen und Fehler für jedes Teil in einem vollständigen, manipulationssicheren Fertigungsprotokoll. Die Produktionsleitung verwaltet Produkte, Aufträge, Stationen, Linien und Werkzeugkalibrierungen zentral. Produktions- und Qualitätsdaten stehen für Berichte und Analysen bereit. So sinken Papieraufwand und Fehlerrisiko, und jedes Teil bleibt rückverfolgbar.",
+  "tags": [
+    "MES",
+    "Fertigungssteuerung",
+    "Arbeitsabläufe",
+    "Rückverfolgbarkeit",
+    "Qualität",
+    "Fertigung"
+  ],
+  "tiers": [
+    {
+      "name": "Webanwendung",
+      "text": "Technik und Qualitätssicherung erstellen Arbeitspläne. Die Produktionsleitung steuert den Tagesbetrieb."
+    },
+    {
+      "name": "Zentrale Plattform",
+      "text": "Hier laufen Produkte, Aufträge und Ergebnisse zusammen. Maschinen und Bedienoberflächen tauschen Daten in Echtzeit aus."
+    },
+    {
+      "name": "Fertigungsterminal",
+      "text": "Ein robuster Touchscreen führt durch den Ablauf und liest die angeschlossenen Maschinen aus."
+    }
+  ],
+  "flow": [
+    {
+      "title": "Planen",
+      "text": "Die Arbeitsvorbereitung legt die Gruppen und Schritte eines Arbeitsplans einmalig in der Webanwendung fest."
+    },
+    {
+      "title": "Ausführen",
+      "text": "Die Bedienperson scannt das Produkt am Terminal und folgt den Schritten in der vorgegebenen Reihenfolge."
+    },
+    {
+      "title": "Messen",
+      "text": "Waagen, Drehmomentschlüssel und Messgeräte übertragen jeden Messwert automatisch."
+    },
+    {
+      "title": "Nachweisen",
+      "text": "Fehler und Zertifikate werden sofort erfasst. Für jedes fertige Teil liegt ein vollständiges, manipulationssicheres Protokoll vor."
+    }
+  ],
+  "capabilities": [
+    {
+      "title": "Arbeitspläne erstellen",
+      "text": "Kombinieren Sie wiederverwendbare Schritte zum Wiegen, Verschrauben, Messen von Dicke und Widerstand, Kühlen, Prüfen und Bestätigen."
+    },
+    {
+      "title": "Maschinen anbinden",
+      "text": "Waagen, Drehmomentschlüssel, Messgeräte und Kameras liefern Ergebnisse direkt. Ablesen und Abtippen entfallen."
+    },
+    {
+      "title": "Stationen, Linien und Schichten",
+      "text": "Bilden Sie Stationen, Stationstypen, Linien und Schichten mit den jeweiligen Rezepturen ab."
+    },
+    {
+      "title": "Werkzeuge und Prüfmittel kalibrieren",
+      "text": "Verwalten Sie Werkzeugtypen, Kalibriertermine und interne Prüfungen. Bei Toleranzüberschreitungen sperrt das System das Werkzeug."
+    },
+    {
+      "title": "Aufträge und Materialien",
+      "text": "Verwalten Sie Fertigungsaufträge und Materialien und verfolgen Sie jedes zugehörige Teil entlang der Linie."
+    },
+    {
+      "title": "Qualitätsmanagement",
+      "text": "Erfassen Sie Fehler nach Fehlercode, führen Sie Qualitätsprüfungen durch und ordnen Sie Zertifikate den fertigen Teilen zu."
+    },
+    {
+      "title": "Bestehende Systeme einbinden",
+      "text": "Aufträge und Produktdaten werden mit den vorhandenen Unternehmenssystemen abgeglichen. So arbeiten Verwaltung und Fertigung mit denselben Daten."
+    },
+    {
+      "title": "Fragen zur Produktion",
+      "text": "Stellen Sie Fragen zu Fertigung und Qualität in Ihrer Sprache. Der Assistent liefert Antworten, Diagramme und Detailansichten."
+    },
+    {
+      "title": "Sprachen und Änderungsverlauf",
+      "text": "Ihre Teams arbeiten in ihrer Sprache. Aktionen bleiben einzelnen Personen zugeordnet und gespeicherte Ansichten lassen sich wiederverwenden."
+    }
+  ],
+  "benefits": [
+    "Das Terminal gibt die Reihenfolge vor und hilft, keinen Arbeitsschritt auszulassen.",
+    "Messwerte gelangen direkt und manipulationssicher vom Gerät ins Protokoll.",
+    "Der gesamte Fertigungsweg jedes Teils ist nachvollziehbar.",
+    "Fehler und Zertifikate werden bereits in der Fertigung dokumentiert.",
+    "Fragen zu Produktion und Qualität lassen sich ohne eigene Berichte beantworten.",
+    "Die Plattform lässt sich für weitere Hersteller konfigurieren, ohne sie neu zu entwickeln."
+  ]
+}

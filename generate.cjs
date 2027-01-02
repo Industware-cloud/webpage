@@ -14,25 +14,77 @@ function save(file, text) {
     assert(fs.existsSync(file) && read(file) === text, 'Run node generate.cjs to refresh '+file);
   } else fs.writeFileSync(file, text);
 }
-function page(id, title, description, body, schema, de = false) {
+const labels = require('./data/labels.json');
+const languages = {en: 'English', de: 'Deutsch', cs: 'Česky'};
+const codes = Object.keys(languages);
+const homeTemplate = read('index.html');
+
+function file(id, lang) {
+  if (!id) return lang === 'en' ? 'index.html' : lang+'.html';
+  return id + (lang === 'en' ? '' : '-'+lang) + '.html';
+}
+const url = (id, lang) => root + file(id, lang).replace(/^index\.html$/, '');
+function alternates(id) {
+  return [...codes, 'x-default'].map(code =>
+    `<link rel="alternate" hreflang="${code}" href="${url(id, code === 'x-default' ? 'en' : code)}">`).join('\n  ');
+}
+function switcher(id, lang) {
+  const links = codes.map(code =>
+    `<a href="${file(id, code)}" lang="${code}" hreflang="${code}"${lang === code ? ' aria-current="page"' : ''} aria-label="${languages[code]}"><span>${languages[code]}</span><abbr>${code.toUpperCase()}</abbr></a>`);
+  return `<nav class="language-nav" aria-label="${labels[lang].language}">${links.join(' ')}</nav>`;
+}
+
+// Only the site's static body fragments use text dictionaries. Do not translate
+// attributes, URLs, scripts or user input. An untranslated label fails the build.
+function translate(fragment, dictionary) {
+  if (!dictionary) return fragment;
+  return fragment.replace(/>([^<>]+)</g, (match, text) => {
+    const key = text.trim().replace(/\s+/g,' ').replaceAll('&amp;', '&');
+    if (!/[a-z]/i.test(key) || /^(IndustVera|IndustFlow|OEE|g|app\.\S+)$/.test(key)) return match;
+    assert(Object.hasOwn(dictionary, key), 'Missing translation: '+key);
+    return '>'+text.replace(text.trim(), () => esc(dictionary[key]))+'<';
+  });
+}
+
+function localizedProduct(product, lang) {
+  const result = {...product, home:file('',lang), id:file(product.id,lang).slice(0,-5)};
+  if (lang === 'en') return result;
+  const copy = {...require('./data/'+product.id+'.'+lang+'.json')};
+  for (const [key, value] of Object.entries(product)) {
+    if (['id','name','icon','logo','mockups'].includes(key)) continue;
+    assert(copy[key], 'Missing '+lang+' '+product.id+' '+key);
+    if (!Array.isArray(value)) continue;
+    assert.equal(copy[key].length, value.length, product.id+' '+key);
+    copy[key] = value.map((entry,i) => {
+      if (typeof entry === 'string') return copy[key][i];
+      const translated = copy[key][i];
+      for (const field of Object.keys(entry)) assert(field === 'icon' || translated[field], key+' '+field);
+      return {...entry,...translated};
+    });
+  }
+  return {...result,...copy};
+}
+
+function page(id, lang, title, description, body, schema, product = {}) {
+  const l = labels[lang];
+  const home = file('',lang);
+  const path = file(id,lang);
+  const canonical = url(id,lang);
   assert(/^[a-z0-9-]+$/.test(id));
-  const file = id+'.html';
-  const url = root+file;
-  assert(!urls.includes(url) && (!fs.existsSync(file) || read(file).includes(marker)), 'Page collision: '+id);
-  urls.push(url);
-  const data = {'@context':'https://schema.org', ...schema, url,
+  assert(!urls.includes(canonical) && (!fs.existsSync(path) || read(path).includes(marker)), 'Page collision: '+path);
+  urls.push(canonical);
+  const data = {'@context':'https://schema.org', ...schema, url:canonical, inLanguage:lang,
     publisher:{'@type':'Organization','@id':root+'#organization',name:'Industware'}};
-  save(file, `<!DOCTYPE html>
+  save(path, `<!DOCTYPE html>
 ${marker}
-<html lang="${de?'de':'en'}">
+<html lang="${lang}">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${esc(title)} | Industware</title>
   <meta name="description" content="${esc(description)}">
-  <link rel="canonical" href="${url}">
-  ${de ? `<link rel="alternate" hreflang="de" href="${url}">
-  <link rel="alternate" hreflang="en" href="${root}">` : ''}
+  <link rel="canonical" href="${canonical}">
+  ${alternates(id)}
   <link rel="icon" href="assets/favicon.svg">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
@@ -40,88 +92,129 @@ ${marker}
 </head>
 <body>
   <header class="container guide-header">
-    <a href="./"><img src="assets/logo.svg" height="34" alt="Industware"></a>
-    <a href="./#solutions">${de?'English':'Solutions'}</a>
+    <a href="${home}"><img src="assets/logo.svg" height="34" alt="Industware"></a>
+    <a href="${home}#solutions">${l.solutions}</a>
+    ${switcher(id,lang)}
   </header>
   <main>
     ${body}
     <section class="section contact">
       <div class="container contact-inner">
-        <h2>${de?'Ihr Projekt mit Industware':'Discuss your production requirements'}</h2>
+        <h2>${esc(product.contact || l.contact)}</h2>${product.pricing ? `\n        <p>${esc(product.pricing)}</p>` : ''}
         <a class="btn btn-primary btn-lg" href="mailto:hello@industware.cloud">hello@industware.cloud</a>
       </div>
     </section>
   </main>
   <footer class="site-footer"><div class="container footer-inner">
-    <a href="./">Industware</a>
-    <a href="./#products">${de?'Produkte (Englisch)':'Products'}</a>
+    <a href="${home}">Industware</a>
+    <a href="${home}#products">${l.products}</a>
   </div></footer>
 </body>
 </html>
 `);
 }
 
-for (const p of products) {
-  const description = p.description || p.tagline || p.name;
-  page(p.id,p.title || p.name,description,renderProduct(p),
-    {'@type':'SoftwareApplication',name:p.name,description,applicationCategory:'BusinessApplication'});
-}
-
-const links = [];
-for (const [id,g] of Object.entries(guides)) {
-  const de = id === 'de';
+function renderGuide(id,g,lang) {
+  const l = labels[lang];
   const extra = {
-    'open-protocol':'<a href="https://github.com/Industware-cloud/openprotocol-python">Python Open Protocol library</a>',
-    plastics:'<a href="elkamet.html">Elkamet case study</a>',
-    elkamet:'<a href="https://www.elkamet.com/en/">Elkamet website</a>',
-    de:'<a href="elkamet.html">Praxisbericht Elkamet (Englisch)</a>'
+    'open-protocol':`<a href="https://github.com/Industware-cloud/openprotocol-python">${l.library}</a>`,
+    plastics:`<a href="${file('elkamet',lang)}">${l.reference}</a>`,
+    elkamet:`<a href="https://www.elkamet.com/en/">${l.website}</a>`
   };
-  if (!de && id !== 'elkamet') links.push(`<a class="value-card" href="${id}.html">
-            <h3>${esc(g.title)} →</h3><p>${esc(g.intro)}</p>
-          </a>`);
-  const body = `<article class="container guide">
-      <span class="eyebrow">${de?'Industware Deutschland':id==='elkamet'?'Case study':'Manufacturing solutions'}</span>
+  return `<article class="container guide">
+      <span class="eyebrow">${id==='elkamet'?l.case:l.guide}</span>
       <h1>${esc(g.title)}</h1>
       <p>${esc(g.intro)}</p>
       ${g.sections.map(([h,p])=>`<h2>${esc(h)}</h2>\n      <p>${esc(p)}</p>`).join('\n      ')}
-      <h2>${de?'Weiterführende Informationen (Englisch)':'Related resources'}</h2>
-      <p><a href="industvera.html">IndustVera MES</a> · <a href="industflow.html">IndustFlow</a></p>
+      <h2>${l.related}</h2>
+      <p><a href="${file('industvera',lang)}">IndustVera MES</a> · <a href="${file('industflow',lang)}">IndustFlow</a></p>
       ${extra[id] || ''}
     </article>`;
-  page(id,g.title,g.intro,body,{'@type':'WebPage',name:g.title},de);
 }
 
-let home = read('index.html');
-for(const [key,content] of [['cards',products.map(renderCard).join('')],['solutions',links.join('\n          ')]]) {
-  const start = '<!-- '+key+':start -->', end = '<!-- '+key+':end -->';
-  assert(home.includes(start) && home.indexOf(end)>home.indexOf(start));
-  home = home.slice(0,home.indexOf(start)+start.length)+'\n          '+content.trim()+'\n          '+home.slice(home.indexOf(end));
+function renderHome(lang, cards, links) {
+  const l = labels[lang];
+  const blocks = {alternates:alternates(''), languages:switcher('',lang), cards, solutions:links};
+  let home = homeTemplate;
+  for (const key of Object.keys(blocks)) {
+    const start = '<!-- '+key+':start -->', end = '<!-- '+key+':end -->';
+    assert(home.includes(start) && home.indexOf(end)>home.indexOf(start));
+    home = home.slice(0,home.indexOf(start)+start.length)+home.slice(home.indexOf(end));
+  }
+  if (lang !== 'en') {
+    const dict = require('./data/home.'+lang+'.json');
+    const canonical = url('',lang);
+    home = home.replace('<html lang="en">',marker+'\n<html lang="'+lang+'">')
+      .replace(/<title>.*?<\/title>/, '<title>'+esc(l.title)+'</title>')
+      .replace(/(<meta (?:name|property)="(description|og:title|twitter:title|og:description|twitter:description|og:url)" content=")[^"]+"/g,
+        (_,prefix,key) => prefix+esc(key==='og:url' ? canonical : key==='description' ? l.description : key.endsWith('title') ? l.title : l.social)+'"')
+      .replace(/<link rel="canonical" [^>]+>/, '<link rel="canonical" href="'+canonical+'">')
+      .replace(/<body>[\s\S]*?<\/main>[\s\S]*?<\/footer>/, fragment => translate(fragment,dict))
+      .replace('aria-label="Industware home"',`aria-label="${l.home}"`)
+      .replace('aria-label="Primary"',`aria-label="${l.primary}"`)
+      .replace('aria-label="Toggle navigation"',`aria-label="${l.toggle}"`)
+      .replace('href="elkamet.html"',`href="${file('elkamet',lang)}"`);
+    urls.push(canonical);
+  }
+  for (const [key,content] of Object.entries(blocks)) {
+    const start = '<!-- '+key+':start -->';
+    home = home.replace(start, () => start+'\n  '+content.trim()+'\n  ');
+  }
+  const path = file('',lang);
+  assert(lang === 'en' || !fs.existsSync(path) || read(path).includes(marker), 'Page collision: '+path);
+  save(path, home);
 }
-save('index.html',home);
+
+for (const lang of codes) {
+  const l = labels[lang];
+  const mockups = lang === 'en' ? null : require('./data/mockups.'+lang+'.json');
+  const catalog = products.map(product => localizedProduct(product,lang));
+  for (const [i,p] of catalog.entries()) {
+    page(products[i].id,lang,p.title || p.name,p.description || p.tagline || p.name,
+      renderProduct(p,l,html => translate(html,mockups)),
+      {'@type':'SoftwareApplication',name:p.name,description:p.description,applicationCategory:'BusinessApplication'},p);
+  }
+  const articles = lang === 'en' ? guides : require('./data/guides.'+lang+'.json');
+  const links = [];
+  for (const id of Object.keys(guides)) {
+    const g = articles[id];
+    assert(g && g.sections.length === guides[id].sections.length, 'Incomplete guide: '+lang+' '+id);
+    page(id,lang,g.title,g.intro,renderGuide(id,g,lang),{'@type':'WebPage',name:g.title});
+    if (id !== 'elkamet') links.push(`<a class="value-card" href="${file(id,lang)}">
+            <h3>${esc(g.title)} →</h3><p>${esc(g.intro)}</p>
+          </a>`);
+  }
+  renderHome(lang,catalog.map(p => renderCard(p,l)).join(''),links.join('\n          '));
+}
 save('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(url=>`  <url><loc>${url}</loc></url>`).join('\n')}
 </urlset>
 `);
-save('product.html',`<!DOCTYPE html>
+for (const lang of codes) {
+  const title = labels[lang].catalog;
+  save(file('product',lang),`<!DOCTYPE html>
 ${marker}
-<html lang="en">
+<html lang="${lang}">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,follow">
-  <title>Products | Industware</title>
+  <title>${title} | Industware</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <main class="container guide">
-    <h1>Industware products</h1>
-    ${products.map(p=>`<p><a href="${p.id}.html">${esc(p.name)}</a></p>`).join('\n    ')}
+    ${switcher('product',lang)}
+    <h1>${title}</h1>
+    ${products.map(p=>`<p><a href="${file(p.id,lang)}">${esc(p.name)}</a></p>`).join('\n    ')}
   </main>
   <script>
     const id = new URLSearchParams(location.search).get('id');
-    if (${JSON.stringify(products.map(p=>p.id))}.includes(id)) location.replace(id + '.html' + location.hash);
+    const pages = ${JSON.stringify(Object.fromEntries(products.map(p=>[p.id,file(p.id,lang)])))};
+    if (Object.hasOwn(pages,id)) location.replace(pages[id] + location.hash);
   </script>
 </body>
 </html>
 `);
+}

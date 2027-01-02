@@ -1,0 +1,146 @@
+{
+  "mes-erp-integration": {
+    "title": "Fertigungsaufträge zwischen MES und ERP abgleichen",
+    "intro": "Ein ERP-Auftrag kann mehrere Fertigungsläufe umfassen. Teilt das MES einen Lauf auf oder meldet es Nacharbeit, können die Summen voneinander abweichen, obwohl beide Systeme korrekt rechnen.",
+    "sections": [
+      [
+        "Einen Auftrag in beiden Systemen verfolgen",
+        "Wählen Sie einen teilweise fertiggemeldeten Auftrag. Vergleichen Sie Auftrags- und Vorgangsnummern im ERP mit den Ausführungskennungen, Mengen und Abschlusszeiten im MES. Legen Sie für jeden Statuswechsel das führende System fest."
+      ],
+      [
+        "Sonderfälle testen",
+        "Spielen Sie in einer Testumgebung eine doppelte Fertigmeldung, eine Stornierung und eine nachträgliche Korrektur durch. Prüfen Sie, ob jedes Gutteil genau einmal zählt und die ursprünglichen Buchungen nachvollziehbar bleiben."
+      ],
+      [
+        "Zunächst nur lesend abgleichen",
+        "IndustFlow kann die Quelldaten in einem gemeinsamen Fertigungsmodell abbilden. Erstellen Sie zunächst eine Liste nicht zugeordneter Läufe. Die Produktionsplanung prüft sie, bevor Sie über das Zurückschreiben von Daten entscheiden."
+      ]
+    ]
+  },
+  "machine-connectivity": {
+    "title": "Bestandsmaschinen an Produktionssoftware anbinden",
+    "intro": "Für die Rückverfolgbarkeit muss das Produktionssystem einen Wägewert dem richtigen Teil, der Station und dem Arbeitsschritt zuordnen können.",
+    "sections": [
+      [
+        "Geräteschnittstelle prüfen",
+        "Prüfen Sie das Gerätemodell, die Schnittstellendokumentation und einen Beispielmesswert. Klären Sie Einheit, Auflösung und Gerätestatus und woran sich ein stabiler Endwert erkennen lässt."
+      ],
+      [
+        "Messwert einem Teil zuordnen",
+        "Legen Sie fest, wann die Bedienperson das Teil auswählt und wann die Station ein Ergebnis übernimmt. Eine wiederholte Übertragung darf nicht als Messung des nächsten Teils gelten."
+      ],
+      [
+        "Eine Station validieren",
+        "Vergleichen Sie die erfassten Werte mit der Geräteanzeige und dem bisherigen Protokoll. Testen Sie auch einen Verbindungsabbruch und einen unterbrochenen Arbeitsschritt. Industware integriert die Erfassung in Ihre Produktionssoftware oder in IndustVera."
+      ]
+    ]
+  },
+  "production-traceability": {
+    "title": "Rückverfolgbarkeit und digitale Werkerführung",
+    "intro": "Bei einer Reklamation muss die Qualitätssicherung erkennen können, welche Arbeitsschritte ein Teil durchlaufen hat und welche Messwerte zur Freigabe führten.",
+    "sections": [
+      [
+        "Erforderliche Nachweise festlegen",
+        "Wählen Sie eine Produktvariante und erfassen Sie alle Pflichtschritte, Messwerte und Qualitätsprüfungen. Legen Sie fest, wie Sie jedes Teil kennzeichnen und wie die Werker fehlgeschlagene oder wiederholte Schritte dokumentieren."
+      ],
+      [
+        "Werker an der Station unterstützen",
+        "IndustVera zeigt den vorgegebenen Ablauf am Terminal an. Angeschlossene Geräte liefern Messwerte direkt, während die Werker Fehler im laufenden Prozess erfassen."
+      ],
+      [
+        "Nachweise abrufen",
+        "Rekonstruieren Sie für ein fertiges Teil die Abfolge der Arbeitsschritte aus dem Datensatz. Wiederholen Sie das für ein abgelehntes Teil. Kann die Qualitätssicherung die Entscheidung ohne Papiernotizen erklären?"
+      ]
+    ]
+  },
+  "industrial-data-analytics": {
+    "title": "Fertigungskennzahlen aus MES, ERP und Qualitätsdaten",
+    "intro": "Zwei Schichtberichte können unterschiedliche Ergebnisse liefern, wenn einer fehlgeschlagene Prüfungen zählt und der andere abgelehnte Teile. Eine gemeinsame Definition macht den Unterschied sichtbar.",
+    "sections": [
+      [
+        "Eine Kennzahl definieren",
+        "Legen Sie für einen Pilotversuch zur Erstausbeute fest, welche Teile zählen, wie Nacharbeit einfließt und wann die Schicht endet. Dokumentieren Sie, wie sich dasselbe Teil in Auftrag und Prüfprotokoll identifizieren lässt."
+      ],
+      [
+        "Quelldaten verbinden",
+        "IndustFlow bildet Daten aus Datenbanken, APIs und Dateien in einem einheitlichen Fertigungsmodell ab. So gilt für alle Schichten dieselbe Berechnung. Die zugrunde liegenden Datensätze bleiben für Analysen verfügbar."
+      ],
+      [
+        "Berechnung prüfen",
+        "Wählen Sie eine Schicht mit bekannter Abweichung und gleichen Sie Zähler und Nenner mit den Originaldaten ab. Schließen Sie Zuordnungslücken, bevor Sie den Bericht auf weitere Linien ausweiten."
+      ]
+    ]
+  },
+  "open-protocol": {
+    "title": "Schraubwerkzeuge über Open Protocol anbinden",
+    "intro": "Die Schraubsteuerung kann einen erfolgreichen Zyklus melden, obwohl im Produktionssystem noch der Nachweis fehlt, dass die richtige Schraubstelle am richtigen Teil bearbeitet wurde.",
+    "sections": [
+      [
+        "Steuerung und Auftrag bestimmen",
+        "Prüfen Sie das Steuerungsmodell, die unterstützten Open-Protocol-Nachrichten und ein Beispielergebnis. Ermitteln Sie die Felder für Programm, Schraubergebnis, Drehmoment, Drehwinkel und Status."
+      ],
+      [
+        "Ergebnis dem Arbeitsschritt zuordnen",
+        "Legen Sie fest, wie die Station den Auftrag auswählt und Ergebnisse einem Teil und einer Schraubstelle zuordnet. Regeln Sie auch den Umgang mit Wiederholversuchen und doppelten Meldungen."
+      ],
+      [
+        "Aufgezeichnete Reihenfolge prüfen",
+        "Vergleichen Sie einen Testlauf mit der Historie der Steuerung. Schließen Sie eine fehlerhafte Verschraubung und einen zweiten Versuch ein. Industware integriert Erfassung und Prüfung der Ergebnisse in den Fertigungsablauf."
+      ]
+    ]
+  },
+  "plastics": {
+    "title": "MES für die Fertigung technischer Kunststoffteile",
+    "intro": "Auf einer Linie für technische Kunststoffteile kann jede Produktvariante eine andere Folge manueller Arbeitsschritte und Messungen erfordern.",
+    "sections": [
+      [
+        "Typischen Arbeitsschritt auswählen",
+        "Beginnen Sie dort, wo Beschäftigte heute Messwerte auf Papier übertragen. Bestimmen Sie Produktvariante, Prüfschritt, Messgerät und die Teilekennung, mit der Sie das Ergebnis später abrufen."
+      ],
+      [
+        "Fertigung und Qualität verbinden",
+        "IndustVera führt durch den Ablauf und erfasst Messwerte angeschlossener Geräte. Industware bindet auch einzelne Stationen in vorhandene Fertigungssysteme ein."
+      ],
+      [
+        "Beispiel aus der Praxis",
+        "Bei Elkamet führen Terminals die Werker durch die Fertigung. Messwerte und Qualitätsnachweise fließen in den Fertigungsdatensatz ein."
+      ]
+    ]
+  },
+  "ai-quality-investigation": {
+    "title": "Qualitätsabweichungen mit KI untersuchen",
+    "intro": "Industware entwickelt KI-Agenten für die Qualitätssicherung. IndustFlow verbindet dafür Betriebsdaten und berechnet reproduzierbare Kennzahlen.",
+    "sections": [
+      [
+        "Mit einem dokumentierten Fehler beginnen",
+        "Wählen Sie einen früheren Fehler mit bekanntem Untersuchungsergebnis. Ermitteln Sie, welche Fertigungsdaten, Messwerte und Prüfergebnisse beim Auftreten des Fehlers vorlagen."
+      ],
+      [
+        "Belege und Vermutungen trennen",
+        "Ein Agent sollte Befunde mit Datensätzen verknüpfen, Lücken aufzeigen und alternative Erklärungen nennen. Die Änderung eines einzelnen Maschinenparameters belegt noch keine Ursache."
+      ],
+      [
+        "Vor dem Einsatz bewerten",
+        "Vergleichen Sie in einem Pilotprojekt die Ergebnisse des Agenten mit der abgeschlossenen Untersuchung. Prüfen Sie, ob er fehlende Belege erkennt. Diese Fähigkeiten befinden sich in Entwicklung."
+      ]
+    ]
+  },
+  "elkamet": {
+    "title": "Fertigungssteuerung bei Elkamet",
+    "intro": "Elkamet fertigt technische Kunststoffteile. Die Produktionssoftware von Industware führt die Werker täglich durch die Abläufe an den Linien und erfasst Qualitätsnachweise.",
+    "sections": [
+      [
+        "Anforderungen der Fertigung",
+        "Die Werker mussten die Arbeitsschritte stationsübergreifend einheitlich ausführen und Messungen dokumentieren. Die Qualitätsnachweise mussten jedem Teil durch die gesamte Fertigung folgen."
+      ],
+      [
+        "Am Arbeitsplatz",
+        "Terminals führen die Werker Schritt für Schritt durch die Fertigung. Angeschlossene Messgeräte übertragen Werte direkt in den Fertigungsdatensatz."
+      ],
+      [
+        "Dokumentation je Teil",
+        "Die Werker erfassen Fehler und Qualitätsnachweise während der Fertigung. Das Produktionsteam kann für jedes Teil die Arbeitsschritte und Messwerte nachvollziehen."
+      ]
+    ]
+  }
+}

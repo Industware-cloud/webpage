@@ -1,0 +1,146 @@
+{
+  "mes-erp-integration": {
+    "title": "Propojení výrobních zakázek mezi MES a ERP",
+    "intro": "Jedna zakázka v ERP může zahrnovat několik výrobních dávek. Když MES dávku rozdělí nebo vykáže přepracování, mohou se součty lišit, i když oba systémy počítají správně.",
+    "sections": [
+      [
+        "Sledujte jednu zakázku v obou systémech",
+        "Vyberte částečně dokončenou zakázku. Porovnejte čísla zakázky a operací v ERP s identifikátory provedení, množstvím a časy dokončení v MES. Určete, který systém odpovídá za každou změnu stavu."
+      ],
+      [
+        "Otestujte výjimky",
+        "V testovacím prostředí vyzkoušejte dvojí hlášení dokončení, storno a pozdější opravu. Ověřte, že se každý přijatý kus započítá právě jednou a že lze dohledat původní záznamy."
+      ],
+      [
+        "Začněte porovnáním bez zápisu",
+        "IndustFlow dokáže převést zdrojová data do společného modelu výroby. Prvním výstupem může být seznam nespárovaných dávek. Plánovači výroby ho prověří dříve, než se rozhodnete pro zpětný zápis."
+      ]
+    ]
+  },
+  "machine-connectivity": {
+    "title": "Připojení starších strojů k výrobnímu softwaru",
+    "intro": "Údaj z váhy pomůže při zpětném dohledání výroby, pokud jej systém dokáže přiřadit ke konkrétnímu dílu, pracovišti a operaci.",
+    "sections": [
+      [
+        "Prověřte rozhraní zařízení",
+        "Zjistěte model zařízení, projděte dokumentaci rozhraní a vyberte vzorový údaj. Ověřte jednotku, rozlišení, stav přístroje a způsob, jak rozpoznat konečnou hodnotu."
+      ],
+      [
+        "Přiřaďte výsledek ke konkrétnímu dílu",
+        "Určete, kdy obsluha zvolí díl a kdy pracoviště přijme výsledek. Opakovaně přenesená hodnota se nesmí přiřadit následujícímu dílu."
+      ],
+      [
+        "Ověřte jedno pracoviště",
+        "Porovnejte načtené hodnoty s displejem přístroje a dosavadním záznamem. Při přejímce vyzkoušejte i odpojení zařízení a přerušení operace. Industware začlení sběr dat do vašeho výrobního softwaru nebo do systému IndustVera."
+      ]
+    ]
+  },
+  "production-traceability": {
+    "title": "Sledovatelnost výroby a digitální vedení obsluhy",
+    "intro": "Při řešení reklamace potřebuje pracovník kvality zjistit, jakými operacemi díl prošel a na základě kterých měření byl schválen.",
+    "sections": [
+      [
+        "Určete potřebné doklady",
+        "Pro jednu variantu výrobku sepište povinné operace, měření a kontroly kvality. Určete způsob identifikace každého kusu i to, jak obsluha zaznamená neúspěšnou nebo opakovanou operaci."
+      ],
+      [
+        "Veďte obsluhu přímo na pracovišti",
+        "IndustVera zobrazí na výrobním terminálu nastavený postup. Připojená zařízení mohou předávat údaje přímo a obsluha zaznamenává vady během práce."
+      ],
+      [
+        "Ověřte dohledatelnost",
+        "U hotového kusu zrekonstruujte ze záznamu pořadí operací. Zopakujte postup u zamítnutého kusu. Dokáže oddělení kvality vysvětlit rozhodnutí bez papírových poznámek?"
+      ]
+    ]
+  },
+  "industrial-data-analytics": {
+    "title": "Výrobní ukazatele z MES, ERP a dat o kvalitě",
+    "intro": "Dva směnové výkazy se mohou lišit, protože jeden počítá neúspěšné kontroly a druhý zamítnuté kusy. Společná definice ukazatele rozdíl objasní.",
+    "sections": [
+      [
+        "Definujte jeden ukazatel",
+        "Pro pilotní výpočet podílu kusů vyhovujících napoprvé určete, které kusy zahrnout, jak započítat přepracování a kdy končí směna. Popište, jak poznáte stejný kus v zakázce a v záznamu kontroly."
+      ],
+      [
+        "Propojte zdrojové záznamy",
+        "IndustFlow převádí data z databází, API a souborů do jednotného modelu výroby. Pro všechny směny pak platí stejný výpočet a zdrojové záznamy zůstávají dostupné k ověření."
+      ],
+      [
+        "Zkontrolujte výpočet",
+        "Vyberte směnu se známou nesrovnalostí a ověřte čitatel i jmenovatel v původních datech. Před rozšířením přehledu na další linku doplňte chybějící vazby."
+      ]
+    ]
+  },
+  "open-protocol": {
+    "title": "Integrace utahovacího nářadí přes Open Protocol",
+    "intro": "Řídicí jednotka může potvrdit úspěšný cyklus, i když výrobnímu systému stále chybí doklad o utažení správného spoje na správném dílu.",
+    "sections": [
+      [
+        "Určete řídicí jednotku a úlohu",
+        "Prověřte model jednotky, podporované zprávy Open Protocol a ukázkový výsledek. Zjistěte, ve kterých polích je program, výsledek utahování, moment, úhel a stav."
+      ],
+      [
+        "Přiřaďte výsledek k operaci",
+        "Dohodněte, jak pracoviště vybírá úlohu a přiřazuje příchozí výsledky k dílu a poloze spoje. Určete postup pro opakované pokusy a duplicitní zprávy."
+      ],
+      [
+        "Ověřte zaznamenané pořadí",
+        "Porovnejte zkušební průběh s historií jednotky včetně neúspěšného utažení a opakovaného pokusu. Industware začlení sběr a ověření výsledků do výrobního postupu."
+      ]
+    ]
+  },
+  "plastics": {
+    "title": "MES pro výrobu technických plastových dílů",
+    "intro": "Na lince pro výrobu technických plastových dílů může každá varianta vyžadovat jiné pořadí ručních operací a měření.",
+    "sections": [
+      [
+        "Vyberte typickou operaci",
+        "Začněte tam, kde obsluha ještě přepisuje měření na papír. Určete variantu výrobku, kontrolní operaci, měřidlo a identifikátor dílu pro pozdější dohledání výsledku."
+      ],
+      [
+        "Propojte výrobu s kontrolou kvality",
+        "IndustVera provádí obsluhu pracovním postupem a načítá údaje z připojených zařízení. Industware dokáže zapojit i jednotlivá pracoviště do stávajících výrobních systémů."
+      ],
+      [
+        "Příklad z provozu",
+        "Ve společnosti Elkamet vedou terminály obsluhu výrobními kroky. Naměřené hodnoty i doklady o kvalitě se ukládají do výrobního záznamu."
+      ]
+    ]
+  },
+  "ai-quality-investigation": {
+    "title": "Šetření odchylek kvality s pomocí AI",
+    "intro": "Industware vyvíjí AI agenty pro šetření problémů s kvalitou. IndustFlow propojuje provozní data a zajišťuje opakovatelné výpočty ukazatelů.",
+    "sections": [
+      [
+        "Začněte zdokumentovanou vadou",
+        "Vyberte dřívější vadu, u které oddělení kvality zná závěr šetření. Zjistěte, jaké výrobní záznamy, měření a výsledky kontrol byly k dispozici při vzniku problému."
+      ],
+      [
+        "Odlište důkazy od hypotéz",
+        "Agent by měl propojit zjištění se záznamy, označit chybějící podklady a uvést další možná vysvětlení. Změna jednoho parametru stroje sama o sobě neprokazuje příčinu."
+      ],
+      [
+        "Ověřte výsledky před nasazením",
+        "V pilotním projektu porovnejte zjištění agenta s uzavřeným šetřením a ověřte, zda rozpozná chybějící důkazy. Tyto funkce jsou ve vývoji."
+      ]
+    ]
+  },
+  "elkamet": {
+    "title": "Řízení výroby ve společnosti Elkamet",
+    "intro": "Elkamet vyrábí technické plastové díly. Software společnosti Industware denně vede obsluhu na výrobních linkách a zaznamenává doklady o kvalitě.",
+    "sections": [
+      [
+        "Požadavky výroby",
+        "Obsluha potřebovala na všech pracovištích jednotný postup práce a záznamu měření. Doklady o kvalitě musely být přiřazeny ke každému kusu po celou dobu výroby."
+      ],
+      [
+        "Na pracovišti",
+        "Výrobní terminály provádějí obsluhu jednotlivými kroky. Připojená měřidla předávají hodnoty přímo do výrobního záznamu."
+      ],
+      [
+        "Záznam každého kusu",
+        "Obsluha zapisuje vady a doklady o kvalitě přímo během výroby. Výrobní tým může u každého kusu dohledat provedené operace i zaznamenaná měření."
+      ]
+    ]
+  }
+}

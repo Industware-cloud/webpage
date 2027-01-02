@@ -1,0 +1,121 @@
+{
+  "title": "IndustFlow – Industrielle Datenintegration und Fertigungskennzahlen",
+  "description": "Verbinden Sie MES, ERP, Datenbanken, Dateien und APIs in einem gemeinsamen Fertigungsmodell. Verfolgen Sie Kennzahlen bis zu den Quelldaten zurück.",
+  "subtitle": "Plattform für Fertigungsdaten und Analysen",
+  "tagline": "Verlässliche Produktionsdaten für Analysen und KI.",
+  "summary": "IndustFlow verbindet Daten aus MES, ERP, Datenbanken, APIs und Dateien. Jedes Werk verwendet eigene Bezeichnungen für Linien, Stationen, Aufträge, Stillstandsgründe und Fehlercodes. Diese Begriffe ordnen wir gemeinsam mit Ihnen einem einheitlichen Fertigungsmodell zu und halten die Zuordnung bei Änderungen der Quellen aktuell. IndustFlow berechnet Kennzahlen nach festen Regeln. So lässt sich jeder Wert in der Übersicht bis zu den Quelldaten zurückverfolgen. Auf dieser Grundlage können Teams und KI-Agenten Abweichungen überwachen und Produktionsprobleme untersuchen. Wir entwickeln die Agenten weiter, damit sie auch fehlende Nachweise erkennen, Verbesserungen vorschlagen und deren Wirkung auf spätere Produktionsergebnisse prüfen können.",
+  "tags": [
+    "Datenintegration",
+    "Fertigungsmodell",
+    "Reproduzierbare Kennzahlen",
+    "Betriebsanalysen"
+  ],
+  "tiers": [
+    {
+      "name": "Datenquellen anbinden",
+      "text": "IndustFlow liest Daten aus MES, ERP, Datenbanken, APIs, Dateien und IndustVera, während die Produktion weiterläuft."
+    },
+    {
+      "name": "Fertigungsmodell",
+      "text": "Bezeichnungen, Codes und Strukturen Ihres Werks werden einheitlich für Linien, Stationen, Aufträge, Stillstände und Qualität erfasst."
+    },
+    {
+      "name": "Reproduzierbare Auswertung",
+      "text": "Die Berechnungsregeln bleiben gleich. Jede Kennzahl lässt sich anhand der zugrunde liegenden Daten prüfen."
+    }
+  ],
+  "flow": [
+    {
+      "title": "Verbinden",
+      "text": "IndustFlow liest die vorhandenen Produktionssysteme, Datenbanken und Dateien aus. Sie können diese weiter nutzen."
+    },
+    {
+      "title": "Zuordnen",
+      "text": "Wir ordnen Ihre Daten einmalig dem Fertigungsmodell zu und passen die Zuordnung bei Änderungen der Quellen an."
+    },
+    {
+      "title": "Berechnen",
+      "text": "Das Modell liefert reproduzierbare Kennzahlen und Analysen mit Bezug zu den Quelldaten."
+    },
+    {
+      "title": "Nutzen",
+      "text": "Ihre Teams, Berichte und die KI-Agenten, die wir weiterentwickeln, greifen auf dieselbe Datengrundlage zu."
+    }
+  ],
+  "capabilities": [
+    {
+      "title": "Datenquellen",
+      "text": "IndustFlow übernimmt Daten zeitgesteuert oder fortlaufend aus MES, ERP, relationalen Datenbanken, APIs, Dateiablagen und IndustVera."
+    },
+    {
+      "title": "Fertigungsmodell",
+      "text": "Eine gemeinsame Struktur ordnet Ihre Daten nach Linien, Stationen, Aufträgen, Materialien, Stillständen und Qualität."
+    },
+    {
+      "title": "Zuordnung und Vereinheitlichung",
+      "text": "IndustFlow gleicht Bezeichnungen, Codes und Einheiten ab, damit alle Systeme ein Ereignis gleich interpretieren."
+    },
+    {
+      "title": "Feste Berechnungsregeln",
+      "text": "Für OEE, Verfügbarkeit, Leistung, Qualität und Ausbeute liefern gleiche Eingaben immer dasselbe Ergebnis."
+    },
+    {
+      "title": "Nachvollziehbare Zahlen",
+      "text": "Prüfen Sie strittige Kennzahlen direkt anhand der zugehörigen Datensätze."
+    },
+    {
+      "title": "Betriebsanalysen",
+      "text": "Die Produktionsleitung vergleicht Linien, Schichten, Aufträge und Zeiträume in Übersichten und Detailanalysen."
+    },
+    {
+      "title": "Bestehende Systeme",
+      "text": "IndustFlow ergänzt Ihre vorhandene Software um Datenaufbereitung und Analysen. Sie behalten Ihre Systeme bei."
+    },
+    {
+      "title": "Lücken in den MES-Daten",
+      "text": "Erkennen Sie Teile, die ohne Fehlercode als fehlerhaft gebucht wurden, doppelte Rückmeldungen oder ungewöhnlich lange offene Arbeitsschritte."
+    },
+    {
+      "title": "KI-Agenten für die Fehlersuche",
+      "text": "Starten Sie die Untersuchung direkt im Ticket. Die Agenten sammeln Hinweise aus den Produktionsdaten. Ihr Team kann die Zahlen prüfen, frühere Fälle vergleichen und Rückfragen stellen."
+    },
+    {
+      "title": "Tages- und Wochenberichte",
+      "text": "Die Berichte zeigen Veränderungen gegenüber dem Vorzeitraum und markieren Auffälligkeiten. Die KI fasst die von IndustFlow berechneten Kennzahlen in Worten zusammen."
+    },
+    {
+      "title": "KI-Agenten in Entwicklung",
+      "text": "Wir erweitern die Überwachung und Fehlersuche um Funktionen, die fehlende Nachweise erkennen und Verbesserungen vorschlagen sollen."
+    },
+    {
+      "title": "Wirkung prüfen (in Entwicklung)",
+      "text": "Künftig soll sich prüfen lassen, ob eine Änderung die späteren Fertigungsergebnisse verbessert hat."
+    }
+  ],
+  "benefits": [
+    "Daten unterschiedlicher Systeme beschreiben dasselbe Werk in einem einheitlichen Modell.",
+    "Ihre Kennzahlen sind reproduzierbar und bis zum Ursprung nachvollziehbar.",
+    "Auswertungen entstehen direkt aus dem Modell. Das spart manuelle Tabellenarbeit.",
+    "Übersichten, Berichte und künftige Agenten nutzen dieselben Daten.",
+    "Sie nutzen Ihre Produktionssysteme ohne Unterbrechung weiter.",
+    "KI kann sich bei der Analyse auf überprüfbare Betriebsdaten stützen."
+  ],
+  "badge": "Neu",
+  "example": "Beispiel aus der Fertigung",
+  "steps": [
+    {
+      "name": "Ausschuss eingrenzen",
+      "text": "Die Ausschussquote der Spätschicht ist gestiegen. Vergleichen Sie die Schicht mit dem Vorzeitraum und prüfen Sie, auf welche Stationen und Fehlercodes die meisten Ausschussteile entfallen."
+    },
+    {
+      "name": "Messwerte vergleichen",
+      "text": "Wählen Sie einen Arbeitsschritt aus. Vergleichen Sie die Messwerte von Gutteilen und Ausschussteilen und sehen Sie sich den Fertigungsverlauf einzelner Teile an."
+    },
+    {
+      "name": "Grenzwert testen",
+      "text": "Legen Sie für die Station einen Grenzwert fest. Die Vorschau zeigt, wann die Prüfung in bis zu 28 zurückliegenden Produktionstagen ein Ticket ausgelöst hätte. Passen Sie den Grenzwert vor dem Speichern an. Auch aus einer Frage oder einer KI-Antwort lässt sich ein Prüfentwurf erstellen."
+    }
+  ],
+  "contact": "Welche Abweichung möchten Sie früher erkennen?",
+  "pricing": "Preis auf Anfrage. Nennen Sie uns Ihr MES und ein Beispiel aus Ihrer Fertigung. Wir klären, welche Daten verfügbar sind und welche Anbindung Ihr Werk benötigt."
+}

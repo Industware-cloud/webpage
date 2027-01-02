@@ -1,0 +1,93 @@
+{
+  "title": "IndustVera MES – vedení obsluhy a sledovatelnost výroby",
+  "description": "IndustVera MES vede obsluhu výrobou a zaznamenává měření, vady a doklady o kvalitě každého kusu.",
+  "subtitle": "Řízení výroby",
+  "tagline": "Dohledejte historii každého kusu od první operace až po schválení.",
+  "summary": "IndustVera digitalizuje pracovní postupy, kontroly kvality a sběr výrobních dat. V technické přípravě výroby stačí jednou sestavit postup pro daný výrobek. Může zahrnovat vážení, utahování, měření tloušťky a odporu, chlazení i schvalování. Terminály vedou obsluhu krok za krokem. Váhy, momentové klíče, měřidla a kamery předávají výsledky automaticky. Ke každému kusu vzniká úplný výrobní záznam s naměřenými hodnotami a vadami, chráněný proti dodatečným zásahům. Vedoucí spravují výrobky, zakázky, pracoviště, linky a kalibrace nářadí ve webové aplikaci. Údaje o výrobě a kvalitě jsou k dispozici pro přehledy a analýzy. Ubývá papírování i chyb a každý kus lze zpětně dohledat.",
+  "tags": [
+    "MES",
+    "Řízení výroby",
+    "Pracovní postupy",
+    "Sledovatelnost",
+    "Kvalita",
+    "Dílna"
+  ],
+  "tiers": [
+    {
+      "name": "Webová aplikace",
+      "text": "Technologové a pracovníci kvality navrhují postupy. Vedoucí zde řídí každodenní provoz."
+    },
+    {
+      "name": "Centrální platforma",
+      "text": "Uchovává informace o výrobcích, zakázkách a výsledcích a zajišťuje komunikaci strojů s terminály v reálném čase."
+    },
+    {
+      "name": "Výrobní terminál",
+      "text": "Odolná dotyková obrazovka provádí obsluhu jednotlivými kroky a načítá údaje z připojených strojů."
+    }
+  ],
+  "flow": [
+    {
+      "title": "Příprava",
+      "text": "Technolog jednou sestaví ve webové aplikaci skupiny operací a jednotlivé kroky výrobního postupu."
+    },
+    {
+      "title": "Provedení",
+      "text": "Obsluha naskenuje výrobek na terminálu a postupuje podle pokynů ve stanoveném pořadí."
+    },
+    {
+      "title": "Měření",
+      "text": "Váhy, momentové klíče a měřidla předávají každou hodnotu automaticky."
+    },
+    {
+      "title": "Doložení",
+      "text": "Vady a certifikáty se evidují průběžně. Každý hotový kus má úplný záznam chráněný proti neoprávněným změnám."
+    }
+  ],
+  "capabilities": [
+    {
+      "title": "Tvorba pracovních postupů",
+      "text": "Sestavte postup z opakovaně použitelných kroků pro vážení, utahování, měření tloušťky a odporu, chlazení, kontroly a potvrzení."
+    },
+    {
+      "title": "Připojení strojů",
+      "text": "Váhy, momentové klíče, měřidla a kamery předávají výsledky přímo bez ručního odečítání a přepisování."
+    },
+    {
+      "title": "Pracoviště, linky a směny",
+      "text": "Nastavte pracoviště, jejich typy, výrobní linky a směny včetně příslušných receptur."
+    },
+    {
+      "title": "Kalibrace nářadí a měřidel",
+      "text": "Sledujte typy nářadí, termíny kalibrací a interní zkoušky. Systém automaticky zablokuje nářadí mimo toleranci."
+    },
+    {
+      "title": "Zakázky a materiály",
+      "text": "Spravujte výrobní zakázky a materiály a sledujte průchod každého kusu linkou."
+    },
+    {
+      "title": "Řízení kvality",
+      "text": "Evidujte vady podle kódů, provádějte kontroly kvality a připojujte certifikáty k hotovým výrobkům."
+    },
+    {
+      "title": "Napojení na podnikové systémy",
+      "text": "Synchronizace zakázek a výrobků se stávajícími systémy udržuje shodná data ve výrobě i v kanceláři."
+    },
+    {
+      "title": "Dotazy na výrobu",
+      "text": "Ptejte se na výrobu a kvalitu běžnými slovy ve svém jazyce. Asistent nabídne odpovědi, grafy a podrobné pohledy."
+    },
+    {
+      "title": "Jazyky a historie změn",
+      "text": "Každý tým pracuje ve svém jazyce. Historie ukazuje, kdo co provedl, a uložená zobrazení lze používat opakovaně."
+    }
+  ],
+  "benefits": [
+    "Terminál vede obsluhu ve správném pořadí bez vynechání kroků a papírových instrukcí.",
+    "Hodnoty se přenášejí přímo z přístrojů a jsou chráněny proti změnám.",
+    "U každého kusu lze dohledat celý průběh výroby.",
+    "Vady i certifikáty se zaznamenávají už během výroby.",
+    "Odpovědi na otázky o výrobě a kvalitě získáte bez sestavování výkazů.",
+    "Platformu lze nasadit u dalších výrobců bez přepisování aplikace."
+  ]
+}

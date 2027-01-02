@@ -1,0 +1,121 @@
+{
+  "title": "IndustFlow – integrace průmyslových dat a výrobní ukazatele",
+  "description": "Propojte MES, ERP, databáze, soubory a API v jednotném modelu výroby. U každého ukazatele dohledáte zdrojové záznamy.",
+  "subtitle": "Platforma pro výrobní data a analýzy",
+  "tagline": "Spolehlivá provozní data pro výrobní analýzy a AI.",
+  "summary": "IndustFlow propojuje data z MES, ERP, databází, API a souborů. Každý závod používá vlastní označení linek, pracovišť, zakázek, příčin prostojů a kódů vad. Společně s vámi je přiřadíme k jednotnému modelu výroby a při změnách zdrojů udržujeme vazby aktuální. IndustFlow počítá ukazatele podle pevných pravidel, takže u každé hodnoty v přehledu dohledáte zdrojové záznamy. Vaše týmy i AI agenti pak mohou sledovat odchylky a prověřovat výrobní problémy. Dále vyvíjíme funkce, které pomohou odhalit chybějící podklady, navrhnout zlepšení a vyhodnotit jejich vliv na další výrobu.",
+  "tags": [
+    "Integrace dat",
+    "Model výroby",
+    "Opakovatelné výpočty",
+    "Provozní analýzy"
+  ],
+  "tiers": [
+    {
+      "name": "Připojení zdrojů",
+      "text": "IndustFlow načítá data z MES, ERP, databází, API, souborů a systému IndustVera bez přerušení výroby."
+    },
+    {
+      "name": "Model výroby",
+      "text": "Názvy, kódy a struktury závodu se převádějí do společného modelu linek, pracovišť, zakázek, prostojů a kvality."
+    },
+    {
+      "name": "Opakovatelné výpočty",
+      "text": "Stejná pravidla výpočtu umožňují ověřit každý ukazatel podle původních záznamů."
+    }
+  ],
+  "flow": [
+    {
+      "title": "Připojení",
+      "text": "IndustFlow čte data ze stávajících výrobních systémů, databází a souborů. Můžete je používat dál."
+    },
+    {
+      "title": "Mapování",
+      "text": "Vaše data přiřadíme k modelu výroby a při změně zdrojů upravíme vazby."
+    },
+    {
+      "title": "Výpočet",
+      "text": "Model umožňuje opakovaně vypočítat ukazatele a dohledat zdrojová data pro analýzu."
+    },
+    {
+      "title": "Využití",
+      "text": "Týmy, výkazy i AI agenti, které dále vyvíjíme, vycházejí ze stejných provozních dat."
+    }
+  ],
+  "capabilities": [
+    {
+      "title": "Zdroje dat",
+      "text": "IndustFlow načítá data podle plánu nebo průběžně z MES, ERP, relačních databází, API, souborových úložišť a systému IndustVera."
+    },
+    {
+      "title": "Model výroby",
+      "text": "Společná struktura třídí data podle linek, pracovišť, zakázek, materiálů, prostojů a kvality."
+    },
+    {
+      "title": "Mapování a sjednocení",
+      "text": "IndustFlow sjednocuje názvy, kódy a jednotky, aby stejná událost měla ve všech systémech shodný význam."
+    },
+    {
+      "title": "Pevná pravidla výpočtu",
+      "text": "Pro OEE, dostupnost, výkon, kvalitu a výtěžnost dávají stejné vstupy vždy stejný výsledek."
+    },
+    {
+      "title": "Dohledatelné výsledky",
+      "text": "Každý sporný údaj můžete ověřit přímo v záznamech, ze kterých ukazatel vychází."
+    },
+    {
+      "title": "Provozní analýzy",
+      "text": "Vedoucí výroby mohou v přehledech a analýzách porovnat linky, směny, zakázky i období."
+    },
+    {
+      "title": "Stávající systémy",
+      "text": "IndustFlow doplní zpracování dat a analýzy ke stávajícím systémům, které můžete používat dál."
+    },
+    {
+      "title": "Nesrovnalosti v datech MES",
+      "text": "Odhalte neshodné kusy bez uvedeného kódu vady, duplicitně uložené výsledky nebo operace, které zůstaly neobvykle dlouho otevřené."
+    },
+    {
+      "title": "Šetření odchylek s AI agenty",
+      "text": "Přímo z tiketu můžete spustit analýzu. AI agenti shromáždí podklady z výrobních dat. Váš tým si může ověřit čísla, porovnat dřívější případy a položit doplňující otázky."
+    },
+    {
+      "title": "Denní a týdenní přehledy",
+      "text": "Přehledy upozorní na odchylky a ukážou, co se změnilo oproti předchozímu období. AI slovně shrne výsledky, které vypočítal IndustFlow."
+    },
+    {
+      "title": "Vývoj AI agentů",
+      "text": "Sledování odchylek a šetření problémů rozšiřujeme o hledání chybějících podkladů a návrhy na zlepšení."
+    },
+    {
+      "title": "Vyhodnocení změn ve vývoji",
+      "text": "Připravujeme ověřování, zda změna skutečně zlepšila výsledky následné výroby."
+    }
+  ],
+  "benefits": [
+    "Data z různých systémů popisují tentýž závod v jednom modelu.",
+    "Výpočty lze zopakovat a ukazatele ověřit u zdroje.",
+    "Analýzy vycházejí z modelu a šetří ruční práci s tabulkami.",
+    "Přehledy, výkazy i budoucí agenti využívají stejná data.",
+    "Stávající výrobní systémy používáte dál bez přerušení provozu.",
+    "AI může při analýze vycházet z ověřitelných provozních údajů."
+  ],
+  "badge": "Novinka",
+  "example": "Příklad z výroby",
+  "steps": [
+    {
+      "name": "Kde přibylo zmetků?",
+      "text": "Na odpolední směně vzrostla zmetkovitost. Porovnejte výsledky směny s předchozím obdobím a zjistěte, na kterých pracovištích vzniklo nejvíce zmetků a jaké vady převažovaly."
+    },
+    {
+      "name": "Čím se kusy liší?",
+      "text": "Vyberte konkrétní operaci a porovnejte naměřené hodnoty u shodných a neshodných kusů. U jednotlivých kusů si můžete projít celý zaznamenaný průběh výroby."
+    },
+    {
+      "name": "Kdy by se spustilo upozornění?",
+      "text": "Nastavte pro dané pracoviště mezní hodnotu. Náhled ukáže, kdy by kontrola za období až 28 výrobních dnů založila tiket. Před uložením můžete limit upravit. Návrh kontroly můžete také vytvořit z dotazu nebo odpovědi AI."
+    }
+  ],
+  "contact": "Jakou odchylku chcete odhalit dříve?",
+  "pricing": "Cena na vyžádání. Napište nám, jaký systém MES používáte, a popište konkrétní situaci z výroby. Společně ověříme dostupnost dat a navrhneme způsob propojení."
+}
