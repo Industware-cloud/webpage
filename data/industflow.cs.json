@@ -1,0 +1,25 @@
+{
+  "title": "IndustFlow | Analýza výrobních dat a sledování zmetkovitosti",
+  "description": "Porovnejte zmetkovitost podle směn a pracovišť, prověřte odchylky s pomocí AI a vyzkoušejte pravidla na datech až za 28 výrobních dnů.",
+  "subtitle": "Analýza dat pro výrobu a řízení kvality",
+  "tagline": "Na kterém pracovišti vzrostla zmetkovitost? Jaké vady se tam objevují nejčastěji?",
+  "tags": ["Data z MES", "Porovnání směn", "Analýza s pomocí AI", "Kontrolní pravidla"],
+  "summary": "IndustFlow vyhodnocuje data z vašeho stávajícího systému MES. Společně s vámi určíme, jak jsou v datech označeny linky, pracoviště, operace a druhy vad. Výroba i oddělení kvality pak pracují se stejnými ukazateli a mohou dohledat konkrétní kusy, které ovlivnily výsledek.",
+  "how": "Příklad z výroby",
+  "tiers": [
+    {"icon":"gauge","name":"Kde přibylo zmetků?","text":"Na odpolední směně vzrostla zmetkovitost. Porovnejte výsledky směny s předchozím obdobím a zjistěte, na kterých pracovištích vzniklo nejvíce zmetků a jaké vady převažovaly."},
+    {"icon":"scale","name":"Čím se kusy liší?","text":"Vyberte konkrétní operaci a porovnejte naměřené hodnoty u shodných a neshodných kusů. U jednotlivých kusů si můžete projít celý zaznamenaný průběh výroby."},
+    {"icon":"refresh","name":"Kdy by se spustilo upozornění?","text":"Nastavte pro dané pracoviště mezní hodnotu. Náhled ukáže, kdy by kontrola za posledních 28 výrobních dnů založila tiket. Před uložením můžete limit upravit."}
+  ],
+  "features": "Jak IndustFlow pomáhá ve výrobě",
+  "capabilities": [
+    {"icon":"monitor","title":"Porovnání směn","text":"Sledujte počet vyrobených kusů, výtěžnost a zmetkovitost. IndustFlow počítá ukazatele podle dohodnutých pravidel a uvádí, z kolika kusů výpočet vychází."},
+    {"icon":"spark","title":"Dotazy nad výrobními daty","text":"Zeptejte se třeba „Která vada byla minulý týden nejčastější?“ Z odpovědi můžete vytvořit kontrolu, která sleduje konkrétní ukazatel nebo změnu na prvním místě žebříčku vad."},
+    {"icon":"clipboard","title":"Návrh pravidla vlastními slovy","text":"Popište, co chcete sledovat. Pokud je daný typ kontroly podporován, AI připraví návrh pravidla. Zkontrolujete filtry a limit a rozhodnete, zda kontrolu spustíte."},
+    {"icon":"shield","title":"Nesrovnalosti v datech MES","text":"Odhalte neshodné kusy bez uvedeného kódu vady, duplicitně uložené výsledky nebo operace, které zůstaly neobvykle dlouho otevřené."},
+    {"icon":"route","title":"Šetření odchylek s AI agenty","text":"Přímo z tiketu můžete spustit analýzu. AI agenti shromáždí podklady z výrobních dat. Váš tým si může ověřit čísla, porovnat dřívější případy a položit doplňující otázky."},
+    {"icon":"grid","title":"Denní a týdenní přehledy","text":"Přehledy upozorní na odchylky a ukážou, co se změnilo oproti předchozímu období. AI slovně shrne výsledky, které vypočítal IndustFlow."}
+  ],
+  "contact": "Jakou odchylku chcete odhalit dříve?",
+  "pricing": "Cena na vyžádání. Napište nám, jaký systém MES používáte, a popište konkrétní situaci z výroby. Společně ověříme dostupnost dat a navrhneme způsob propojení."
+}
