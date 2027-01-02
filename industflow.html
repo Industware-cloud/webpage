@@ -14,12 +14,13 @@
   <link rel="icon" href="assets/favicon.svg">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"IndustFlow","description":"Connect MES, ERP, databases, files and APIs in one manufacturing data model. Trace production KPIs to their source records with IndustFlow.","applicationCategory":"BusinessApplication","inLanguage":"en","url":"https://industware.com/industflow.html","publisher":{"@type":"Organization","@id":"https://industware.com/#organization","name":"Industware"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"IndustFlow","description":"Connect MES, ERP, databases, files and APIs in one manufacturing data model. Trace production KPIs to their source records with IndustFlow.","applicationCategory":"BusinessApplication","url":"https://industware.com/industflow.html","inLanguage":"en","publisher":{"@type":"Organization","@id":"https://industware.com/#organization","name":"Industware"}}</script>
 </head>
 <body>
   <header class="container guide-header">
-    <a href="./"><img src="assets/logo.svg" height="34" alt="Industware"></a>
-    <nav class="language-nav" aria-label="Language"><a href="industflow.html" lang="en" hreflang="en" aria-current="page">English</a> <a href="industflow-de.html" lang="de" hreflang="de">Deutsch</a> <a href="industflow-cs.html" lang="cs" hreflang="cs">Česky</a></nav>
+    <a href="index.html"><img src="assets/logo.svg" height="34" alt="Industware"></a>
+    <a href="index.html#solutions">Solutions</a>
+    <nav class="language-nav" aria-label="Language"><a href="industflow.html" lang="en" hreflang="en" aria-current="page" aria-label="English"><span>English</span><abbr>EN</abbr></a> <a href="industflow-de.html" lang="de" hreflang="de" aria-label="Deutsch"><span>Deutsch</span><abbr>DE</abbr></a> <a href="industflow-cs.html" lang="cs" hreflang="cs" aria-label="Česky"><span>Česky</span><abbr>CS</abbr></a></nav>
   </header>
   <main>
 
@@ -35,7 +36,7 @@
       </header>
 
       <div class="container product-body">
-        <p class="product-summary">IndustFlow connects data from MES, ERP, databases, APIs and files and maps customer-specific information into a consistent manufacturing model. Deterministic KPIs and analytics create a trusted operational layer for teams and specialized AI agents. Every plant names things differently — lines, stations, orders, downtime reasons, defect codes — so IndustFlow's first job is mapping that vocabulary onto a known manufacturing model, once, and keeping it consistent as sources change. On top of that model it calculates KPIs the same way every time, so a number on a dashboard can be traced back to the records it came from. That trusted context is what makes the next layer possible: we are developing specialized agents that use it to monitor deviations, investigate production problems, identify missing evidence, suggest improvements and evaluate later production results.</p>
+        <p class="product-summary">IndustFlow connects data from MES, ERP, databases, APIs and files and maps customer-specific information into a consistent manufacturing model. Deterministic KPIs and analytics create a trusted operational layer for teams and specialized AI agents. Every plant names things differently — lines, stations, orders, downtime reasons, defect codes — so IndustFlow's first job is mapping that vocabulary onto a known manufacturing model, once, and keeping it consistent as sources change. On top of that model it calculates KPIs the same way every time, so a number on a dashboard can be traced back to the records it came from. That trusted context is what makes the next layer possible: teams and AI agents can monitor deviations and investigate production problems. We are developing additional tools to identify missing evidence, suggest improvements and evaluate later production results.</p>
 
         <div class="subhead">How it works</div><div class="tiers">
     <div class="tier">
@@ -112,6 +113,21 @@
       <p>Sits on top of the systems you already run — a data and analytics layer, not a replacement.</p>
     </div>
     <div class="cap">
+      <div class="cap-icon"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z" stroke-width="2" fill="none" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <h4>MES data checks</h4>
+      <p>Flag rejected parts without a defect code, duplicate results and process steps left open for too long.</p>
+    </div>
+    <div class="cap">
+      <div class="cap-icon"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="6" cy="19" r="2.5" stroke-width="2" fill="none"/><circle cx="18" cy="5" r="2.5" stroke-width="2" fill="none"/><path d="M8.5 19H14a3 3 0 0 0 0-6h-4a3 3 0 0 1 0-6h5.5" stroke-width="2" fill="none" stroke-linecap="round"/></svg></div>
+      <h4>AI ticket investigations</h4>
+      <p>Start an investigation from a ticket. Review the figures behind the findings, compare earlier cases and ask follow-up questions.</p>
+    </div>
+    <div class="cap">
+      <div class="cap-icon"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="5" y="4" width="14" height="17" rx="2" stroke-width="2" fill="none"/><path d="M9 4V3h6v1M9 12h6M9 16h4" stroke-width="2" stroke-linecap="round"/></svg></div>
+      <h4>Daily and weekly reports</h4>
+      <p>Compare production figures with the previous period and review anomalies. AI summarizes the figures calculated by IndustFlow.</p>
+    </div>
+    <div class="cap">
       <div class="cap-icon"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 3l1.8 4.7L18.5 9l-4.7 1.8L12 15l-1.8-4.2L5.5 9l4.7-1.3L12 3zM18 15l.9 2.2L21 18l-2.1.8L18 21l-.9-2.2L15 18l2.1-.8L18 15z" stroke-width="1.6" fill="none" stroke-linejoin="round"/></svg></div>
       <h4>Specialized agents (in development)</h4>
       <p>We are developing agents that use the trusted context to monitor deviations, investigate problems, identify missing evidence and suggest improvements.</p>
@@ -122,6 +138,22 @@
       <p>Designed to support evaluating whether a change actually improved later production results.</p>
     </div></div>
 
+        <div class="subhead">Example from production</div><div class="tiers">
+    <div class="tier">
+      <div class="tier-icon"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 15a8 8 0 0 1 16 0" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M12 15l4-3" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="15" r="1.4" fill="currentColor" stroke="none"/></svg></div>
+      <h4>Locate the increase in scrap</h4>
+      <p>The late shift’s scrap rate has risen. Compare it with the previous period and rank stations and defect codes by the number of rejected parts.</p>
+    </div>
+    <div class="tier">
+      <div class="tier-icon"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 3v4M6 7h12M8 7l-3 6a3 3 0 0 0 6 0L8 7zM16 7l3 6a3 3 0 0 1-6 0l3-6zM9 21h6" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <h4>Compare measurements</h4>
+      <p>Choose a process step. Compare measurements for accepted and rejected parts and inspect the production history of individual parts.</p>
+    </div>
+    <div class="tier">
+      <div class="tier-icon"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 12a8 8 0 0 1 14-5.3L20 8M20 4v4h-4M20 12a8 8 0 0 1-14 5.3L4 16M4 20v-4h4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <h4>Test a threshold</h4>
+      <p>Set a limit for the station or draft a check from a question or AI answer. Preview the tickets it would have raised over up to 28 production days and adjust the limit before saving.</p>
+    </div></div>
         <div class="subhead">Inside the platform</div><div class="mockups"><div class="mockup"><div class="browser">
     <div class="browser-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
       <span class="browser-url">app.industflow.cloud/insights</span></div>
@@ -243,14 +275,15 @@
     </article>
     <section class="section contact">
       <div class="container contact-inner">
-        <h2>Discuss your production requirements</h2>
+        <h2>Which deviation would you like to catch earlier?</h2>
+        <p>Pricing is available on request. Tell us which MES you use and describe an example from your plant. We will review the available data and the integration you need.</p>
         <a class="btn btn-primary btn-lg" href="mailto:hello@industware.cloud">hello@industware.cloud</a>
       </div>
     </section>
   </main>
   <footer class="site-footer"><div class="container footer-inner">
-    <a href="./">Industware</a>
-    <a href="./#products">Products</a>
+    <a href="index.html">Industware</a>
+    <a href="index.html#products">Products</a>
   </div></footer>
 </body>
 </html>
