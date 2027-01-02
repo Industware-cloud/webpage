@@ -1,0 +1,31 @@
+{
+  "en": {
+    "language": "Language", "products": "Products", "solutions": "Solutions",
+    "guide": "Manufacturing solutions", "case": "Case study", "related": "Related resources",
+    "library": "Python Open Protocol library", "reference": "Elkamet case study", "website": "Elkamet website",
+    "contact": "Discuss your production requirements", "how": "How it works", "features": "Capabilities",
+    "inside": "Inside the platform", "benefits": "Benefits", "explore": "Explore", "catalog": "Industware products"
+  },
+  "de": {
+    "language": "Sprache", "products": "Produkte", "solutions": "Lösungen",
+    "guide": "Lösungen für die Fertigung", "case": "Praxisbericht", "related": "Weitere Informationen",
+    "library": "Python-Bibliothek für Open Protocol", "reference": "Praxisbericht Elkamet", "website": "Website von Elkamet",
+    "contact": "Sprechen wir über Ihre Fertigung", "how": "So funktioniert es", "features": "Funktionen",
+    "inside": "Einblicke in die Plattform", "benefits": "Vorteile", "explore": "Mehr über", "catalog": "Produkte von Industware",
+    "title": "MES-Software und industrielle Datenintegration | Industware",
+    "description": "Industware entwickelt MES und Produktionssoftware, verbindet Maschinen, MES und ERP und analysiert Fertigungsdaten für Industrie und Automobilbranche.",
+    "social": "Produktionssysteme, industrielle Integration und Datenplattformen für Fertigung und Automobilindustrie mit IndustVera und IndustFlow.",
+    "home": "Industware Startseite", "primary": "Hauptnavigation", "toggle": "Menü öffnen oder schließen"
+  },
+  "cs": {
+    "language": "Jazyk", "products": "Produkty", "solutions": "Řešení",
+    "guide": "Řešení pro výrobu", "case": "Případová studie", "related": "Další informace",
+    "library": "Knihovna Open Protocol pro Python", "reference": "Případová studie Elkamet", "website": "Web společnosti Elkamet",
+    "contact": "Proberme potřeby vaší výroby", "how": "Jak to funguje", "features": "Funkce",
+    "inside": "Ukázky platformy", "benefits": "Přínosy", "explore": "Více o produktu", "catalog": "Produkty Industware",
+    "title": "MES a integrace průmyslových dat | Industware",
+    "description": "Industware vyvíjí MES a výrobní software, propojuje stroje, MES a ERP a analyzuje výrobní data pro výrobní podniky i automobilový průmysl.",
+    "social": "Výrobní systémy, integrace a datové platformy pro výrobu a automobilový průmysl včetně našich produktů IndustVera a IndustFlow.",
+    "home": "Úvodní stránka Industware", "primary": "Hlavní navigace", "toggle": "Otevřít nebo zavřít nabídku"
+  }
+}
