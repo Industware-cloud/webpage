@@ -6,20 +6,28 @@ GitHub Pages serves the committed HTML directly. No server runtime or deployment
 
 Use Node.js 22+ from the repository root. No npm dependencies are required.
 
-1. Edit company content in `index.html` outside the generated cards and solutions markers.
-2. Edit products in `data/products.js` and solution guides, the customer reference or German overview in `data/guides.json`.
+1. Edit company content in `index.html` outside the generated cards, solutions, languages and alternates markers.
+2. Edit products in `data/products.js` and solution guides and the customer reference in `data/guides.json`.
 3. Run `node generate.cjs` to refresh the cards, individual pages, compatibility page and sitemap. Commit the generated files along with their sources. Remove obsolete HTML manually if retiring a slug.
 4. Run `node generate.cjs --check` to detect stale output and preview using `python3 -m http.server 8080`.
 
 Each product has a static `<id>.html` URL. Old `product.html?id=<id>` bookmarks redirect in JavaScript and display a list of product links when scripting is disabled. The generator uses the shared renderers in `script.js`. Keep the canonical host consistent with CNAME and robots.txt.
 
-## IndustFlow translations
+## German and Czech pages
 
-Edit German in `data/industflow.de.json` and Czech in `data/industflow.cs.json`.
-Both translations use the English product name and logo but supply their own
-examples, features, contact text and search metadata. Run the generator above.
-Check the language links on all three pages and on the homepage. The Czech
-language code is `cs`. The English product URL is the fallback.
+The English homepage is the template. The generator produces full German
+and Czech homepages at `de.html` and `cs.html`, with matching subpages
+named `<id>-de.html` and `<id>-cs.html`. Language links keep the page topic.
+
+- For homepage body text, update the English keys in `data/home.de.json`
+  and `data/home.cs.json`. Collapse whitespace and use literal ampersands.
+- Edit page metadata, navigation and common headings in `data/labels.json`.
+- Translate each guide in both `data/guides.<lang>.json` files.
+- Supply each product's copy in `data/<id>.<lang>.json`. Keep lists in the
+  same order as the English source. Icons, names, logos and mockup IDs are shared.
+  Translate mockup labels in `data/mockups.<lang>.json`.
+- Run the generator and its check after edits. Check all three homepages and
+  follow a language switch from a product and a guide before publishing.
 
 ## Add a product
 

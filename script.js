@@ -264,10 +264,10 @@ function barCol(label, pct, color, val) {
 }
 
 /* ---- Render a full product block ---- */
-function renderProduct(p) {
+function renderProduct(p, labels, translateMockup) {
   const tags = (p.tags || []).map(t => `<span class="tag">${esc(t)}</span>`).join('');
 
-  const tiers = (p.tiers || []).map(t => `
+  const tiers = items => items.map(t => `
     <div class="tier">
       <div class="tier-icon">${svg(t.icon)}</div>
       <h4>${esc(t.name)}</h4>
@@ -307,7 +307,7 @@ function renderProduct(p) {
     <article class="product" id="${esc(p.id)}">
       <header class="product-hero">
         <div class="container">
-          <a class="back-link" href="index.html#products">← ${esc(p.back || 'Products')}</a>
+          <a class="back-link" href="${p.home}#products">← ${esc(labels.products)}</a>
           ${p.logo
             ? `<h1 class="hero-logo"><img src="${esc(p.logo)}" alt="${esc(p.name)}" /></h1>`
             : `<h1 class="product-name">${esc(p.name)}</h1>`}
@@ -320,20 +320,21 @@ function renderProduct(p) {
       <div class="container product-body">
         ${p.summary ? `<p class="product-summary">${esc(p.summary)}</p>` : ''}
 
-        ${tiers ? `<div class="subhead">${esc(p.how || 'How it works')}</div><div class="tiers">${tiers}</div>` : ''}
+        ${p.tiers ? `<div class="subhead">${esc(labels.how)}</div><div class="tiers">${tiers(p.tiers)}</div>` : ''}
         ${flow ? `<div class="flow">${flow}</div>` : ''}
 
-        ${caps ? `<div class="subhead">${esc(p.features || 'Capabilities')}</div><div class="cap-grid">${caps}</div>` : ''}
+        ${caps ? `<div class="subhead">${esc(labels.features)}</div><div class="cap-grid">${caps}</div>` : ''}
 
-        ${mockups ? `<div class="subhead">Inside the platform</div><div class="mockups">${mockups}</div>` : ''}
+        ${p.steps ? `<div class="subhead">${esc(p.example)}</div><div class="tiers">${tiers(p.steps)}</div>` : ''}
+        ${mockups ? `<div class="subhead">${esc(labels.inside)}</div><div class="mockups">${translateMockup(mockups)}</div>` : ''}
 
-        ${benefits ? `<div class="subhead">Benefits</div><div class="benefits">${benefits}</div>` : ''}
+        ${benefits ? `<div class="subhead">${esc(labels.benefits)}</div><div class="benefits">${benefits}</div>` : ''}
       </div>
     </article>`;
 }
 
 /* ---- Render a product CARD for the home-page grid ---- */
-function renderCard(p) {
+function renderCard(p, labels) {
   const tags = (p.tags || []).slice(0, 4).map(t => `<span class="tag">${esc(t)}</span>`).join('');
   const head = p.logo
     ? `<div class="pc-logo"><img src="${esc(p.logo)}" alt="${esc(p.name)}" /></div>`
@@ -346,7 +347,7 @@ function renderCard(p) {
       ${p.subtitle ? `<div class="pc-sub">${esc(p.subtitle)}</div>` : ''}
       ${p.tagline ? `<p class="pc-tagline">${esc(p.tagline)}</p>` : ''}
       ${tags ? `<div class="tags">${tags}</div>` : ''}
-      <span class="pc-more">Explore ${esc(p.name)} →</span>
+      <span class="pc-more">${esc(labels.explore)} ${esc(p.name)} →</span>
     </a>`;
 }
 

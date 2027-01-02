@@ -100,7 +100,7 @@ module.exports = [
     subtitle: "Manufacturing data & analytics platform",
     tagline: "Trusted operational data for manufacturing analytics and AI.",
     summary:
-      "IndustFlow connects data from MES, ERP, databases, APIs and files and maps customer-specific information into a consistent manufacturing model. Deterministic KPIs and analytics create a trusted operational layer for teams and specialized AI agents. Every plant names things differently — lines, stations, orders, downtime reasons, defect codes — so IndustFlow's first job is mapping that vocabulary onto a known manufacturing model, once, and keeping it consistent as sources change. On top of that model it calculates KPIs the same way every time, so a number on a dashboard can be traced back to the records it came from. That trusted context is what makes the next layer possible: we are developing specialized agents that use it to monitor deviations, investigate production problems, identify missing evidence, suggest improvements and evaluate later production results.",
+      "IndustFlow connects data from MES, ERP, databases, APIs and files and maps customer-specific information into a consistent manufacturing model. Deterministic KPIs and analytics create a trusted operational layer for teams and specialized AI agents. Every plant names things differently — lines, stations, orders, downtime reasons, defect codes — so IndustFlow's first job is mapping that vocabulary onto a known manufacturing model, once, and keeping it consistent as sources change. On top of that model it calculates KPIs the same way every time, so a number on a dashboard can be traced back to the records it came from. That trusted context is what makes the next layer possible: teams and AI agents can monitor deviations and investigate production problems. We are developing additional tools to identify missing evidence, suggest improvements and evaluate later production results.",
     tags: ["Data integration", "Manufacturing data model", "Deterministic KPIs", "Operational analytics"],
     tiers: [
       {
@@ -133,6 +133,9 @@ module.exports = [
       { icon: "clipboard", title: "Traceable figures", text: "Every KPI can be drilled back to the underlying records, so a disputed number can be checked rather than argued about." },
       { icon: "monitor", title: "Operational analytics", text: "Dashboards and analysis over lines, shifts, orders and periods, for the people who run production." },
       { icon: "shield", title: "Works with your stack", text: "Sits on top of the systems you already run — a data and analytics layer, not a replacement." },
+      { icon: "shield", title: "MES data checks", text: "Flag rejected parts without a defect code, duplicate results and process steps left open for too long." },
+      { icon: "route", title: "AI ticket investigations", text: "Start an investigation from a ticket. Review the figures behind the findings, compare earlier cases and ask follow-up questions." },
+      { icon: "clipboard", title: "Daily and weekly reports", text: "Compare production figures with the previous period and review anomalies. AI summarizes the figures calculated by IndustFlow." },
       { icon: "spark", title: "Specialized agents (in development)", text: "We are developing agents that use the trusted context to monitor deviations, investigate problems, identify missing evidence and suggest improvements." },
       { icon: "check", title: "Improvement follow-up (in development)", text: "Designed to support evaluating whether a change actually improved later production results." },
     ],
@@ -144,6 +147,14 @@ module.exports = [
       "No disruption — layers onto your existing production data instead of replacing it.",
       "A path to applied AI — with trusted operational context in place, AI works on facts rather than guesses.",
     ],
+    example: "Example from production",
+    steps: [
+      {icon:"gauge", name:"Locate the increase in scrap", text:"The late shift’s scrap rate has risen. Compare it with the previous period and rank stations and defect codes by the number of rejected parts."},
+      {icon:"scale", name:"Compare measurements", text:"Choose a process step. Compare measurements for accepted and rejected parts and inspect the production history of individual parts."},
+      {icon:"refresh", name:"Test a threshold", text:"Set a limit for the station or draft a check from a question or AI answer. Preview the tickets it would have raised over up to 28 production days and adjust the limit before saving."}
+    ],
+    contact: "Which deviation would you like to catch earlier?",
+    pricing: "Pricing is available on request. Tell us which MES you use and describe an example from your plant. We will review the available data and the integration you need.",
     mockups: ["insights", "flowChat"],
   },
 ];

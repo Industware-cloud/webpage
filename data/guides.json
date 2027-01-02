@@ -70,15 +70,5 @@
       ["At the station", "Shop-floor terminals guide operators step by step. Connected measurement equipment supplies readings directly to the production record."],
       ["The resulting record", "Operators log defects and quality documentation as production takes place. Production staff can trace the steps and captured measurements for each part."]
     ]
-  },
-  "de": {
-    "title": "MES und industrielle Datenintegration",
-    "intro": "Industware entwickelt Produktionssoftware für Hersteller in Deutschland und Tschechien. Wir verbinden Maschinen, Prüfgeräte, MES und ERP und machen Messwerte für die Rückverfolgbarkeit nutzbar.",
-    "sections": [
-      ["Werkerführung und Rückverfolgbarkeit mit IndustVera", "Am Arbeitsplatz führt IndustVera durch die einzelnen Arbeitsschritte. Angeschlossene Prüfgeräte übertragen Messwerte direkt in den Fertigungsdatensatz. So lässt sich später nachvollziehen, welche Prüfungen ein bestimmtes Bauteil durchlaufen hat."],
-      ["Bestehende Systeme mit IndustFlow verbinden", "IndustFlow ordnet Daten aus MES, ERP, Datenbanken, Dateien und Schnittstellen einem gemeinsamen Fertigungsmodell zu. Bei abweichenden Schichtberichten können Sie die Kennzahlen bis zu den Quelldaten zurückverfolgen."],
-      ["Praxisbeispiel aus der Kunststoffverarbeitung", "Bei Elkamet begleitet unsere Software die tägliche Fertigung technischer Kunststoffteile. Werker erhalten die Arbeitsschritte am Terminal und erfassen Messwerte und Qualitätsabweichungen direkt in der Produktion."],
-      ["Ihr erster Anwendungsfall", "An welcher Station übertragen Sie Messwerte noch von Hand? Nennen Sie uns das Gerät, das vorhandene Produktionssystem und den gewünschten Nachweis. Wir prüfen, wie sich die Station anbinden lässt."]
-    ]
   }
 }
