@@ -14,7 +14,24 @@ function save(file, text) {
     assert(fs.existsSync(file) && read(file) === text, 'Run node generate.cjs to refresh '+file);
   } else fs.writeFileSync(file, text);
 }
-function page(id, title, description, body, schema, de = false) {
+const languages = {en: 'English', de: 'Deutsch', cs: 'Česky'};
+const productLinks = {en: 'Products', de: 'Produkte (Englisch)', cs: 'Produkty (anglicky)'};
+const translations = {
+  de: require('./data/industflow.de.json'),
+  cs: require('./data/industflow.cs.json')
+};
+const flowPages = {en: 'industflow.html', de: 'industflow-de.html', cs: 'industflow-cs.html'};
+
+function languageNav(lang) {
+  const links = Object.entries(flowPages).map(([code, href]) =>
+    `<a href="${href}" lang="${code}" hreflang="${code}"${lang === code ? ' aria-current="page"' : ''}>${languages[code]}</a>`);
+  return `<nav class="language-nav" aria-label="${{en:'Language',de:'Sprache',cs:'Jazyk'}[lang]}">${links.join(' ')}</nav>`;
+}
+
+function page(id, title, description, body, schema, {lang = 'en', alternates, switcher, contact, pricing} = {}) {
+  const de = lang === 'de';
+  const alternateLinks = Object.entries(alternates || {}).map(([code, path]) =>
+    `<link rel="alternate" hreflang="${code}" href="${root}${path}">`).join('\n  ');
   assert(/^[a-z0-9-]+$/.test(id));
   const file = id+'.html';
   const url = root+file;
@@ -24,15 +41,14 @@ function page(id, title, description, body, schema, de = false) {
     publisher:{'@type':'Organization','@id':root+'#organization',name:'Industware'}};
   save(file, `<!DOCTYPE html>
 ${marker}
-<html lang="${de?'de':'en'}">
+<html lang="${lang}">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${esc(title)} | Industware</title>
   <meta name="description" content="${esc(description)}">
   <link rel="canonical" href="${url}">
-  ${de ? `<link rel="alternate" hreflang="de" href="${url}">
-  <link rel="alternate" hreflang="en" href="${root}">` : ''}
+  ${alternateLinks}
   <link rel="icon" href="assets/favicon.svg">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
@@ -41,30 +57,41 @@ ${marker}
 <body>
   <header class="container guide-header">
     <a href="./"><img src="assets/logo.svg" height="34" alt="Industware"></a>
-    <a href="./#solutions">${de?'English':'Solutions'}</a>
+    ${switcher ? languageNav(lang) : `<a href="./#solutions">${de?'English':'Solutions'}</a>`}
   </header>
   <main>
     ${body}
     <section class="section contact">
       <div class="container contact-inner">
-        <h2>${de?'Ihr Projekt mit Industware':'Discuss your production requirements'}</h2>
+        <h2>${esc(contact || (de?'Ihr Projekt mit Industware':'Discuss your production requirements'))}</h2>${pricing ? `\n        <p>${esc(pricing)}</p>` : ''}
         <a class="btn btn-primary btn-lg" href="mailto:hello@industware.cloud">hello@industware.cloud</a>
       </div>
     </section>
   </main>
   <footer class="site-footer"><div class="container footer-inner">
     <a href="./">Industware</a>
-    <a href="./#products">${de?'Produkte (Englisch)':'Products'}</a>
+    <a href="./#products">${productLinks[lang]}</a>
   </div></footer>
 </body>
 </html>
 `);
 }
 
-for (const p of products) {
-  const description = p.description || p.tagline || p.name;
-  page(p.id,p.title || p.name,description,renderProduct(p),
-    {'@type':'SoftwareApplication',name:p.name,description,applicationCategory:'BusinessApplication'});
+for (const product of products) {
+  const localized = product.id === 'industflow';
+  const pages = localized ? flowPages : {en: product.id+'.html'};
+  for (const [lang, file] of Object.entries(pages)) {
+    const copy = lang === 'en' ? product : translations[lang];
+    const {name, logo} = product;
+    const id = file.slice(0, -5);
+    const description = copy.description || copy.tagline || name;
+    const alternates = localized ? {...pages, 'x-default': pages.en} : undefined;
+    page(id, copy.title || name, description,
+      renderProduct({...copy, id, name, logo, back: productLinks[lang]}),
+      {'@type':'SoftwareApplication',name,description,applicationCategory:'BusinessApplication',
+        ...(localized && {inLanguage:lang})},
+      {lang, alternates, switcher:localized, contact:copy.contact, pricing:copy.pricing});
+  }
 }
 
 const links = [];
@@ -84,11 +111,12 @@ for (const [id,g] of Object.entries(guides)) {
       <h1>${esc(g.title)}</h1>
       <p>${esc(g.intro)}</p>
       ${g.sections.map(([h,p])=>`<h2>${esc(h)}</h2>\n      <p>${esc(p)}</p>`).join('\n      ')}
-      <h2>${de?'Weiterführende Informationen (Englisch)':'Related resources'}</h2>
-      <p><a href="industvera.html">IndustVera MES</a> · <a href="industflow.html">IndustFlow</a></p>
+      <h2>${de?'Weiterführende Informationen':'Related resources'}</h2>
+      <p><a href="industvera.html">IndustVera MES${de?' (Englisch)':''}</a> · <a href="${de ? flowPages.de : flowPages.en}">IndustFlow</a></p>
       ${extra[id] || ''}
     </article>`;
-  page(id,g.title,g.intro,body,{'@type':'WebPage',name:g.title},de);
+  page(id,g.title,g.intro,body,{'@type':'WebPage',name:g.title},
+    de ? {lang:'de', alternates:{de:'de.html', en:''}} : {});
 }
 
 let home = read('index.html');

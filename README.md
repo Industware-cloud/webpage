@@ -13,6 +13,14 @@ Use Node.js 22+ from the repository root. No npm dependencies are required.
 
 Each product has a static `<id>.html` URL. Old `product.html?id=<id>` bookmarks redirect in JavaScript and display a list of product links when scripting is disabled. The generator uses the shared renderers in `script.js`. Keep the canonical host consistent with CNAME and robots.txt.
 
+## IndustFlow translations
+
+Edit German in `data/industflow.de.json` and Czech in `data/industflow.cs.json`.
+Both translations use the English product name and logo but supply their own
+examples, features, contact text and search metadata. Run the generator above.
+Check the language links on all three pages and on the homepage. The Czech
+language code is `cs`. The English product URL is the fallback.
+
 ## Add a product
 
 Append an object to the exported array in `data/products.js` and regenerate. Supply a short page title and a search description for the new product.

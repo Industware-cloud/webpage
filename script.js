@@ -307,7 +307,7 @@ function renderProduct(p) {
     <article class="product" id="${esc(p.id)}">
       <header class="product-hero">
         <div class="container">
-          <a class="back-link" href="index.html#products">← Products</a>
+          <a class="back-link" href="index.html#products">← ${esc(p.back || 'Products')}</a>
           ${p.logo
             ? `<h1 class="hero-logo"><img src="${esc(p.logo)}" alt="${esc(p.name)}" /></h1>`
             : `<h1 class="product-name">${esc(p.name)}</h1>`}
@@ -320,10 +320,10 @@ function renderProduct(p) {
       <div class="container product-body">
         ${p.summary ? `<p class="product-summary">${esc(p.summary)}</p>` : ''}
 
-        ${tiers ? `<div class="subhead">How it works</div><div class="tiers">${tiers}</div>` : ''}
+        ${tiers ? `<div class="subhead">${esc(p.how || 'How it works')}</div><div class="tiers">${tiers}</div>` : ''}
         ${flow ? `<div class="flow">${flow}</div>` : ''}
 
-        ${caps ? `<div class="subhead">Capabilities</div><div class="cap-grid">${caps}</div>` : ''}
+        ${caps ? `<div class="subhead">${esc(p.features || 'Capabilities')}</div><div class="cap-grid">${caps}</div>` : ''}
 
         ${mockups ? `<div class="subhead">Inside the platform</div><div class="mockups">${mockups}</div>` : ''}
 

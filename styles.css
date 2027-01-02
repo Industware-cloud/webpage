@@ -185,7 +185,7 @@ img { display: block; max-width: 100%; }
   color: var(--sky); }
 .back-link:hover { color: #fff; }
 .hero-logo { display: flex; justify-content: center; margin-bottom: 4px; }
-.hero-logo img { height: 56px; width: auto; background: #fff; border-radius: 16px;
+.hero-logo img { height: auto; width: 275px; max-width: calc(100% - 60px); background: #fff; border-radius: 16px;
   padding: 18px 30px; box-shadow: var(--shadow-md); box-sizing: content-box; }
 .product-hero .product-name { font-size: clamp(34px, 6vw, 56px); font-weight: 800; }
 .product-hero .product-sub {
@@ -517,4 +517,11 @@ img { display: block; max-width: 100%; }
 .guide p { color: var(--ink-2); font-size: 18px; margin-bottom: 18px; }
 .guide a:not(.btn) { color: var(--brand-dark); text-decoration: underline; text-underline-offset: 3px; }
 .guide .btn { margin-top: 20px; }
-.guide-header { display: flex; justify-content: space-between; align-items: center; padding-block: 18px; }
+.guide-header { display: flex; justify-content: space-between; align-items: center; padding-block: 18px; flex-wrap: wrap; gap: 12px; }
+
+/* Localized product pages */
+.language-nav { display: flex; flex-wrap: wrap; gap: 4px; font-size: 15px; }
+.language-nav a { padding: 9px 12px; border-radius: 8px; color: var(--brand); }
+.language-nav a:hover, .language-nav a[aria-current] { background: var(--paper-2); text-decoration: underline; text-underline-offset: 4px; }
+.product-languages { align-items: center; justify-content: center; margin-top: 20px; }
+.product-body { overflow-wrap: anywhere; }
